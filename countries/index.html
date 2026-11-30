@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Countries — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Countries</h1>
+<p class="page-intro">Jurisdictions that packs map to (ACSC for Australia, FedRAMP for USA, etc.). Click a country to see its packs and rules.</p>
+<p class="muted">Note: for the purposes of this analysis, <strong>cloud</strong> is treated as a country — it groups AWS-platform packs that don't map to a national jurisdiction (Well-Architected, service-specific best practices, CIS AWS Foundations).</p>
+
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#rules-per-country">Rules per country</a>
+  <a href="#packs-per-country">Packs per country</a>
+  <a href="#data-table">Data table</a>
+</nav>
+
+<h2 id="rules-per-country">Rules per country</h2>
+<p class="muted">One bar per country, height = distinct rules across its packs; hover a bar for the name and count.</p>
+  <div class="vbars">
+      <div class="vcol" title="cloud: 381">
+        <div class="vval">381</div>
+        <div class="vtrack"><div class="vfill" style="height: 100.0%"></div></div>
+        <div class="vlab"><a href="/countries/cloud/">cloud</a></div>
+      </div>
+      <div class="vcol" title="global: 274">
+        <div class="vval">274</div>
+        <div class="vtrack"><div class="vfill" style="height: 71.91601049868767%"></div></div>
+        <div class="vlab"><a href="/countries/global/">global</a></div>
+      </div>
+      <div class="vcol" title="USA: 202">
+        <div class="vval">202</div>
+        <div class="vtrack"><div class="vfill" style="height: 53.018372703412076%"></div></div>
+        <div class="vlab"><a href="/countries/usa/">USA</a></div>
+      </div>
+      <div class="vcol" title="Australia: 171">
+        <div class="vval">171</div>
+        <div class="vtrack"><div class="vfill" style="height: 44.881889763779526%"></div></div>
+        <div class="vlab"><a href="/countries/australia/">Australia</a></div>
+      </div>
+      <div class="vcol" title="Singapore: 160">
+        <div class="vval">160</div>
+        <div class="vtrack"><div class="vfill" style="height: 41.99475065616798%"></div></div>
+        <div class="vlab"><a href="/countries/singapore/">Singapore</a></div>
+      </div>
+      <div class="vcol" title="India: 154">
+        <div class="vval">154</div>
+        <div class="vtrack"><div class="vfill" style="height: 40.41994750656168%"></div></div>
+        <div class="vlab"><a href="/countries/india/">India</a></div>
+      </div>
+      <div class="vcol" title="UK: 149">
+        <div class="vval">149</div>
+        <div class="vtrack"><div class="vfill" style="height: 39.10761154855643%"></div></div>
+        <div class="vlab"><a href="/countries/uk/">UK</a></div>
+      </div>
+      <div class="vcol" title="EU: 147">
+        <div class="vval">147</div>
+        <div class="vtrack"><div class="vfill" style="height: 38.58267716535433%"></div></div>
+        <div class="vlab"><a href="/countries/eu/">EU</a></div>
+      </div>
+      <div class="vcol" title="Canada: 130">
+        <div class="vval">130</div>
+        <div class="vtrack"><div class="vfill" style="height: 34.120734908136484%"></div></div>
+        <div class="vlab"><a href="/countries/canada/">Canada</a></div>
+      </div>
+      <div class="vcol" title="Cambodia: 129">
+        <div class="vval">129</div>
+        <div class="vtrack"><div class="vfill" style="height: 33.85826771653543%"></div></div>
+        <div class="vlab"><a href="/countries/cambodia/">Cambodia</a></div>
+      </div>
+      <div class="vcol" title="Malaysia: 128">
+        <div class="vval">128</div>
+        <div class="vtrack"><div class="vfill" style="height: 33.59580052493438%"></div></div>
+        <div class="vlab"><a href="/countries/malaysia/">Malaysia</a></div>
+      </div>
+      <div class="vcol" title="Germany: 126">
+        <div class="vval">126</div>
+        <div class="vtrack"><div class="vfill" style="height: 33.07086614173228%"></div></div>
+        <div class="vlab"><a href="/countries/germany/">Germany</a></div>
+      </div>
+      <div class="vcol" title="South Korea: 116">
+        <div class="vval">116</div>
+        <div class="vtrack"><div class="vfill" style="height: 30.446194225721786%"></div></div>
+        <div class="vlab"><a href="/countries/south-korea/">South Korea</a></div>
+      </div>
+      <div class="vcol" title="Spain: 115">
+        <div class="vval">115</div>
+        <div class="vtrack"><div class="vfill" style="height: 30.183727034120736%"></div></div>
+        <div class="vlab"><a href="/countries/spain/">Spain</a></div>
+      </div>
+      <div class="vcol" title="New Zealand: 103">
+        <div class="vval">103</div>
+        <div class="vtrack"><div class="vfill" style="height: 27.034120734908136%"></div></div>
+        <div class="vlab"><a href="/countries/new-zealand/">New Zealand</a></div>
+      </div>
+  </div>
+
+<h2 id="packs-per-country">Packs per country</h2>
+<p class="muted">Each wedge is a country's share of the 121-pack catalog; the unannotated wedge is packs with no country tag.</p>
+<div class="pie-wrap">
+  <div class="pie" style="background: conic-gradient(#2563eb 0.00% 48.76%, #dc2626 48.76% 57.02%, #16a34a 57.02% 76.86%, #d97706 76.86% 80.17%, #7c3aed 80.17% 85.12%, #0891b2 85.12% 86.78%, #db2777 86.78% 88.43%, #65a30d 88.43% 90.08%, #ea580c 90.08% 90.91%, #4f46e5 90.91% 91.74%, #0d9488 91.74% 92.56%, #be123c 92.56% 93.39%, #ca8a04 93.39% 95.04%, #9333ea 95.04% 97.52%, #0369a1 97.52% 100.00%);" title="121 packs"></div>
+  <ul class="pie-legend">
+      <li>
+        <span class="swatch" style="background: #2563eb;"></span>
+<a href="/countries/cloud/">cloud</a>        <span class="muted">59 (48.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #dc2626;"></span>
+<a href="/countries/global/">global</a>        <span class="muted">10 (8.3%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #16a34a;"></span>
+<a href="/countries/usa/">USA</a>        <span class="muted">24 (19.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #d97706;"></span>
+<a href="/countries/australia/">Australia</a>        <span class="muted">4 (3.3%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #7c3aed;"></span>
+<a href="/countries/singapore/">Singapore</a>        <span class="muted">6 (5.0%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #0891b2;"></span>
+<a href="/countries/india/">India</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #db2777;"></span>
+<a href="/countries/uk/">UK</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #65a30d;"></span>
+<a href="/countries/eu/">EU</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #ea580c;"></span>
+<a href="/countries/canada/">Canada</a>        <span class="muted">1 (0.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #4f46e5;"></span>
+<a href="/countries/cambodia/">Cambodia</a>        <span class="muted">1 (0.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #0d9488;"></span>
+<a href="/countries/malaysia/">Malaysia</a>        <span class="muted">1 (0.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #be123c;"></span>
+<a href="/countries/germany/">Germany</a>        <span class="muted">1 (0.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #ca8a04;"></span>
+<a href="/countries/south-korea/">South Korea</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #9333ea;"></span>
+<a href="/countries/spain/">Spain</a>        <span class="muted">3 (2.5%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #0369a1;"></span>
+<a href="/countries/new-zealand/">New Zealand</a>        <span class="muted">3 (2.5%)</span>
+      </li>
+  </ul>
+</div>
+
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every country with pack and rule counts; click a row for its packs and rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Country</th><td>Jurisdiction label. Links to the country detail page.</td></tr>
+          <tr><th scope="row">Packs</th><td>Number of sample packs annotated with this country.</td></tr>
+          <tr><th scope="row">Rules</th><td>Distinct canonical rules covered across those packs.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Country</th><th>Packs</th><th>Rules</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/countries/cloud/">cloud</a></td><td>59</td><td>381</td></tr>
+      <tr><td><a href="/countries/global/">global</a></td><td>10</td><td>274</td></tr>
+      <tr><td><a href="/countries/usa/">USA</a></td><td>24</td><td>202</td></tr>
+      <tr><td><a href="/countries/australia/">Australia</a></td><td>4</td><td>171</td></tr>
+      <tr><td><a href="/countries/singapore/">Singapore</a></td><td>6</td><td>160</td></tr>
+      <tr><td><a href="/countries/india/">India</a></td><td>2</td><td>154</td></tr>
+      <tr><td><a href="/countries/uk/">UK</a></td><td>2</td><td>149</td></tr>
+      <tr><td><a href="/countries/eu/">EU</a></td><td>2</td><td>147</td></tr>
+      <tr><td><a href="/countries/canada/">Canada</a></td><td>1</td><td>130</td></tr>
+      <tr><td><a href="/countries/cambodia/">Cambodia</a></td><td>1</td><td>129</td></tr>
+      <tr><td><a href="/countries/malaysia/">Malaysia</a></td><td>1</td><td>128</td></tr>
+      <tr><td><a href="/countries/germany/">Germany</a></td><td>1</td><td>126</td></tr>
+      <tr><td><a href="/countries/south-korea/">South Korea</a></td><td>2</td><td>116</td></tr>
+      <tr><td><a href="/countries/spain/">Spain</a></td><td>3</td><td>115</td></tr>
+      <tr><td><a href="/countries/new-zealand/">New Zealand</a></td><td>3</td><td>103</td></tr>
+  </tbody>
+</table>
+
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

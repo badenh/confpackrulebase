@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EC2 — Services</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/services/">Services</a> / <span>EC2</span></nav>
+<h1>EC2</h1>
+<p class="page-intro">All canonical AWS Config rules whose source identifier starts with <code>EC2</code>. Sorted by how widely each rule is reused across packs.</p>
+<p class="muted">55 rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Rule</th><td>Canonical rule name; muted text is the source identifier.</td></tr>
+          <tr><th scope="row">Packs</th><td>Number of sample packs that include the rule.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Rule</th><th>Packs</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/rules/ec2-ebs-encryption-by-default/">ec2-ebs-encryption-by-default</a> <span class="muted mono">EC2_EBS_ENCRYPTION_BY_DEFAULT</span></td><td>62</td></tr>
+      <tr><td><a href="/rules/encrypted-volumes/">encrypted-volumes</a> <span class="muted mono">ENCRYPTED_VOLUMES</span></td><td>62</td></tr>
+      <tr><td><a href="/rules/restricted-ssh/">restricted-ssh</a> <span class="muted mono">INCOMING_SSH_DISABLED</span></td><td>60</td></tr>
+      <tr><td><a href="/rules/restricted-common-ports/">restricted-common-ports</a> <span class="muted mono">RESTRICTED_INCOMING_TRAFFIC</span></td><td>59</td></tr>
+      <tr><td><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a> <span class="muted mono">EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK</span></td><td>58</td></tr>
+      <tr><td><a href="/rules/vpc-default-security-group-closed/">vpc-default-security-group-closed</a> <span class="muted mono">VPC_DEFAULT_SECURITY_GROUP_CLOSED</span></td><td>57</td></tr>
+      <tr><td><a href="/rules/vpc-flow-logs-enabled/">vpc-flow-logs-enabled</a> <span class="muted mono">VPC_FLOW_LOGS_ENABLED</span></td><td>57</td></tr>
+      <tr><td><a href="/rules/vpc-sg-open-only-to-authorized-ports/">vpc-sg-open-only-to-authorized-ports</a> <span class="muted mono">VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS</span></td><td>57</td></tr>
+      <tr><td><a href="/rules/ec2-instance-no-public-ip/">ec2-instance-no-public-ip</a> <span class="muted mono">EC2_INSTANCE_NO_PUBLIC_IP</span></td><td>55</td></tr>
+      <tr><td><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a> <span class="muted mono">INSTANCES_IN_VPC</span></td><td>52</td></tr>
+      <tr><td><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a> <span class="muted mono">EC2_INSTANCE_MANAGED_BY_SSM</span></td><td>49</td></tr>
+      <tr><td><a href="/rules/ebs-in-backup-plan/">ebs-in-backup-plan</a> <span class="muted mono">EBS_IN_BACKUP_PLAN</span></td><td>44</td></tr>
+      <tr><td><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a> <span class="muted mono">EC2_INSTANCE_PROFILE_ATTACHED</span></td><td>42</td></tr>
+      <tr><td><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted mono">SUBNET_AUTO_ASSIGN_PUBLIC_IP_DISABLED</span></td><td>42</td></tr>
+      <tr><td><a href="/rules/no-unrestricted-route-to-igw/">no-unrestricted-route-to-igw</a> <span class="muted mono">NO_UNRESTRICTED_ROUTE_TO_IGW</span></td><td>41</td></tr>
+      <tr><td><a href="/rules/ec2-volume-inuse-check/">ec2-volume-inuse-check</a> <span class="muted mono">EC2_VOLUME_INUSE_CHECK</span></td><td>40</td></tr>
+      <tr><td><a href="/rules/ec2-stopped-instance/">ec2-stopped-instance</a> <span class="muted mono">EC2_STOPPED_INSTANCE</span></td><td>39</td></tr>
+      <tr><td><a href="/rules/ec2-imdsv2-check/">ec2-imdsv2-check</a> <span class="muted mono">EC2_IMDSV2_CHECK</span></td><td>36</td></tr>
+      <tr><td><a href="/rules/vpc-vpn-2-tunnels-up/">vpc-vpn-2-tunnels-up</a> <span class="muted mono">VPC_VPN_2_TUNNELS_UP</span></td><td>35</td></tr>
+      <tr><td><a href="/rules/ebs-optimized-instance/">ebs-optimized-instance</a> <span class="muted mono">EBS_OPTIMIZED_INSTANCE</span></td><td>32</td></tr>
+      <tr><td><a href="/rules/ec2-resources-protected-by-backup-plan/">ec2-resources-protected-by-backup-plan</a> <span class="muted mono">EC2_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>29</td></tr>
+      <tr><td><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted mono">INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY</span></td><td>29</td></tr>
+      <tr><td><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a> <span class="muted mono">EC2_INSTANCE_DETAILED_MONITORING_ENABLED</span></td><td>28</td></tr>
+      <tr><td><a href="/rules/eip-attached/">eip-attached</a> <span class="muted mono">EIP_ATTACHED</span></td><td>23</td></tr>
+      <tr><td><a href="/rules/vpc-network-acl-unused-check/">vpc-network-acl-unused-check</a> <span class="muted mono">VPC_NETWORK_ACL_UNUSED_CHECK</span></td><td>23</td></tr>
+      <tr><td><a href="/rules/ebs-resources-protected-by-backup-plan/">ebs-resources-protected-by-backup-plan</a> <span class="muted mono">EBS_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>14</td></tr>
+      <tr><td><a href="/rules/ec2-security-group-attached-to-eni-periodic/">ec2-security-group-attached-to-eni-periodic</a> <span class="muted mono">EC2_SECURITY_GROUP_ATTACHED_TO_ENI_PERIODIC</span></td><td>9</td></tr>
+      <tr><td><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a> <span class="muted mono">EC2_INSTANCE_MULTIPLE_ENI_CHECK</span></td><td>7</td></tr>
+      <tr><td><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted mono">NACL_NO_UNRESTRICTED_SSH_RDP</span></td><td>7</td></tr>
+      <tr><td><a href="/rules/ec2-no-amazon-key-pair/">ec2-no-amazon-key-pair</a> <span class="muted mono">EC2_NO_AMAZON_KEY_PAIR</span></td><td>6</td></tr>
+      <tr><td><a href="/rules/ec2-security-group-attached-to-eni/">ec2-security-group-attached-to-eni</a> <span class="muted mono">EC2_SECURITY_GROUP_ATTACHED_TO_ENI</span></td><td>6</td></tr>
+      <tr><td><a href="/rules/ec2-token-hop-limit-check/">ec2-token-hop-limit-check</a> <span class="muted mono">EC2_TOKEN_HOP_LIMIT_CHECK</span></td><td>5</td></tr>
+      <tr><td><a href="/rules/service-vpc-endpoint-enabled/">service-vpc-endpoint-enabled</a> <span class="muted mono">SERVICE_VPC_ENDPOINT_ENABLED</span></td><td>4</td></tr>
+      <tr><td><a href="/rules/ec2-launch-template-public-ip-disabled/">ec2-launch-template-public-ip-disabled</a> <span class="muted mono">EC2_LAUNCH_TEMPLATE_PUBLIC_IP_DISABLED</span></td><td>3</td></tr>
+      <tr><td><a href="/rules/ec2-client-vpn-not-authorize-all/">ec2-client-vpn-not-authorize-all</a> <span class="muted mono">EC2_CLIENT_VPN_NOT_AUTHORIZE_ALL</span></td><td>2</td></tr>
+      <tr><td><a href="/rules/ec2-instance-launched-with-allowed-ami/">ec2-instance-launched-with-allowed-ami</a> <span class="muted mono">EC2_INSTANCE_LAUNCHED_WITH_ALLOWED_AMI</span></td><td>2</td></tr>
+      <tr><td><a href="/rules/ec2-launch-template-imdsv2-check/">ec2-launch-template-imdsv2-check</a> <span class="muted mono">EC2_LAUNCH_TEMPLATE_IMDSV2_CHECK</span></td><td>2</td></tr>
+      <tr><td><a href="/rules/approved-amis-by-tag/">approved-amis-by-tag</a> <span class="muted mono">APPROVED_AMIS_BY_TAG</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/desired-instance-tenancy/">desired-instance-tenancy</a> <span class="muted mono">DESIRED_INSTANCE_TENANCY</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/desired-instance-type/">desired-instance-type</a> <span class="muted mono">DESIRED_INSTANCE_TYPE</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ebs-resources-in-logically-air-gapped-vault-1985/">ebs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted mono">EBS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a> <span class="muted mono">EC2_CAPACITY_RESERVATION_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a> <span class="muted mono">EC2_DHCP_OPTIONS_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a> <span class="muted mono">EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-fleet-tagged/">ec2-fleet-tagged</a> <span class="muted mono">EC2_FLEET_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-launch-templates-ebs-volume-encrypted/">ec2-launch-templates-ebs-volume-encrypted</a> <span class="muted mono">EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-launch-template-tagged/">ec2-launch-template-tagged</a> <span class="muted mono">EC2_LAUNCH_TEMPLATE_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-paravirtual-instance-check/">ec2-paravirtual-instance-check</a> <span class="muted mono">EC2_PARAVIRTUAL_INSTANCE_CHECK</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-prefix-list-tagged/">ec2-prefix-list-tagged</a> <span class="muted mono">EC2_PREFIX_LIST_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-resources-in-logically-air-gapped-vault-1985/">ec2-resources-in-logically-air-gapped-vault-1985</a> <span class="muted mono">EC2_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-spot-fleet-request-ct-encryption-at-rest/">ec2-spot-fleet-request-ct-encryption-at-rest</a> <span class="muted mono">EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ec2-transit-gateway-auto-vpc-attach-disabled/">ec2-transit-gateway-auto-vpc-attach-disabled</a> <span class="muted mono">EC2_TRANSIT_GATEWAY_AUTO_VPC_ATTACH_DISABLED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/configruleforvolumetags/">ConfigRuleForVolumeTags</a> <span class="muted mono">REQUIRED_TAGS</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/virtualmachine-resources-protected-by-backup-plan/">virtualmachine-resources-protected-by-backup-plan</a> <span class="muted mono">VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sire-ia-ra-vpc-sg-port-restriction-check/">sire-ia-ra-vpc-sg-port-restriction-check</a> <span class="muted mono">VPC_SG_PORT_RESTRICTION_CHECK</span></td><td>1</td></tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

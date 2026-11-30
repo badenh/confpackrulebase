@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Managed packs — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Managed conformance packs</h1>
+<p class="page-intro"><a href="https://docs.aws.amazon.com/config/latest/developerguide/managed-conformance-pack-catalog.html" rel="noopener">AWS Config managed</a> conformance packs — deployed and updated by AWS Config, no template to maintain. Click a pack for rules, AWS docs link, and related custom packs.</p>
+
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every managed pack with its source identifier, total rule count, and how many of those rules we also see in the custom corpus.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Pack</th><td>Managed pack display name. Links to detail (rules, AWS docs, related custom packs).</td></tr>
+          <tr><th scope="row">Source identifier</th><td>The AWS Config managed conformance pack identifier (used when deploying).</td></tr>
+          <tr><th scope="row">Rules</th><td>Total AWS Config rules listed in the managed pack.</td></tr>
+          <tr><th scope="row">Known</th><td>Of those rules, how many are also present in the github sample corpus we index.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Pack</th><th>Source identifier</th><th>Rules</th><th>Known</th></tr></thead>
+  <tbody>
+      <tr>
+        <td><a href="/managed/managed-cpack-cri-profile-v2/">Cyber Risk Institute (CRI) Profile v2</a></td>
+        <td class="mono">CRI_PROFILE_V2</td>
+        <td>723</td>
+        <td>380</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-nist-sp-800-53-r5/">NIST SP 800-53 Rev. 5</a></td>
+        <td class="mono">NIST_SP_800_53_R5</td>
+        <td>405</td>
+        <td>222</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-fedramp-r5-high/">FedRAMP Rev. 5 - High Baseline</a></td>
+        <td class="mono">FEDRAMP_R5_HIGH</td>
+        <td>373</td>
+        <td>194</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-fedramp-r5-moderate/">FedRAMP Rev. 5 - Moderate Baseline</a></td>
+        <td class="mono">FEDRAMP_R5_MODERATE</td>
+        <td>368</td>
+        <td>192</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-pci-dss-v4/">Payment Card Industry Data Security Standard (PCI DSS) v4</a></td>
+        <td class="mono">PCI_DSS_V4</td>
+        <td>351</td>
+        <td>235</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10/">AWS Well-Architected Framework (WAF) v10</a></td>
+        <td class="mono">AWS_WAF_V10</td>
+        <td>334</td>
+        <td>183</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-fedramp-r5-low/">FedRAMP Rev. 5 - Low Baseline</a></td>
+        <td class="mono">FEDRAMP_R5_LOW</td>
+        <td>306</td>
+        <td>140</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-soc-2-2023/">SOC 2 - AICPA Trust Services Criteria</a></td>
+        <td class="mono">SOC_2_2023</td>
+        <td>290</td>
+        <td>142</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-cis-v8-ig3/">CIS Critical Security Controls v8 - Implementation Group 3 (IG3)</a></td>
+        <td class="mono">CIS_V8_IG3</td>
+        <td>259</td>
+        <td>122</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-eu-ai-act/">EU Artificial Intelligence Act (EU AI Act)</a></td>
+        <td class="mono">EU_AI_ACT</td>
+        <td>258</td>
+        <td>221</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-iso-42001-2023/">ISO/IEC 42001:2023</a></td>
+        <td class="mono">ISO_42001_2023</td>
+        <td>258</td>
+        <td>221</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-nist-ai-rmf/">NIST AI Risk Management Framework (AI RMF)</a></td>
+        <td class="mono">NIST_AI_RMF</td>
+        <td>258</td>
+        <td>221</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-nist-sp-800-171-r2/">NIST SP 800-171 Rev. 2</a></td>
+        <td class="mono">NIST_SP_800_171_R2</td>
+        <td>254</td>
+        <td>110</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-cis-v8-ig2/">CIS Critical Security Controls v8 - Implementation Group 2 (IG2)</a></td>
+        <td class="mono">CIS_V8_IG2</td>
+        <td>253</td>
+        <td>121</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-cmmc-level-2/">Cybersecurity Maturity Model Certification (CMMC) 2.0 - Level 2</a></td>
+        <td class="mono">CMMC_LEVEL_2</td>
+        <td>251</td>
+        <td>107</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-security/">AWS Well-Architected Framework (WAF) v10 - Security Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_SECURITY</td>
+        <td>186</td>
+        <td>118</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-cis-v8-ig1/">CIS Critical Security Controls v8 - Implementation Group 1 (IG1)</a></td>
+        <td class="mono">CIS_V8_IG1</td>
+        <td>159</td>
+        <td>53</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-iso-27001-annex-a-2022/">ISO/IEC 27001:2022 - Annex A</a></td>
+        <td class="mono">ISO_27001_ANNEX_A_2022</td>
+        <td>157</td>
+        <td>105</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-cost-optimization/">AWS Well-Architected Framework (WAF) v10 - Cost Optimization Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_COST_OPTIMIZATION</td>
+        <td>75</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-reliability/">AWS Well-Architected Framework (WAF) v10 - Reliability Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_RELIABILITY</td>
+        <td>60</td>
+        <td>41</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-operational-excellence/">AWS Well-Architected Framework (WAF) v10 - Operational Excellence Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_OPERATIONAL_EXCELLENCE</td>
+        <td>17</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-sustainability/">AWS Well-Architected Framework (WAF) v10 - Sustainability Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_SUSTAINABILITY</td>
+        <td>8</td>
+        <td>6</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-performance-efficiency/">AWS Well-Architected Framework (WAF) v10 - Performance Efficiency Pillar</a></td>
+        <td class="mono">AWS_WAF_V10_PERFORMANCE_EFFICIENCY</td>
+        <td>6</td>
+        <td>3</td>
+      </tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

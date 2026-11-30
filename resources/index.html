@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resource types — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Targeted resources</h1>
+<p class="page-intro">AWS resource types that rules target, e.g. <code>AWS::S3::Bucket</code>. Click a resource to see the rules that evaluate it.</p>
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#distribution">Distribution</a>
+  <a href="#data-table">Data table</a>
+</nav>
+
+<h2 id="distribution">Distribution</h2>
+<p class="muted">One bar per resource type, height = number of rules targeting it; hover a bar for the name and count.</p>
+<div class="vbars dense">
+    <a class="vcol" href="/resources/aws-s3-bucket/" data-label="AWS::S3::Bucket: 21 rules">
+      <div class="vtrack"><div class="vfill" style="height: 100.0%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-rds-dbinstance/" data-label="AWS::RDS::DBInstance: 14 rules">
+      <div class="vtrack"><div class="vfill" style="height: 66.66666666666667%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-cloudfront-distribution/" data-label="AWS::CloudFront::Distribution: 12 rules">
+      <div class="vtrack"><div class="vfill" style="height: 57.142857142857146%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-instance/" data-label="AWS::EC2::Instance: 12 rules">
+      <div class="vtrack"><div class="vfill" style="height: 57.142857142857146%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-redshift-cluster/" data-label="AWS::Redshift::Cluster: 10 rules">
+      <div class="vtrack"><div class="vfill" style="height: 47.61904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-rds-dbcluster/" data-label="AWS::RDS::DBCluster: 9 rules">
+      <div class="vtrack"><div class="vfill" style="height: 42.857142857142854%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticloadbalancing-loadbalancer/" data-label="AWS::ElasticLoadBalancing::LoadBalancer: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 38.095238095238095%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-opensearch-domain/" data-label="AWS::OpenSearch::Domain: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 38.095238095238095%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-securitygroup/" data-label="AWS::EC2::SecurityGroup: 7 rules">
+      <div class="vtrack"><div class="vfill" style="height: 33.333333333333336%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ecs-taskdefinition/" data-label="AWS::ECS::TaskDefinition: 7 rules">
+      <div class="vtrack"><div class="vfill" style="height: 33.333333333333336%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticloadbalancingv2-loadbalancer/" data-label="AWS::ElasticLoadBalancingV2::LoadBalancer: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-codebuild-project/" data-label="AWS::CodeBuild::Project: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-dynamodb-table/" data-label="AWS::DynamoDB::Table: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-volume/" data-label="AWS::EC2::Volume: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-eks-cluster/" data-label="AWS::EKS::Cluster: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-lambda-function/" data-label="AWS::Lambda::Function: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 28.571428571428573%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-apigateway-stage/" data-label="AWS::ApiGateway::Stage: 5 rules">
+      <div class="vtrack"><div class="vfill" style="height: 23.80952380952381%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-guardduty-detector/" data-label="AWS::GuardDuty::Detector: 5 rules">
+      <div class="vtrack"><div class="vfill" style="height: 23.80952380952381%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-secretsmanager-secret/" data-label="AWS::SecretsManager::Secret: 5 rules">
+      <div class="vtrack"><div class="vfill" style="height: 23.80952380952381%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-autoscaling-autoscalinggroup/" data-label="AWS::AutoScaling::AutoScalingGroup: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 19.047619047619047%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-iam-user/" data-label="AWS::IAM::User: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 19.047619047619047%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-autoscaling-launchconfiguration/" data-label="AWS::AutoScaling::LaunchConfiguration: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticbeanstalk-environment/" data-label="AWS::ElasticBeanstalk::Environment: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-cloudwatch-alarm/" data-label="AWS::CloudWatch::Alarm: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-codedeploy-deploymentgroup/" data-label="AWS::CodeDeploy::DeploymentGroup: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-rds-dbclustersnapshot/" data-label="AWS::RDS::DBClusterSnapshot: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ecr-repository/" data-label="AWS::ECR::Repository: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-efs-filesystem/" data-label="AWS::EFS::FileSystem: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-iam-policy/" data-label="AWS::IAM::Policy: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-iam-group/" data-label="AWS::IAM::Group: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-networkfirewall-firewallpolicy/" data-label="AWS::NetworkFirewall::FirewallPolicy: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.285714285714286%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-acm-certificate/" data-label="AWS::ACM::Certificate: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-appsync-graphqlapi/" data-label="AWS::AppSync::GraphQLApi: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-backup-recoverypoint/" data-label="AWS::Backup::RecoveryPoint: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-codepipeline-pipeline/" data-label="AWS::CodePipeline::Pipeline: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-dax-cluster/" data-label="AWS::DAX::Cluster: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-dms-endpoint/" data-label="AWS::DMS::Endpoint: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-launchtemplate/" data-label="AWS::EC2::LaunchTemplate: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-efs-accesspoint/" data-label="AWS::EFS::AccessPoint: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticsearch-domain/" data-label="AWS::Elasticsearch::Domain: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-account/" data-label="AWS::::Account: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-iam-role/" data-label="AWS::IAM::Role: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-amazonmq-broker/" data-label="AWS::AmazonMQ::Broker: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-networkacl/" data-label="AWS::EC2::NetworkAcl: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-rds-dbsnapshot/" data-label="AWS::RDS::DBSnapshot: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-s3-accesspoint/" data-label="AWS::S3::AccessPoint: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-sns-topic/" data-label="AWS::SNS::Topic: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-wafv2-rulegroup/" data-label="AWS::WAFv2::RuleGroup: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-waf-webacl/" data-label="AWS::WAF::WebACL: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.523809523809524%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-acmpca-certificateauthority/" data-label="AWS::ACMPCA::CertificateAuthority: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-apigateway-restapi/" data-label="AWS::ApiGateway::RestApi: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-apigatewayv2-stage/" data-label="AWS::ApiGatewayV2::Stage: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-appmesh-virtualgateway/" data-label="AWS::AppMesh::VirtualGateway: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-appmesh-virtualnode/" data-label="AWS::AppMesh::VirtualNode: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-backup-backupplan/" data-label="AWS::Backup::BackupPlan: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-backup-backupvault/" data-label="AWS::Backup::BackupVault: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-cloudformation-stack/" data-label="AWS::CloudFormation::Stack: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-cloudtrail-trail/" data-label="AWS::CloudTrail::Trail: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-logs-loggroup/" data-label="AWS::Logs::LogGroup: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-snapshot/" data-label="AWS::EC2::Snapshot: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-clientvpnendpoint/" data-label="AWS::EC2::ClientVpnEndpoint: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ssm-managedinstanceinventory/" data-label="AWS::SSM::ManagedInstanceInventory: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ssm-associationcompliance/" data-label="AWS::SSM::AssociationCompliance: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ssm-patchcompliance/" data-label="AWS::SSM::PatchCompliance: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ecs-cluster/" data-label="AWS::ECS::Cluster: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ecs-service/" data-label="AWS::ECS::Service: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-eip/" data-label="AWS::EC2::EIP: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticache-cachecluster/" data-label="AWS::ElastiCache::CacheCluster: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-elasticache-replicationgroup/" data-label="AWS::ElastiCache::ReplicationGroup: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-internetgateway/" data-label="AWS::EC2::InternetGateway: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-kinesis-stream/" data-label="AWS::Kinesis::Stream: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-kms-key/" data-label="AWS::KMS::Key: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-msk-cluster/" data-label="AWS::MSK::Cluster: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-networkfirewall-loggingconfiguration/" data-label="AWS::NetworkFirewall::LoggingConfiguration: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-networkfirewall-rulegroup/" data-label="AWS::NetworkFirewall::RuleGroup: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-routetable/" data-label="AWS::EC2::RouteTable: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-s3-accountpublicaccessblock/" data-label="AWS::S3::AccountPublicAccessBlock: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-servicecatalog-portfolio/" data-label="AWS::ServiceCatalog::Portfolio: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ssm-document/" data-label="AWS::SSM::Document: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-stepfunctions-statemachine/" data-label="AWS::StepFunctions::StateMachine: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-subnet/" data-label="AWS::EC2::Subnet: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-transfer-server/" data-label="AWS::Transfer::Server: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-ec2-vpnconnection/" data-label="AWS::EC2::VPNConnection: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-wafv2-webacl/" data-label="AWS::WAFv2::WebACL: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-waf-rulegroup/" data-label="AWS::WAF::RuleGroup: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-waf-rule/" data-label="AWS::WAF::Rule: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-wafregional-rulegroup/" data-label="AWS::WAFRegional::RuleGroup: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-wafregional-rule/" data-label="AWS::WAFRegional::Rule: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+    <a class="vcol" href="/resources/aws-wafregional-webacl/" data-label="AWS::WAFRegional::WebACL: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 4.761904761904762%"></div></div>
+    </a>
+</div>
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every resource type with its rule count; click a row to see the rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Targeted resource</th><td>Fully-qualified AWS resource type (service::category::type). Links to detail.</td></tr>
+          <tr><th scope="row">Rules</th><td>Number of canonical rules that declare this resource type in their scope.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Targeted resource</th><th>Rules</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/resources/aws-s3-bucket/">AWS::S3::Bucket</a></td><td>21</td></tr>
+      <tr><td><a href="/resources/aws-rds-dbinstance/">AWS::RDS::DBInstance</a></td><td>14</td></tr>
+      <tr><td><a href="/resources/aws-cloudfront-distribution/">AWS::CloudFront::Distribution</a></td><td>12</td></tr>
+      <tr><td><a href="/resources/aws-ec2-instance/">AWS::EC2::Instance</a></td><td>12</td></tr>
+      <tr><td><a href="/resources/aws-redshift-cluster/">AWS::Redshift::Cluster</a></td><td>10</td></tr>
+      <tr><td><a href="/resources/aws-rds-dbcluster/">AWS::RDS::DBCluster</a></td><td>9</td></tr>
+      <tr><td><a href="/resources/aws-elasticloadbalancing-loadbalancer/">AWS::ElasticLoadBalancing::LoadBalancer</a></td><td>8</td></tr>
+      <tr><td><a href="/resources/aws-opensearch-domain/">AWS::OpenSearch::Domain</a></td><td>8</td></tr>
+      <tr><td><a href="/resources/aws-ec2-securitygroup/">AWS::EC2::SecurityGroup</a></td><td>7</td></tr>
+      <tr><td><a href="/resources/aws-ecs-taskdefinition/">AWS::ECS::TaskDefinition</a></td><td>7</td></tr>
+      <tr><td><a href="/resources/aws-elasticloadbalancingv2-loadbalancer/">AWS::ElasticLoadBalancingV2::LoadBalancer</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-codebuild-project/">AWS::CodeBuild::Project</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-dynamodb-table/">AWS::DynamoDB::Table</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-ec2-volume/">AWS::EC2::Volume</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-eks-cluster/">AWS::EKS::Cluster</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-lambda-function/">AWS::Lambda::Function</a></td><td>6</td></tr>
+      <tr><td><a href="/resources/aws-apigateway-stage/">AWS::ApiGateway::Stage</a></td><td>5</td></tr>
+      <tr><td><a href="/resources/aws-guardduty-detector/">AWS::GuardDuty::Detector</a></td><td>5</td></tr>
+      <tr><td><a href="/resources/aws-secretsmanager-secret/">AWS::SecretsManager::Secret</a></td><td>5</td></tr>
+      <tr><td><a href="/resources/aws-autoscaling-autoscalinggroup/">AWS::AutoScaling::AutoScalingGroup</a></td><td>4</td></tr>
+      <tr><td><a href="/resources/aws-iam-user/">AWS::IAM::User</a></td><td>4</td></tr>
+      <tr><td><a href="/resources/aws-autoscaling-launchconfiguration/">AWS::AutoScaling::LaunchConfiguration</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-elasticbeanstalk-environment/">AWS::ElasticBeanstalk::Environment</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-cloudwatch-alarm/">AWS::CloudWatch::Alarm</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-codedeploy-deploymentgroup/">AWS::CodeDeploy::DeploymentGroup</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-rds-dbclustersnapshot/">AWS::RDS::DBClusterSnapshot</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-ecr-repository/">AWS::ECR::Repository</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-efs-filesystem/">AWS::EFS::FileSystem</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-iam-policy/">AWS::IAM::Policy</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-iam-group/">AWS::IAM::Group</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-networkfirewall-firewallpolicy/">AWS::NetworkFirewall::FirewallPolicy</a></td><td>3</td></tr>
+      <tr><td><a href="/resources/aws-acm-certificate/">AWS::ACM::Certificate</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-appsync-graphqlapi/">AWS::AppSync::GraphQLApi</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-backup-recoverypoint/">AWS::Backup::RecoveryPoint</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-codepipeline-pipeline/">AWS::CodePipeline::Pipeline</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-dax-cluster/">AWS::DAX::Cluster</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-dms-endpoint/">AWS::DMS::Endpoint</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-ec2-launchtemplate/">AWS::EC2::LaunchTemplate</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-efs-accesspoint/">AWS::EFS::AccessPoint</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-elasticsearch-domain/">AWS::Elasticsearch::Domain</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-account/">AWS::::Account</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-iam-role/">AWS::IAM::Role</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-amazonmq-broker/">AWS::AmazonMQ::Broker</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-ec2-networkacl/">AWS::EC2::NetworkAcl</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-rds-dbsnapshot/">AWS::RDS::DBSnapshot</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-s3-accesspoint/">AWS::S3::AccessPoint</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-sns-topic/">AWS::SNS::Topic</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-wafv2-rulegroup/">AWS::WAFv2::RuleGroup</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-waf-webacl/">AWS::WAF::WebACL</a></td><td>2</td></tr>
+      <tr><td><a href="/resources/aws-acmpca-certificateauthority/">AWS::ACMPCA::CertificateAuthority</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-apigateway-restapi/">AWS::ApiGateway::RestApi</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-apigatewayv2-stage/">AWS::ApiGatewayV2::Stage</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-appmesh-virtualgateway/">AWS::AppMesh::VirtualGateway</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-appmesh-virtualnode/">AWS::AppMesh::VirtualNode</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-backup-backupplan/">AWS::Backup::BackupPlan</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-backup-backupvault/">AWS::Backup::BackupVault</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-cloudformation-stack/">AWS::CloudFormation::Stack</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-cloudtrail-trail/">AWS::CloudTrail::Trail</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-logs-loggroup/">AWS::Logs::LogGroup</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-snapshot/">AWS::EC2::Snapshot</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-clientvpnendpoint/">AWS::EC2::ClientVpnEndpoint</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ssm-managedinstanceinventory/">AWS::SSM::ManagedInstanceInventory</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ssm-associationcompliance/">AWS::SSM::AssociationCompliance</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ssm-patchcompliance/">AWS::SSM::PatchCompliance</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ecs-cluster/">AWS::ECS::Cluster</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ecs-service/">AWS::ECS::Service</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-eip/">AWS::EC2::EIP</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-elasticache-cachecluster/">AWS::ElastiCache::CacheCluster</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-elasticache-replicationgroup/">AWS::ElastiCache::ReplicationGroup</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-internetgateway/">AWS::EC2::InternetGateway</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-kinesis-stream/">AWS::Kinesis::Stream</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-kms-key/">AWS::KMS::Key</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-msk-cluster/">AWS::MSK::Cluster</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-networkfirewall-loggingconfiguration/">AWS::NetworkFirewall::LoggingConfiguration</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-networkfirewall-rulegroup/">AWS::NetworkFirewall::RuleGroup</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-routetable/">AWS::EC2::RouteTable</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-s3-accountpublicaccessblock/">AWS::S3::AccountPublicAccessBlock</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-servicecatalog-portfolio/">AWS::ServiceCatalog::Portfolio</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ssm-document/">AWS::SSM::Document</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-stepfunctions-statemachine/">AWS::StepFunctions::StateMachine</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-subnet/">AWS::EC2::Subnet</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-transfer-server/">AWS::Transfer::Server</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-ec2-vpnconnection/">AWS::EC2::VPNConnection</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-wafv2-webacl/">AWS::WAFv2::WebACL</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-waf-rulegroup/">AWS::WAF::RuleGroup</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-waf-rule/">AWS::WAF::Rule</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-wafregional-rulegroup/">AWS::WAFRegional::RuleGroup</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-wafregional-rule/">AWS::WAFRegional::Rule</a></td><td>1</td></tr>
+      <tr><td><a href="/resources/aws-wafregional-webacl/">AWS::WAFRegional::WebACL</a></td><td>1</td></tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operational-Best-Practices-for-Compute-Services — Packs</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/packs/">Packs</a> / <span>Operational-Best-Practices-for-Compute-Services</span></nav>
+<h1>Operational-Best-Practices-for-Compute-Services</h1>
+<p class="page-intro">Everything we know about this sample conformance pack: its hand-curated annotations, source links, nearest sibling packs by rule overlap, and the full rule list.</p>
+<p class="muted mono">Operational-Best-Practices-for-Compute-Services.yaml</p>
+
+<section class="meta">
+  <dl>
+    <dt>Type</dt><dd><a href="/custom/">Custom (sample template)</a></dd>
+<dt>Country</dt><dd><a href="/countries/cloud/">cloud</a></dd><dt>Industry</dt><dd><a href="/industries/aws/">AWS</a></dd><dt>Standard</dt><dd><a href="/standards/compute-services/">Compute Services</a></dd>    <dt>Source</dt><dd><a href="https://github.com/awslabs/aws-config-rules/blob/master/aws-config-conformance-packs/Operational-Best-Practices-for-Compute-Services.yaml" rel="noopener">GitHub</a></dd>
+<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-Compute-Services.html" rel="noopener">Operational Best Practices for Compute Services</a></dd>    <dt>Rules</dt><dd>35</dd>
+    <dt>Exclusive</dt><dd>0 (0.0%)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Related managed packs — Similarity Score (Jaccard)</h2>
+  <details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Managed pack</th><td>AWS-managed conformance pack with overlapping rules. Links to managed detail.</td></tr>
+          <tr><th scope="row">Similarity Score (Jaccard)</th><td>Similarity of the rule sets. Low scores are expected — managed and sample catalogs are curated independently.</td></tr>
+          <tr><th scope="row">Shared</th><td>Rules present in both packs.</td></tr>
+          <tr><th scope="row">Union</th><td>Distinct rules across the two packs combined.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+  <table class="data">
+    <thead><tr><th>Managed pack</th><th>Similarity Score (Jaccard)</th><th>Shared</th><th>Union</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-sustainability/">AWS Well-Architected Framework (WAF) v10 - Sustainability Pillar</a></td>
+        <td>0.075</td>
+        <td>3</td>
+        <td>40</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-performance-efficiency/">AWS Well-Architected Framework (WAF) v10 - Performance Efficiency Pillar</a></td>
+        <td>0.025</td>
+        <td>1</td>
+        <td>40</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+
+<section>
+  <h2>All rules (35)</h2>
+  <ul class="columns-2">
+      <li><a href="/rules/autoscaling-capacity-rebalancing/">autoscaling-capacity-rebalancing</a></li>
+      <li><a href="/rules/autoscaling-group-elb-healthcheck-required/">autoscaling-group-elb-healthcheck-required</a></li>
+      <li><a href="/rules/autoscaling-launchconfig-requires-imdsv2/">autoscaling-launchconfig-requires-imdsv2</a></li>
+      <li><a href="/rules/autoscaling-launch-config-hop-limit/">autoscaling-launch-config-hop-limit</a></li>
+      <li><a href="/rules/autoscaling-launch-config-public-ip-disabled/">autoscaling-launch-config-public-ip-disabled</a></li>
+      <li><a href="/rules/autoscaling-multiple-az/">autoscaling-multiple-az</a></li>
+      <li><a href="/rules/autoscaling-multiple-instance-types/">autoscaling-multiple-instance-types</a></li>
+      <li><a href="/rules/cloudwatch-alarm-resource-check/">cloudwatch-alarm-resource-check</a></li>
+      <li><a href="/rules/ebs-in-backup-plan/">ebs-in-backup-plan</a></li>
+      <li><a href="/rules/ebs-optimized-instance/">ebs-optimized-instance</a></li>
+      <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a></li>
+      <li><a href="/rules/ec2-ebs-encryption-by-default/">ec2-ebs-encryption-by-default</a></li>
+      <li><a href="/rules/ec2-imdsv2-check/">ec2-imdsv2-check</a></li>
+      <li><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a></li>
+      <li><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a></li>
+      <li><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a></li>
+      <li><a href="/rules/ec2-instance-no-public-ip/">ec2-instance-no-public-ip</a></li>
+      <li><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a></li>
+      <li><a href="/rules/ec2-managedinstance-association-compliance-status-check/">ec2-managedinstance-association-compliance-status-check</a></li>
+      <li><a href="/rules/ec2-managedinstance-patch-compliance-status-check/">ec2-managedinstance-patch-compliance-status-check</a></li>
+      <li><a href="/rules/ec2-no-amazon-key-pair/">ec2-no-amazon-key-pair</a></li>
+      <li><a href="/rules/ec2-security-group-attached-to-eni-periodic/">ec2-security-group-attached-to-eni-periodic</a></li>
+      <li><a href="/rules/ec2-stopped-instance/">ec2-stopped-instance</a></li>
+      <li><a href="/rules/ec2-token-hop-limit-check/">ec2-token-hop-limit-check</a></li>
+      <li><a href="/rules/ec2-volume-inuse-check/">ec2-volume-inuse-check</a></li>
+      <li><a href="/rules/eip-attached/">eip-attached</a></li>
+      <li><a href="/rules/encrypted-volumes/">encrypted-volumes</a></li>
+      <li><a href="/rules/restricted-ssh/">restricted-ssh</a></li>
+      <li><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a></li>
+      <li><a href="/rules/lambda-concurrency-check/">lambda-concurrency-check</a></li>
+      <li><a href="/rules/lambda-dlq-check/">lambda-dlq-check</a></li>
+      <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a></li>
+      <li><a href="/rules/lambda-inside-vpc/">lambda-inside-vpc</a></li>
+      <li><a href="/rules/lambda-vpc-multi-az-check/">lambda-vpc-multi-az-check</a></li>
+      <li><a href="/rules/service-vpc-endpoint-enabled/">service-vpc-endpoint-enabled</a></li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

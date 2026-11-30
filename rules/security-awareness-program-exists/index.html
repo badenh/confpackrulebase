@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>security-awareness-program-exists — Rules</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/rules/">Rules</a> / <span>security-awareness-program-exists</span></nav>
+<h1>security-awareness-program-exists</h1>
+<p class="muted mono">AWS_CONFIG_PROCESS_CHECK</p>
+
+<section class="meta">
+  <dl>
+    <dt>Service</dt><dd><a href="/services/config/">Config</a></dd>
+    <dt>Tier</dt><dd><span class="badge tier-common">common</span></dd>
+    <dt>Trigger</dt><dd>periodic</dd>
+    <dt>Appears in</dt><dd>30 packs</dd>
+    <dt>Owner</dt><dd>AWS</dd>
+    <dt>First seen</dt><dd>2026-11-26T00-46-07Z</dd>
+    <dt>Last seen</dt><dd>2026-11-30T05-09-47Z</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Description</h2>
+  <p>Ensure no network ACLs allow public ingress to the remote server administration ports. Within the VPC section of the console, ensure there are network ACLs with a source of &#39;0.0.0.0/0&#39; with allowing ports or port ranges including remote server admin ports.</p>
+</section>
+
+
+<section>
+  <h2>Name variants (37)</h2>
+  <ul class="chips">
+<li class="mono">account-contact-details-configured</li><li class="mono">account-security-contact-configured</li><li class="mono">account-security-questions-configured</li><li class="mono">alarm-aws-config-change</li><li class="mono">alarm-cloudtrail-config-change</li><li class="mono">alarm-console-auth-failures</li><li class="mono">alarm-iam-policy-change</li><li class="mono">alarm-kms-disable-or-delete-cmk</li><li class="mono">alarm-organizations-change</li><li class="mono">alarm-root-account-use</li><li class="mono">alarm-s3-bucket-policy-change</li><li class="mono">alarm-sign-in-without-mfa</li><li class="mono">alarm-unauthorized-api-calls</li><li class="mono">alarm-vpc-change</li><li class="mono">alarm-vpc-nacl-change</li><li class="mono">alarm-vpc-network-gateway-change</li><li class="mono">alarm-vpc-route-table-change</li><li class="mono">alarm-vpc-secrity-group-change</li><li class="mono">annual-risk-assessment-performed</li><li class="mono">audit-log-policy-exists</li><li class="mono">config-enabled-all-regions</li><li class="mono">ec2-instance-role-assigned</li><li class="mono">iam-access-analyzer-enabled</li><li class="mono">iam-central-user-management</li><li class="mono">iam-expired-certificates</li><li class="mono">iam-support-role-created</li><li class="mono">iam-user-console-and-api-access-at-creation</li><li class="mono">iam-user-single-access-key</li><li class="mono">response-plan-exists-maintained</li><li class="mono">response-plan-tested</li><li class="mono">root-account-regular-use</li><li class="mono">security-awareness-program-exists</li><li class="mono">vpc-networkacl-open-admin-ports</li><li class="mono">vpc-peering-least-access</li><li class="mono">vuln-management-plan-exists</li><li class="mono">vuln-mitigated-accepted</li><li class="mono">vuln-scans-performed</li>  </ul>
+</section>
+
+
+
+<section>
+  <h2>Packs (30)</h2>
+  <ul class="pack-list">
+      <li><a href="/packs/operational-best-practices-for-nist-800-181/">Operational-Best-Practices-For-NIST-800-181.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-abs-ccigv2-material/">Operational-Best-Practices-for-ABS-CCIGv2-Material.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-abs-ccigv2-standard/">Operational-Best-Practices-for-ABS-CCIGv2-Standard.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-acsc-ism-part1/">Operational-Best-Practices-for-ACSC-ISM-Part1.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-apra-cpg-234/">Operational-Best-Practices-for-APRA-CPG-234.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-bnm-rmit/">Operational-Best-Practices-for-BNM-RMiT.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-ccn-ens-high/">Operational-Best-Practices-for-CCN-ENS-High.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-ccn-ens-low/">Operational-Best-Practices-for-CCN-ENS-Low.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-ccn-ens-medium/">Operational-Best-Practices-for-CCN-ENS-Medium.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-fb-v1-3-level1/">Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level1.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-fb-v1-3-level2/">Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-v1-3-level1/">Operational-Best-Practices-for-CIS-AWS-v1.3-Level1.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-v1-3-level2/">Operational-Best-Practices-for-CIS-AWS-v1.3-Level2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-v1-4-level1/">Operational-Best-Practices-for-CIS-AWS-v1.4-Level1.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-aws-v1-4-level2/">Operational-Best-Practices-for-CIS-AWS-v1.4-Level2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig1/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG1.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig2/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig3/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG3.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cisa-cyber-essentials/">Operational-Best-Practices-for-CISA-Cyber-Essentials.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cjis/">Operational-Best-Practices-for-CJIS.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-cmmc-2-0-level-2/">Operational-Best-Practices-for-CMMC-2.0-Level-2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-enisa-cybersecurity-guide/">Operational-Best-Practices-for-ENISA-Cybersecurity-Guide.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-hipaa-security/">Operational-Best-Practices-for-HIPAA-Security.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-irs-1075/">Operational-Best-Practices-for-IRS-1075.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-nbc-trmg/">Operational-Best-Practices-for-NBC-TRMG.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-ncsc-caf/">Operational-Best-Practices-for-NCSC-CAF.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-nist-1800-25/">Operational-Best-Practices-for-NIST-1800-25.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-nist-csf/">Operational-Best-Practices-for-NIST-CSF.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-nist-privacy-framework/">Operational-Best-Practices-for-NIST-Privacy-Framework.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-rbi-basic-cyber-security-framework/">Operational-Best-Practices-for-RBI-Basic-Cyber-Security-Framework.yaml</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Lenses</h2>
+<p><strong>Countries:</strong>
+<a href="/countries/australia/">Australia</a>, <a href="/countries/cambodia/">Cambodia</a>, <a href="/countries/eu/">EU</a>, <a href="/countries/india/">India</a>, <a href="/countries/malaysia/">Malaysia</a>, <a href="/countries/singapore/">Singapore</a>, <a href="/countries/spain/">Spain</a>, <a href="/countries/uk/">UK</a>, <a href="/countries/usa/">USA</a>, <a href="/countries/cloud/">cloud</a>, <a href="/countries/global/">global</a>  </p><p><strong>Industries:</strong>
+<a href="/industries/aws/">AWS</a>, <a href="/industries/defense/">defense</a>, <a href="/industries/finance/">finance</a>, <a href="/industries/general/">general</a>, <a href="/industries/healthcare/">healthcare</a>, <a href="/industries/public-sector/">public-sector</a>  </p><p><strong>Standards:</strong>
+<a href="/standards/abs-ccig/">ABS CCIG</a>, <a href="/standards/acsc-ism/">ACSC ISM</a>, <a href="/standards/apra-cpg-234/">APRA CPG 234</a>, <a href="/standards/bnm-rmit/">BNM RMiT</a>, <a href="/standards/cis-aws-fb-v1-3-l1/">CIS AWS FB v1.3 L1</a>, <a href="/standards/cis-aws-fb-v1-3-l2/">CIS AWS FB v1.3 L2</a>, <a href="/standards/cis-aws-v1-3-l1/">CIS AWS v1.3 L1</a>, <a href="/standards/cis-aws-v1-3-l2/">CIS AWS v1.3 L2</a>, <a href="/standards/cis-aws-v1-4-l1/">CIS AWS v1.4 L1</a>, <a href="/standards/cis-aws-v1-4-l2/">CIS AWS v1.4 L2</a>, <a href="/standards/cis-v8-ig1/">CIS v8 IG1</a>, <a href="/standards/cis-v8-ig2/">CIS v8 IG2</a>, <a href="/standards/cis-v8-ig3/">CIS v8 IG3</a>, <a href="/standards/cisa-cyber-essentials/">CISA Cyber Essentials</a>, <a href="/standards/cjis/">CJIS</a>, <a href="/standards/cmmc-2-0/">CMMC 2.0</a>, <a href="/standards/enisa-cybersecurity-guide/">ENISA Cybersecurity Guide</a>, <a href="/standards/ens/">ENS</a>, <a href="/standards/hipaa-security/">HIPAA Security</a>, <a href="/standards/irs-1075/">IRS 1075</a>, <a href="/standards/nbc-trmg/">NBC TRMG</a>, <a href="/standards/ncsc-caf/">NCSC CAF</a>, <a href="/standards/nist-1800-25/">NIST 1800-25</a>, <a href="/standards/nist-800-181/">NIST 800-181</a>, <a href="/standards/nist-csf/">NIST CSF</a>, <a href="/standards/nist-privacy-framework/">NIST Privacy Framework</a>, <a href="/standards/rbi/">RBI</a>  </p></section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

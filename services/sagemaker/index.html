@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SageMaker — Services</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/services/">Services</a> / <span>SageMaker</span></nav>
+<h1>SageMaker</h1>
+<p class="page-intro">All canonical AWS Config rules whose source identifier starts with <code>SageMaker</code>. Sorted by how widely each rule is reused across packs.</p>
+<p class="muted">20 rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Rule</th><td>Canonical rule name; muted text is the source identifier.</td></tr>
+          <tr><th scope="row">Packs</th><td>Number of sample packs that include the rule.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Rule</th><th>Packs</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/rules/sagemaker-notebook-no-direct-internet-access/">sagemaker-notebook-no-direct-internet-access</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS</span></td><td>57</td></tr>
+      <tr><td><a href="/rules/sagemaker-endpoint-configuration-kms-key-configured/">sagemaker-endpoint-configuration-kms-key-configured</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIGURATION_KMS_KEY_CONFIGURED</span></td><td>51</td></tr>
+      <tr><td><a href="/rules/sagemaker-notebook-instance-kms-key-configured/">sagemaker-notebook-instance-kms-key-configured</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_KMS_KEY_CONFIGURED</span></td><td>51</td></tr>
+      <tr><td><a href="/rules/sagemaker-app-image-config-tagged/">sagemaker-app-image-config-tagged</a> <span class="muted mono">SAGEMAKER_APP_IMAGE_CONFIG_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a> <span class="muted mono">SAGEMAKER_DOMAIN_IN_VPC</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a> <span class="muted mono">SAGEMAKER_DOMAIN_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-endpoint-config-prod-instance-count/">sagemaker-endpoint-config-prod-instance-count</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIG_PROD_INSTANCE_COUNT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-featuregroup-description/">sagemaker-featuregroup-description</a> <span class="muted mono">SAGEMAKER_FEATUREGROUP_DESCRIPTION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-featuregroup-encryption-at-rest/">sagemaker-featuregroup-encryption-at-rest</a> <span class="muted mono">SAGEMAKER_FEATUREGROUP_ENCRYPTION_AT_REST</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-featuregroup-online-store-encryption/">sagemaker-featuregroup-online-store-encryption</a> <span class="muted mono">SAGEMAKER_FEATUREGROUP_ONLINE_STORE_ENCRYPTION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a> <span class="muted mono">SAGEMAKER_FEATURE_GROUP_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-image-description/">sagemaker-image-description</a> <span class="muted mono">SAGEMAKER_IMAGE_DESCRIPTION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-image-tagged/">sagemaker-image-tagged</a> <span class="muted mono">SAGEMAKER_IMAGE_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a> <span class="muted mono">SAGEMAKER_MODEL_IN_VPC</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a> <span class="muted mono">SAGEMAKER_MODEL_ISOLATION_ENABLED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-multicontainer-private-registry/">sagemaker-model-multicontainer-private-registry</a> <span class="muted mono">SAGEMAKER_MODEL_MULTICONTAINER_PRIVATE_REGISTRY</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-private-registry-required/">sagemaker-model-private-registry-required</a> <span class="muted mono">SAGEMAKER_MODEL_PRIVATE_REGISTRY_REQUIRED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-notebook-instance-inside-vpc/">sagemaker-notebook-instance-inside-vpc</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_INSIDE_VPC</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-notebook-instance-platform-version/">sagemaker-notebook-instance-platform-version</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-notebook-instance-root-access-check/">sagemaker-notebook-instance-root-access-check</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_ROOT_ACCESS_CHECK</span></td><td>1</td></tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

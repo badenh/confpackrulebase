@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security-and-Governance-Best-Practices-for-Amazon-Bedrock — Packs</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/packs/">Packs</a> / <span>Security-and-Governance-Best-Practices-for-Amazon-Bedrock</span></nav>
+<h1>Security-and-Governance-Best-Practices-for-Amazon-Bedrock</h1>
+<p class="page-intro">Everything we know about this sample conformance pack: its hand-curated annotations, source links, nearest sibling packs by rule overlap, and the full rule list.</p>
+<p class="muted mono">Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml</p>
+
+<section class="meta">
+  <dl>
+    <dt>Type</dt><dd><a href="/custom/">Custom (sample template)</a></dd>
+<dt>Country</dt><dd><a href="/countries/cloud/">cloud</a></dd><dt>Industry</dt><dd><a href="/industries/aws/">AWS</a></dd><dt>Standard</dt><dd><a href="/standards/aws-bedrock/">AWS Bedrock</a></dd>    <dt>Source</dt><dd><a href="https://github.com/awslabs/aws-config-rules/blob/master/aws-config-conformance-packs/Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml" rel="noopener">GitHub</a></dd>
+<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/security-and-governance-best-practices-for-amazon-bedrock.html" rel="noopener">Security and Governance Best Practices for Amazon Bedrock</a></dd>    <dt>Rules</dt><dd>76</dd>
+    <dt>Exclusive</dt><dd>7 (9.2%)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Related managed packs — Similarity Score (Jaccard)</h2>
+  <details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Managed pack</th><td>AWS-managed conformance pack with overlapping rules. Links to managed detail.</td></tr>
+          <tr><th scope="row">Similarity Score (Jaccard)</th><td>Similarity of the rule sets. Low scores are expected — managed and sample catalogs are curated independently.</td></tr>
+          <tr><th scope="row">Shared</th><td>Rules present in both packs.</td></tr>
+          <tr><th scope="row">Union</th><td>Distinct rules across the two packs combined.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+  <table class="data">
+    <thead><tr><th>Managed pack</th><th>Similarity Score (Jaccard)</th><th>Shared</th><th>Union</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-cost-optimization/">AWS Well-Architected Framework (WAF) v10 - Cost Optimization Pillar</a></td>
+        <td>0.013</td>
+        <td>2</td>
+        <td>149</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+<section>
+  <h2>Exclusive rules (7)</h2>
+  <ul>
+      <li><a href="/rules/bedrockagentcore-gateway-authorizer-enabled/">bedrockagentcore-gateway-authorizer-enabled</a> <span class="muted mono">BEDROCKAGENTCORE_GATEWAY_AUTHORIZER_ENABLED</span></li>
+      <li><a href="/rules/bedrockagentcore-runtime-private-network-required/">bedrockagentcore-runtime-private-network-required</a> <span class="muted mono">BEDROCKAGENTCORE_RUNTIME_PRIVATE_NETWORK_REQUIRED</span></li>
+      <li><a href="/rules/bedrock-agentcore-memory-encryption-enabled/">bedrock-agentcore-memory-encryption-enabled</a> <span class="muted mono">BEDROCK_AGENTCORE_MEMORY_ENCRYPTION_ENABLED</span></li>
+      <li><a href="/rules/neptune-cluster-copy-tags-to-snapshot-enabled/">neptune-cluster-copy-tags-to-snapshot-enabled</a> <span class="muted mono">NEPTUNE_CLUSTER_COPY_TAGS_TO_SNAPSHOT_ENABLED</span></li>
+      <li><a href="/rules/neptune-cluster-deletion-protection-enabled/">neptune-cluster-deletion-protection-enabled</a> <span class="muted mono">NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED</span></li>
+      <li><a href="/rules/neptune-cluster-multi-az-enabled/">neptune-cluster-multi-az-enabled</a> <span class="muted mono">NEPTUNE_CLUSTER_MULTI_AZ_ENABLED</span></li>
+      <li><a href="/rules/sqs-queue-dlq-check/">sqs-queue-dlq-check</a> <span class="muted mono">SQS_QUEUE_DLQ_CHECK</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>All rules (76)</h2>
+  <ul class="columns-2">
+      <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a></li>
+      <li><a href="/rules/api-gwv2-authorization-type-configured/">api-gwv2-authorization-type-configured</a></li>
+      <li><a href="/rules/api-gw-associated-with-waf/">api-gw-associated-with-waf</a></li>
+      <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a></li>
+      <li><a href="/rules/api-gw-endpoint-type-check/">api-gw-endpoint-type-check</a></li>
+      <li><a href="/rules/api-gw-execution-logging-enabled/">api-gw-execution-logging-enabled</a></li>
+      <li><a href="/rules/api-gw-rest-api-tagged/">api-gw-rest-api-tagged</a></li>
+      <li><a href="/rules/api-gw-ssl-enabled/">api-gw-ssl-enabled</a></li>
+      <li><a href="/rules/api-gw-stage-tagged/">api-gw-stage-tagged</a></li>
+      <li><a href="/rules/api-gw-xray-enabled/">api-gw-xray-enabled</a></li>
+      <li><a href="/rules/bedrockagentcore-gateway-authorizer-enabled/">bedrockagentcore-gateway-authorizer-enabled</a></li>
+      <li><a href="/rules/bedrockagentcore-runtime-private-network-required/">bedrockagentcore-runtime-private-network-required</a></li>
+      <li><a href="/rules/bedrock-agentcore-memory-encryption-enabled/">bedrock-agentcore-memory-encryption-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-backup-retention-check/">neptune-cluster-backup-retention-check</a></li>
+      <li><a href="/rules/neptune-cluster-cloudwatch-log-export-enabled/">neptune-cluster-cloudwatch-log-export-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-copy-tags-to-snapshot-enabled/">neptune-cluster-copy-tags-to-snapshot-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-deletion-protection-enabled/">neptune-cluster-deletion-protection-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-encrypted/">neptune-cluster-encrypted</a></li>
+      <li><a href="/rules/neptune-cluster-iam-database-authentication/">neptune-cluster-iam-database-authentication</a></li>
+      <li><a href="/rules/neptune-cluster-multi-az-enabled/">neptune-cluster-multi-az-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-snapshot-encrypted/">neptune-cluster-snapshot-encrypted</a></li>
+      <li><a href="/rules/neptune-cluster-snapshot-public-encrypted/">neptune-cluster-snapshot-public-encrypted</a></li>
+      <li><a href="/rules/opensearchserverless-collection-standbyreplicas-enabled/">opensearchserverless-collection-standbyreplicas-enabled</a></li>
+      <li><a href="/rules/opensearch-access-control-enabled/">opensearch-access-control-enabled</a></li>
+      <li><a href="/rules/opensearch-audit-logging-enabled/">opensearch-audit-logging-enabled</a></li>
+      <li><a href="/rules/opensearch-data-node-fault-tolerance/">opensearch-data-node-fault-tolerance</a></li>
+      <li><a href="/rules/opensearch-encrypted-at-rest/">opensearch-encrypted-at-rest</a></li>
+      <li><a href="/rules/opensearch-https-required/">opensearch-https-required</a></li>
+      <li><a href="/rules/opensearch-in-vpc-only/">opensearch-in-vpc-only</a></li>
+      <li><a href="/rules/opensearch-logs-to-cloudwatch/">opensearch-logs-to-cloudwatch</a></li>
+      <li><a href="/rules/opensearch-node-to-node-encryption-check/">opensearch-node-to-node-encryption-check</a></li>
+      <li><a href="/rules/opensearch-primary-node-fault-tolerance/">opensearch-primary-node-fault-tolerance</a></li>
+      <li><a href="/rules/opensearch-update-check/">opensearch-update-check</a></li>
+      <li><a href="/rules/rds-automatic-minor-version-upgrade-enabled/">rds-automatic-minor-version-upgrade-enabled</a></li>
+      <li><a href="/rules/rds-cluster-default-admin-check/">rds-cluster-default-admin-check</a></li>
+      <li><a href="/rules/rds-cluster-deletion-protection-enabled/">rds-cluster-deletion-protection-enabled</a></li>
+      <li><a href="/rules/rds-cluster-encrypted-at-rest/">rds-cluster-encrypted-at-rest</a></li>
+      <li><a href="/rules/rds-cluster-iam-authentication-enabled/">rds-cluster-iam-authentication-enabled</a></li>
+      <li><a href="/rules/rds-cluster-multi-az-enabled/">rds-cluster-multi-az-enabled</a></li>
+      <li><a href="/rules/rds-db-security-group-not-allowed/">rds-db-security-group-not-allowed</a></li>
+      <li><a href="/rules/rds-enhanced-monitoring-enabled/">rds-enhanced-monitoring-enabled</a></li>
+      <li><a href="/rules/rds-instance-default-admin-check/">rds-instance-default-admin-check</a></li>
+      <li><a href="/rules/rds-instance-deletion-protection-enabled/">rds-instance-deletion-protection-enabled</a></li>
+      <li><a href="/rules/rds-instance-iam-authentication-enabled/">rds-instance-iam-authentication-enabled</a></li>
+      <li><a href="/rules/rds-instance-public-access-check/">rds-instance-public-access-check</a></li>
+      <li><a href="/rules/rds-in-backup-plan/">rds-in-backup-plan</a></li>
+      <li><a href="/rules/rds-last-backup-recovery-point-created/">rds-last-backup-recovery-point-created</a></li>
+      <li><a href="/rules/rds-logging-enabled/">rds-logging-enabled</a></li>
+      <li><a href="/rules/rds-multi-az-support/">rds-multi-az-support</a></li>
+      <li><a href="/rules/rds-resources-protected-by-backup-plan/">rds-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/rds-snapshots-public-prohibited/">rds-snapshots-public-prohibited</a></li>
+      <li><a href="/rules/rds-snapshot-encrypted/">rds-snapshot-encrypted</a></li>
+      <li><a href="/rules/rds-storage-encrypted/">rds-storage-encrypted</a></li>
+      <li><a href="/rules/s3-account-level-public-access-blocks-periodic/">s3-account-level-public-access-blocks-periodic</a></li>
+      <li><a href="/rules/s3-bucket-acl-prohibited/">s3-bucket-acl-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-default-lock-enabled/">s3-bucket-default-lock-enabled</a></li>
+      <li><a href="/rules/s3-bucket-level-public-access-prohibited/">s3-bucket-level-public-access-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-logging-enabled/">s3-bucket-logging-enabled</a></li>
+      <li><a href="/rules/s3-bucket-policy-grantee-check/">s3-bucket-policy-grantee-check</a></li>
+      <li><a href="/rules/s3-bucket-public-read-prohibited/">s3-bucket-public-read-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-public-write-prohibited/">s3-bucket-public-write-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-replication-enabled/">s3-bucket-replication-enabled</a></li>
+      <li><a href="/rules/s3-bucket-server-side-encryption-enabled/">s3-bucket-server-side-encryption-enabled</a></li>
+      <li><a href="/rules/s3-bucket-ssl-requests-only/">s3-bucket-ssl-requests-only</a></li>
+      <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a></li>
+      <li><a href="/rules/s3-default-encryption-kms/">s3-default-encryption-kms</a></li>
+      <li><a href="/rules/s3-lifecycle-policy-check/">s3-lifecycle-policy-check</a></li>
+      <li><a href="/rules/secretsmanager-rotation-enabled-check/">secretsmanager-rotation-enabled-check</a></li>
+      <li><a href="/rules/secretsmanager-scheduled-rotation-success-check/">secretsmanager-scheduled-rotation-success-check</a></li>
+      <li><a href="/rules/secretsmanager-secret-periodic-rotation/">secretsmanager-secret-periodic-rotation</a></li>
+      <li><a href="/rules/secretsmanager-secret-unused/">secretsmanager-secret-unused</a></li>
+      <li><a href="/rules/secretsmanager-using-cmk/">secretsmanager-using-cmk</a></li>
+      <li><a href="/rules/sns-encrypted-kms/">sns-encrypted-kms</a></li>
+      <li><a href="/rules/sns-topic-message-delivery-notification-enabled/">sns-topic-message-delivery-notification-enabled</a></li>
+      <li><a href="/rules/sqs-queue-dlq-check/">sqs-queue-dlq-check</a></li>
+      <li><a href="/rules/step-functions-state-machine-logging-enabled/">step-functions-state-machine-logging-enabled</a></li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

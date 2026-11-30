@@ -1,0 +1,1083 @@
+{
+  "run_id": "2026-11-30T05-09-48Z",
+  "generated_at": "2026-11-30T05:09:48.021670+00:00",
+  "totals": {
+    "rules": 421,
+    "variants": 510,
+    "packs": 121
+  },
+  "owner_breakdown": {
+    "AWS": 421
+  },
+  "framework_specific_count": 117,
+  "top_by_usage": [
+    {
+      "source_identifier": "S3_BUCKET_PUBLIC_READ_PROHIBITED",
+      "canonical_rule_name": "s3-bucket-public-read-prohibited",
+      "n_packs": 70
+    },
+    {
+      "source_identifier": "S3_BUCKET_PUBLIC_WRITE_PROHIBITED",
+      "canonical_rule_name": "s3-bucket-public-write-prohibited",
+      "n_packs": 70
+    },
+    {
+      "source_identifier": "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED",
+      "canonical_rule_name": "cloud-trail-cloud-watch-logs-enabled",
+      "n_packs": 67
+    },
+    {
+      "source_identifier": "S3_BUCKET_LOGGING_ENABLED",
+      "canonical_rule_name": "s3-bucket-logging-enabled",
+      "n_packs": 66
+    },
+    {
+      "source_identifier": "IAM_PASSWORD_POLICY",
+      "canonical_rule_name": "iam-password-policy",
+      "n_packs": 64
+    },
+    {
+      "source_identifier": "IAM_ROOT_ACCESS_KEY_CHECK",
+      "canonical_rule_name": "iam-root-access-key-check",
+      "n_packs": 64
+    },
+    {
+      "source_identifier": "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS_PERIODIC",
+      "canonical_rule_name": "s3-account-level-public-access-blocks-periodic",
+      "n_packs": 64
+    },
+    {
+      "source_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
+      "canonical_rule_name": "iam-policy-no-statements-with-admin-access",
+      "n_packs": 63
+    },
+    {
+      "source_identifier": "EC2_EBS_ENCRYPTION_BY_DEFAULT",
+      "canonical_rule_name": "ec2-ebs-encryption-by-default",
+      "n_packs": 62
+    },
+    {
+      "source_identifier": "ENCRYPTED_VOLUMES",
+      "canonical_rule_name": "encrypted-volumes",
+      "n_packs": 62
+    },
+    {
+      "source_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+      "canonical_rule_name": "mfa-enabled-for-iam-console-access",
+      "n_packs": 61
+    },
+    {
+      "source_identifier": "S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED",
+      "canonical_rule_name": "s3-bucket-server-side-encryption-enabled",
+      "n_packs": 61
+    },
+    {
+      "source_identifier": "S3_BUCKET_SSL_REQUESTS_ONLY",
+      "canonical_rule_name": "s3-bucket-ssl-requests-only",
+      "n_packs": 61
+    },
+    {
+      "source_identifier": "S3_BUCKET_VERSIONING_ENABLED",
+      "canonical_rule_name": "s3-bucket-versioning-enabled",
+      "n_packs": 61
+    },
+    {
+      "source_identifier": "INCOMING_SSH_DISABLED",
+      "canonical_rule_name": "restricted-ssh",
+      "n_packs": 60
+    },
+    {
+      "source_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+      "canonical_rule_name": "iam-user-unused-credentials-check",
+      "n_packs": 59
+    },
+    {
+      "source_identifier": "MULTI_REGION_CLOUD_TRAIL_ENABLED",
+      "canonical_rule_name": "multi-region-cloudtrail-enabled",
+      "n_packs": 59
+    },
+    {
+      "source_identifier": "RDS_INSTANCE_PUBLIC_ACCESS_CHECK",
+      "canonical_rule_name": "rds-instance-public-access-check",
+      "n_packs": 59
+    },
+    {
+      "source_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+      "canonical_rule_name": "restricted-common-ports",
+      "n_packs": 59
+    },
+    {
+      "source_identifier": "SECURITYHUB_ENABLED",
+      "canonical_rule_name": "securityhub-enabled",
+      "n_packs": 59
+    },
+    {
+      "source_identifier": "CLOUD_TRAIL_ENABLED",
+      "canonical_rule_name": "cloudtrail-enabled",
+      "n_packs": 58
+    },
+    {
+      "source_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
+      "canonical_rule_name": "cloud-trail-encryption-enabled",
+      "n_packs": 58
+    },
+    {
+      "source_identifier": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
+      "canonical_rule_name": "ebs-snapshot-public-restorable-check",
+      "n_packs": 58
+    },
+    {
+      "source_identifier": "RDS_STORAGE_ENCRYPTED",
+      "canonical_rule_name": "rds-storage-encrypted",
+      "n_packs": 58
+    },
+    {
+      "source_identifier": "API_GW_EXECUTION_LOGGING_ENABLED",
+      "canonical_rule_name": "api-gw-execution-logging-enabled",
+      "n_packs": 57
+    }
+  ],
+  "resource_type_coverage": [
+    {
+      "resource_type": "AWS::S3::Bucket",
+      "n_rules": 21
+    },
+    {
+      "resource_type": "AWS::RDS::DBInstance",
+      "n_rules": 14
+    },
+    {
+      "resource_type": "AWS::CloudFront::Distribution",
+      "n_rules": 12
+    },
+    {
+      "resource_type": "AWS::EC2::Instance",
+      "n_rules": 12
+    },
+    {
+      "resource_type": "AWS::Redshift::Cluster",
+      "n_rules": 10
+    },
+    {
+      "resource_type": "AWS::RDS::DBCluster",
+      "n_rules": 9
+    },
+    {
+      "resource_type": "AWS::ElasticLoadBalancing::LoadBalancer",
+      "n_rules": 8
+    },
+    {
+      "resource_type": "AWS::OpenSearch::Domain",
+      "n_rules": 8
+    },
+    {
+      "resource_type": "AWS::EC2::SecurityGroup",
+      "n_rules": 7
+    },
+    {
+      "resource_type": "AWS::ECS::TaskDefinition",
+      "n_rules": 7
+    },
+    {
+      "resource_type": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::CodeBuild::Project",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::DynamoDB::Table",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::EC2::Volume",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::EKS::Cluster",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::Lambda::Function",
+      "n_rules": 6
+    },
+    {
+      "resource_type": "AWS::ApiGateway::Stage",
+      "n_rules": 5
+    },
+    {
+      "resource_type": "AWS::GuardDuty::Detector",
+      "n_rules": 5
+    },
+    {
+      "resource_type": "AWS::SecretsManager::Secret",
+      "n_rules": 5
+    },
+    {
+      "resource_type": "AWS::AutoScaling::AutoScalingGroup",
+      "n_rules": 4
+    },
+    {
+      "resource_type": "AWS::IAM::User",
+      "n_rules": 4
+    },
+    {
+      "resource_type": "AWS::AutoScaling::LaunchConfiguration",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::ElasticBeanstalk::Environment",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::CloudWatch::Alarm",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::CodeDeploy::DeploymentGroup",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::RDS::DBClusterSnapshot",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::ECR::Repository",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::EFS::FileSystem",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::IAM::Policy",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::IAM::Group",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::NetworkFirewall::FirewallPolicy",
+      "n_rules": 3
+    },
+    {
+      "resource_type": "AWS::ACM::Certificate",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::AppSync::GraphQLApi",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::Backup::RecoveryPoint",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::CodePipeline::Pipeline",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::DAX::Cluster",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::DMS::Endpoint",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::EC2::LaunchTemplate",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::EFS::AccessPoint",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::Elasticsearch::Domain",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::::Account",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::IAM::Role",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::AmazonMQ::Broker",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::EC2::NetworkAcl",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::RDS::DBSnapshot",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::S3::AccessPoint",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::SNS::Topic",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::WAFv2::RuleGroup",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::WAF::WebACL",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::ACMPCA::CertificateAuthority",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ApiGateway::RestApi",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ApiGatewayV2::Stage",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::AppMesh::VirtualGateway",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::AppMesh::VirtualNode",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::Backup::BackupPlan",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::Backup::BackupVault",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::CloudFormation::Stack",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::CloudTrail::Trail",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::Logs::LogGroup",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::Snapshot",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::ClientVpnEndpoint",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::SSM::ManagedInstanceInventory",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::SSM::AssociationCompliance",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::SSM::PatchCompliance",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ECS::Cluster",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ECS::Service",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::EIP",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ElastiCache::CacheCluster",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ElastiCache::ReplicationGroup",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::InternetGateway",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::Kinesis::Stream",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::KMS::Key",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::MSK::Cluster",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::NetworkFirewall::LoggingConfiguration",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::NetworkFirewall::RuleGroup",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::RouteTable",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::S3::AccountPublicAccessBlock",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::ServiceCatalog::Portfolio",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::SSM::Document",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::StepFunctions::StateMachine",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::Subnet",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::Transfer::Server",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::EC2::VPNConnection",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAFv2::WebACL",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAF::RuleGroup",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAF::Rule",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAFRegional::RuleGroup",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAFRegional::Rule",
+      "n_rules": 1
+    },
+    {
+      "resource_type": "AWS::WAFRegional::WebACL",
+      "n_rules": 1
+    }
+  ],
+  "pack_cardinality": [
+    {
+      "pack_id": "Operational-Best-Practices-For-NIST-800-181.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ABS-CCIGv2-Standard.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-APRA-CPG-234.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CCCS-Medium.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG2.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG3.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CISA-Cyber-Essentials.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-HIPAA-Security.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-MAS-TRMG.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-800-53-rev-5.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-800-171.yaml",
+      "n_rules": 130
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CMMC-2.0-Level-2.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NBC-TRMG.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-PCI-DSS.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ABS-CCIGv2-Material.yaml",
+      "n_rules": 128
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-BNM-RMiT.yaml",
+      "n_rules": 128
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FDA-21CFR-Part-11.yaml",
+      "n_rules": 128
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-CSF.yaml",
+      "n_rules": 128
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-AWS-Well-Architected-Security-Pillar.yaml",
+      "n_rules": 127
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-IRS-1075.yaml",
+      "n_rules": 127
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NCSC-CloudSec-Principles.yaml",
+      "n_rules": 127
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NYDFS-23-NYCRR-500.yaml",
+      "n_rules": 127
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-PCI-DSS-v4.0-including-global-resourcetypes.yaml",
+      "n_rules": 127
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Germany-C5.yaml",
+      "n_rules": 126
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-Privacy-Framework.yaml",
+      "n_rules": 126
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP-HighPart1.yaml",
+      "n_rules": 125
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-RBI-MasterDirection.yaml",
+      "n_rules": 123
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FFIEC.yaml",
+      "n_rules": 122
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NCSC-CAF.yaml",
+      "n_rules": 122
+    },
+    {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
+      "n_rules": 122
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CJIS.yaml",
+      "n_rules": 117
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP-Low.yaml",
+      "n_rules": 117
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-KISMS-cpack.yaml",
+      "n_rules": 116
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-KISMS.yaml",
+      "n_rules": 116
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ACSC-ISM-Part1.yaml",
+      "n_rules": 114
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CCN-ENS-High.yaml",
+      "n_rules": 114
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CCN-ENS-Medium.yaml",
+      "n_rules": 113
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CCN-ENS-Low.yaml",
+      "n_rules": 112
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ENISA-Cybersecurity-Guide.yaml",
+      "n_rules": 111
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-RBI-Basic-Cyber-Security-Framework.yaml",
+      "n_rules": 110
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-1800-25.yaml",
+      "n_rules": 109
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-800-53-rev-4.yaml",
+      "n_rules": 107
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml",
+      "n_rules": 99
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP-HighPart2.yaml",
+      "n_rules": 97
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG1.yaml",
+      "n_rules": 93
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NZISM-Foundation.yaml",
+      "n_rules": 91
+    },
+    {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
+      "n_rules": 91
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-GxP-EU-Annex-11.yaml",
+      "n_rules": 86
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-Top20.yaml",
+      "n_rules": 84
+    },
+    {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
+      "n_rules": 76
+    },
+    {
+      "pack_id": "Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure.yaml",
+      "n_rules": 72
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CMMC-2.0-Level-1.yaml",
+      "n_rules": 70
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-SWIFT-CSP.yaml",
+      "n_rules": 69
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-AWS-Well-Architected-Reliability-Pillar.yaml",
+      "n_rules": 69
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-MAS-Notice-655.yaml",
+      "n_rules": 68
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NIST-800-172.yaml",
+      "n_rules": 64
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Gramm-Leach-Bliley-Act.yaml",
+      "n_rules": 63
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NERC-CIP-BCSI.yaml",
+      "n_rules": 62
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NERC-CIP.yaml",
+      "n_rules": 62
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NZISM-NZTransition.yaml",
+      "n_rules": 61
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ACSC-Essential8.yaml",
+      "n_rules": 49
+    },
+    {
+      "pack_id": "Operational-Best-Practices-For-Security-Identity-and-Compliance-Services.yaml",
+      "n_rules": 48
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Security-Services.yaml",
+      "n_rules": 44
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Datalakes-and-Analytics-Services.yaml",
+      "n_rules": 42
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-v1.4-Level2.yaml",
+      "n_rules": 38
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-BCP-and-DR.yaml",
+      "n_rules": 38
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Encryption-and-Keys.yaml",
+      "n_rules": 37
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Compute-Services.yaml",
+      "n_rules": 35
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level2.yaml",
+      "n_rules": 30
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-v1.3-Level2.yaml",
+      "n_rules": 30
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Database-Services.yaml",
+      "n_rules": 30
+    },
+    {
+      "pack_id": "AWS-Control-Tower-Detective-Guardrails.yaml",
+      "n_rules": 30
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-DevOps.yaml",
+      "n_rules": 28
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Storage-Services.yaml",
+      "n_rules": 28
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-v1.4-Level1.yaml",
+      "n_rules": 27
+    },
+    {
+      "pack_id": "Operational-Best-Practices-For-Networking-and-Content-Delivery-Services.yaml",
+      "n_rules": 27
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Networking-Services.yaml",
+      "n_rules": 24
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Data-Resiliency.yaml",
+      "n_rules": 23
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level1.yaml",
+      "n_rules": 22
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS-AWS-v1.3-Level1.yaml",
+      "n_rules": 22
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CIS.yaml",
+      "n_rules": 22
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Logging.yaml",
+      "n_rules": 22
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-EC2.yaml",
+      "n_rules": 22
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Publicly-Accessible-Resources.yaml",
+      "n_rules": 21
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Management-Governance-Services.yaml",
+      "n_rules": 18
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Monitoring.yaml",
+      "n_rules": 18
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-AWS-Identity-and-Access-Management.yaml",
+      "n_rules": 17
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-RDS.yaml",
+      "n_rules": 17
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Load-Balancing.yaml",
+      "n_rules": 16
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Serverless.yaml",
+      "n_rules": 16
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ABS-CCIGv2-Material-Part-1.yaml",
+      "n_rules": 15
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ACSC-ISM-Part2.yaml",
+      "n_rules": 14
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-ABS-CCIGv2-Material-Part-2.yaml",
+      "n_rules": 14
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Amazon-S3.yaml",
+      "n_rules": 14
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Asset-Management.yaml",
+      "n_rules": 13
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-AWS-Backup.yaml",
+      "n_rules": 13
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-NZISM-Extension.yaml",
+      "n_rules": 12
+    },
+    {
+      "pack_id": "Threat-Informed-Security-Best-Practices-Fundamental.yaml",
+      "n_rules": 10
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-CloudFront.yaml",
+      "n_rules": 10
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-ECS.yaml",
+      "n_rules": 9
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-Redshift.yaml",
+      "n_rules": 9
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-API-Gateway.yaml",
+      "n_rules": 8
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-Amazon-OpenSearch-Service.yaml",
+      "n_rules": 8
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-AutoScaling.yaml",
+      "n_rules": 7
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-CloudTrail.yaml",
+      "n_rules": 7
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Amazon-DynamoDB.yaml",
+      "n_rules": 7
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-CodeBuild.yaml",
+      "n_rules": 6
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Amazon-S3-with-Remediation.yaml",
+      "n_rules": 6
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-AWS-WAF.yaml",
+      "n_rules": 5
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-CloudWatch.yaml",
+      "n_rules": 5
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-Secrets-Manager.yaml",
+      "n_rules": 5
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-EFS.yaml",
+      "n_rules": 4
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-EKS.yaml",
+      "n_rules": 4
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-Lambda.yaml",
+      "n_rules": 4
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-Network-Firewall.yaml",
+      "n_rules": 4
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-ECR.yaml",
+      "n_rules": 3
+    },
+    {
+      "pack_id": "Security-Best-Practices-for-SageMaker.yaml",
+      "n_rules": 3
+    },
+    {
+      "pack_id": "custom-conformance-pack.yaml",
+      "n_rules": 2
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-Amazon-DynamoDB-with-Remediation.yaml",
+      "n_rules": 2
+    }
+  ],
+  "churn_30d": {
+    "window_days": 30,
+    "added": 421,
+    "removed": 0,
+    "modified": 0,
+    "series": [
+      {
+        "run_id": "2026-11-26T00-46-07Z",
+        "added": 421,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T00-46-22Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T00-51-11Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T00-52-38Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T00-55-36Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T01-06-17Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T01-07-32Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T01-23-22Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-26T23-49-22Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-27T00-39-08Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-29T08-07-57Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-30T00-01-55Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-30T02-37-19Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-30T05-05-25Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      },
+      {
+        "run_id": "2026-11-30T05-09-47Z",
+        "added": 0,
+        "removed": 0,
+        "modified": 0
+      }
+    ]
+  },
+  "n_runs_recorded": 15
+}

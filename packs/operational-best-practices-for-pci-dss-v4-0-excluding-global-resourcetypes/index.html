@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes — Packs</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/packs/">Packs</a> / <span>Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes</span></nav>
+<h1>Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes</h1>
+<p class="page-intro">Everything we know about this sample conformance pack: its hand-curated annotations, source links, nearest sibling packs by rule overlap, and the full rule list.</p>
+<p class="muted mono">Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml</p>
+
+<section class="meta">
+  <dl>
+    <dt>Type</dt><dd><a href="/custom/">Custom (sample template)</a></dd>
+<dt>Country</dt><dd><a href="/countries/global/">global</a></dd><dt>Industry</dt><dd><a href="/industries/finance/">finance</a></dd><dt>Standard</dt><dd><a href="/standards/pci-dss/">PCI DSS</a></dd>    <dt>Source</dt><dd><a href="https://github.com/awslabs/aws-config-rules/blob/master/aws-config-conformance-packs/Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml" rel="noopener">GitHub</a></dd>
+<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-pci-dss-v4-excluding-global-resource-types.html" rel="noopener">Operational Best Practices for PCI DSS 4.0 (Excluding global resource types)</a></dd>    <dt>Rules</dt><dd>99</dd>
+    <dt>Exclusive</dt><dd>0 (0.0%)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Related managed packs — Similarity Score (Jaccard)</h2>
+  <details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Managed pack</th><td>AWS-managed conformance pack with overlapping rules. Links to managed detail.</td></tr>
+          <tr><th scope="row">Similarity Score (Jaccard)</th><td>Similarity of the rule sets. Low scores are expected — managed and sample catalogs are curated independently.</td></tr>
+          <tr><th scope="row">Shared</th><td>Rules present in both packs.</td></tr>
+          <tr><th scope="row">Union</th><td>Distinct rules across the two packs combined.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+  <table class="data">
+    <thead><tr><th>Managed pack</th><th>Similarity Score (Jaccard)</th><th>Shared</th><th>Union</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-reliability/">AWS Well-Architected Framework (WAF) v10 - Reliability Pillar</a></td>
+        <td>0.120</td>
+        <td>17</td>
+        <td>142</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+
+<section>
+  <h2>All rules (99)</h2>
+  <ul class="columns-2">
+      <li><a href="/rules/access-keys-rotated/">access-keys-rotated</a></li>
+      <li><a href="/rules/acm-certificate-rsa-check/">acm-certificate-rsa-check</a></li>
+      <li><a href="/rules/acm-pca-root-ca-disabled/">acm-pca-root-ca-disabled</a></li>
+      <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a></li>
+      <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a></li>
+      <li><a href="/rules/api-gw-endpoint-type-check/">api-gw-endpoint-type-check</a></li>
+      <li><a href="/rules/api-gw-xray-enabled/">api-gw-xray-enabled</a></li>
+      <li><a href="/rules/appsync-associated-with-waf/">appsync-associated-with-waf</a></li>
+      <li><a href="/rules/appsync-logging-enabled/">appsync-logging-enabled</a></li>
+      <li><a href="/rules/athena-workgroup-encrypted-at-rest/">athena-workgroup-encrypted-at-rest</a></li>
+      <li><a href="/rules/aurora-resources-protected-by-backup-plan/">aurora-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/autoscaling-launchconfig-requires-imdsv2/">autoscaling-launchconfig-requires-imdsv2</a></li>
+      <li><a href="/rules/backup-recovery-point-manual-deletion-disabled/">backup-recovery-point-manual-deletion-disabled</a></li>
+      <li><a href="/rules/cloudtrail-security-trail-enabled/">cloudtrail-security-trail-enabled</a></li>
+      <li><a href="/rules/cloudwatch-alarm-action-check/">cloudwatch-alarm-action-check</a></li>
+      <li><a href="/rules/cloudwatch-alarm-resource-check/">cloudwatch-alarm-resource-check</a></li>
+      <li><a href="/rules/cloudwatch-alarm-settings-check/">cloudwatch-alarm-settings-check</a></li>
+      <li><a href="/rules/cloudtrail-enabled/">cloudtrail-enabled</a></li>
+      <li><a href="/rules/codebuild-project-artifact-encryption/">codebuild-project-artifact-encryption</a></li>
+      <li><a href="/rules/codebuild-project-envvar-awscred-check/">codebuild-project-envvar-awscred-check</a></li>
+      <li><a href="/rules/codebuild-project-s3-logs-encrypted/">codebuild-project-s3-logs-encrypted</a></li>
+      <li><a href="/rules/codebuild-project-source-repo-url-check/">codebuild-project-source-repo-url-check</a></li>
+      <li><a href="/rules/codedeploy-lambda-allatonce-traffic-shift-disabled/">codedeploy-lambda-allatonce-traffic-shift-disabled</a></li>
+      <li><a href="/rules/cw-loggroup-retention-period-check/">cw-loggroup-retention-period-check</a></li>
+      <li><a href="/rules/db-instance-backup-enabled/">db-instance-backup-enabled</a></li>
+      <li><a href="/rules/dms-endpoint-ssl-configured/">dms-endpoint-ssl-configured</a></li>
+      <li><a href="/rules/dms-redis-tls-enabled/">dms-redis-tls-enabled</a></li>
+      <li><a href="/rules/dynamodb-in-backup-plan/">dynamodb-in-backup-plan</a></li>
+      <li><a href="/rules/dynamodb-pitr-enabled/">dynamodb-pitr-enabled</a></li>
+      <li><a href="/rules/dynamodb-resources-protected-by-backup-plan/">dynamodb-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/dynamodb-table-encrypted-kms/">dynamodb-table-encrypted-kms</a></li>
+      <li><a href="/rules/ebs-in-backup-plan/">ebs-in-backup-plan</a></li>
+      <li><a href="/rules/ebs-resources-protected-by-backup-plan/">ebs-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/ec2-client-vpn-not-authorize-all/">ec2-client-vpn-not-authorize-all</a></li>
+      <li><a href="/rules/ec2-imdsv2-check/">ec2-imdsv2-check</a></li>
+      <li><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a></li>
+      <li><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a></li>
+      <li><a href="/rules/ec2-launch-template-public-ip-disabled/">ec2-launch-template-public-ip-disabled</a></li>
+      <li><a href="/rules/ec2-no-amazon-key-pair/">ec2-no-amazon-key-pair</a></li>
+      <li><a href="/rules/ec2-resources-protected-by-backup-plan/">ec2-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/ec2-volume-inuse-check/">ec2-volume-inuse-check</a></li>
+      <li><a href="/rules/ecr-private-lifecycle-policy-configured/">ecr-private-lifecycle-policy-configured</a></li>
+      <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a></li>
+      <li><a href="/rules/ecs-task-definition-pid-mode-check/">ecs-task-definition-pid-mode-check</a></li>
+      <li><a href="/rules/efs-resources-protected-by-backup-plan/">efs-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/eks-cluster-logging-enabled/">eks-cluster-logging-enabled</a></li>
+      <li><a href="/rules/eks-cluster-oldest-supported-version/">eks-cluster-oldest-supported-version</a></li>
+      <li><a href="/rules/eks-cluster-secrets-encrypted/">eks-cluster-secrets-encrypted</a></li>
+      <li><a href="/rules/eks-endpoint-no-public-access/">eks-endpoint-no-public-access</a></li>
+      <li><a href="/rules/eks-secrets-encrypted/">eks-secrets-encrypted</a></li>
+      <li><a href="/rules/elasticache-redis-cluster-automatic-backup-check/">elasticache-redis-cluster-automatic-backup-check</a></li>
+      <li><a href="/rules/elastic-beanstalk-logs-to-cloudwatch/">elastic-beanstalk-logs-to-cloudwatch</a></li>
+      <li><a href="/rules/elb-acm-certificate-required/">elb-acm-certificate-required</a></li>
+      <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a></li>
+      <li><a href="/rules/fsx-resources-protected-by-backup-plan/">fsx-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/iam-policy-in-use/">iam-policy-in-use</a></li>
+      <li><a href="/rules/restricted-ssh/">restricted-ssh</a></li>
+      <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a></li>
+      <li><a href="/rules/kinesis-stream-encrypted/">kinesis-stream-encrypted</a></li>
+      <li><a href="/rules/lambda-function-settings-check/">lambda-function-settings-check</a></li>
+      <li><a href="/rules/macie-auto-sensitive-data-discovery-check/">macie-auto-sensitive-data-discovery-check</a></li>
+      <li><a href="/rules/macie-status-check/">macie-status-check</a></li>
+      <li><a href="/rules/mq-cloudwatch-audit-logging-enabled/">mq-cloudwatch-audit-logging-enabled</a></li>
+      <li><a href="/rules/mq-cloudwatch-audit-log-enabled/">mq-cloudwatch-audit-log-enabled</a></li>
+      <li><a href="/rules/msk-in-cluster-node-require-tls/">msk-in-cluster-node-require-tls</a></li>
+      <li><a href="/rules/multi-region-cloudtrail-enabled/">multi-region-cloudtrail-enabled</a></li>
+      <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a></li>
+      <li><a href="/rules/neptune-cluster-backup-retention-check/">neptune-cluster-backup-retention-check</a></li>
+      <li><a href="/rules/neptune-cluster-cloudwatch-log-export-enabled/">neptune-cluster-cloudwatch-log-export-enabled</a></li>
+      <li><a href="/rules/neptune-cluster-encrypted/">neptune-cluster-encrypted</a></li>
+      <li><a href="/rules/neptune-cluster-iam-database-authentication/">neptune-cluster-iam-database-authentication</a></li>
+      <li><a href="/rules/neptune-cluster-snapshot-encrypted/">neptune-cluster-snapshot-encrypted</a></li>
+      <li><a href="/rules/neptune-cluster-snapshot-public-encrypted/">neptune-cluster-snapshot-public-encrypted</a></li>
+      <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a></li>
+      <li><a href="/rules/netfw-policy-default-action-fragment-packets/">netfw-policy-default-action-fragment-packets</a></li>
+      <li><a href="/rules/netfw-policy-default-action-full-packets/">netfw-policy-default-action-full-packets</a></li>
+      <li><a href="/rules/rds-in-backup-plan/">rds-in-backup-plan</a></li>
+      <li><a href="/rules/redshift-backup-enabled/">redshift-backup-enabled</a></li>
+      <li><a href="/rules/redshift-cluster-kms-enabled/">redshift-cluster-kms-enabled</a></li>
+      <li><a href="/rules/redshift-enhanced-vpc-routing-enabled/">redshift-enhanced-vpc-routing-enabled</a></li>
+      <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a></li>
+      <li><a href="/rules/s3-account-level-public-access-blocks/">s3-account-level-public-access-blocks</a></li>
+      <li><a href="/rules/s3-bucket-blacklisted-actions-prohibited/">s3-bucket-blacklisted-actions-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-default-lock-enabled/">s3-bucket-default-lock-enabled</a></li>
+      <li><a href="/rules/s3-bucket-mfa-delete-enabled/">s3-bucket-mfa-delete-enabled</a></li>
+      <li><a href="/rules/s3-bucket-policy-not-more-permissive/">s3-bucket-policy-not-more-permissive</a></li>
+      <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a></li>
+      <li><a href="/rules/s3-resources-protected-by-backup-plan/">s3-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/secretsmanager-scheduled-rotation-success-check/">secretsmanager-scheduled-rotation-success-check</a></li>
+      <li><a href="/rules/secretsmanager-secret-periodic-rotation/">secretsmanager-secret-periodic-rotation</a></li>
+      <li><a href="/rules/secretsmanager-secret-unused/">secretsmanager-secret-unused</a></li>
+      <li><a href="/rules/security-account-information-provided/">security-account-information-provided</a></li>
+      <li><a href="/rules/service-catalog-shared-within-organization/">service-catalog-shared-within-organization</a></li>
+      <li><a href="/rules/sns-topic-message-delivery-notification-enabled/">sns-topic-message-delivery-notification-enabled</a></li>
+      <li><a href="/rules/step-functions-state-machine-logging-enabled/">step-functions-state-machine-logging-enabled</a></li>
+      <li><a href="/rules/transfer-family-server-no-ftp/">transfer-family-server-no-ftp</a></li>
+      <li><a href="/rules/wafv2-rulegroup-logging-enabled/">wafv2-rulegroup-logging-enabled</a></li>
+      <li><a href="/rules/wafv2-rulegroup-not-empty/">wafv2-rulegroup-not-empty</a></li>
+      <li><a href="/rules/wafv2-webacl-not-empty/">wafv2-webacl-not-empty</a></li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

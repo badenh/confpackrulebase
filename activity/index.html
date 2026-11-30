@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activity — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Activity</h1>
+<p class="page-intro">Every builder pipeline run with rule adds, removes, and modifications since the previous snapshot. Click a run for the full diff.</p>
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#days-with-runs">Days with runs</a>
+  <a href="#runs">Runs</a>
+</nav>
+
+<section class="activity-calendar">
+  <h2 id="days-with-runs">Days with runs</h2>
+  <p class="muted">Heat cells across the catalog's lifetime, shaded by total rules added, removed, or modified on each day; hover a cell for the daily diff.</p>
+  <div class="cal">
+      <span class="cal-cell level-3"
+        title="2026-11-26: 9 runs · +421 / -0 / ~0">26</span>
+      <span class="cal-cell level-0"
+        title="2026-11-27: 1 runs · +0 / -0 / ~0">27</span>
+      <span class="cal-cell level-0"
+        title="2026-11-29: 1 runs · +0 / -0 / ~0">29</span>
+      <span class="cal-cell level-0"
+        title="2026-11-30: 4 runs · +0 / -0 / ~0">30</span>
+  </div>
+</section>
+
+<section>
+  <h2 id="runs">Runs</h2>
+  <p class="muted">Every pipeline run, newest first, with rule-level add / remove / modify counts and the resulting catalog totals; click a run for the full diff.</p>
+  <details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Run</th><td>Run identifier (UTC timestamp). Links to the per-run diff detail.</td></tr>
+          <tr><th scope="row">Added</th><td>Rules that appeared in this run and were not in the previous snapshot.</td></tr>
+          <tr><th scope="row">Removed</th><td>Rules that were present in the previous snapshot and are gone now.</td></tr>
+          <tr><th scope="row">Modified</th><td>Rules whose metadata changed (description, scope, parameters, etc.).</td></tr>
+          <tr><th scope="row">Totals</th><td>Catalog totals at the end of the run: canonical rules · sample packs.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+  <table class="data">
+    <thead><tr><th>Run</th><th>Added</th><th>Removed</th><th>Modified</th><th>Totals</th></tr></thead>
+    <tbody>
+        <tr>
+          <td><a href="/activity/2026-11-30t05-09-47z/">2026-11-30T05-09-47Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-30t05-05-25z/">2026-11-30T05-05-25Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-30t02-37-19z/">2026-11-30T02-37-19Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-30t00-01-55z/">2026-11-30T00-01-55Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-29t08-07-57z/">2026-11-29T08-07-57Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-27t00-39-08z/">2026-11-27T00-39-08Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t23-49-22z/">2026-11-26T23-49-22Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t01-23-22z/">2026-11-26T01-23-22Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t01-07-32z/">2026-11-26T01-07-32Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t01-06-17z/">2026-11-26T01-06-17Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t00-55-36z/">2026-11-26T00-55-36Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t00-52-38z/">2026-11-26T00-52-38Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t00-51-11z/">2026-11-26T00-51-11Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t00-46-22z/">2026-11-26T00-46-22Z</a> <span class="muted">(no change)</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+        <tr>
+          <td><a href="/activity/2026-11-26t00-46-07z/">2026-11-26T00-46-07Z</a></td>
+          <td>421</td>
+          <td>0</td>
+          <td>0</td>
+          <td>421 rules · 121 packs</td>
+        </tr>
+    </tbody>
+  </table>
+</section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

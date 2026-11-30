@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Industries — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Industries</h1>
+<p class="page-intro">Industry sectors that packs target (finance, healthcare, public-sector, etc.). Click an industry to see its packs and rules.</p>
+<p class="muted">Note: for the purposes of this analysis, <strong>AWS</strong> is treated as an industry — it groups packs that target AWS-platform operational concerns (Well-Architected, service-specific best practices, CIS AWS Foundations) rather than a vertical sector.</p>
+
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#rules-per-industry">Rules per industry</a>
+  <a href="#packs-per-industry">Packs per industry</a>
+  <a href="#data-table">Data table</a>
+</nav>
+
+<h2 id="rules-per-industry">Rules per industry</h2>
+<p class="muted">One bar per industry, height = distinct rules across its packs; hover a bar for the name and count.</p>
+  <div class="vbars">
+      <div class="vcol" title="AWS: 381">
+        <div class="vval">381</div>
+        <div class="vtrack"><div class="vfill" style="height: 100.0%"></div></div>
+        <div class="vlab"><a href="/industries/aws/">AWS</a></div>
+      </div>
+      <div class="vcol" title="finance: 277">
+        <div class="vval">277</div>
+        <div class="vtrack"><div class="vfill" style="height: 72.70341207349081%"></div></div>
+        <div class="vlab"><a href="/industries/finance/">finance</a></div>
+      </div>
+      <div class="vcol" title="public-sector: 219">
+        <div class="vval">219</div>
+        <div class="vtrack"><div class="vfill" style="height: 57.48031496062992%"></div></div>
+        <div class="vlab"><a href="/industries/public-sector/">public-sector</a></div>
+      </div>
+      <div class="vcol" title="general: 188">
+        <div class="vval">188</div>
+        <div class="vtrack"><div class="vfill" style="height: 49.343832020997375%"></div></div>
+        <div class="vlab"><a href="/industries/general/">general</a></div>
+      </div>
+      <div class="vcol" title="defense: 154">
+        <div class="vval">154</div>
+        <div class="vtrack"><div class="vfill" style="height: 40.41994750656168%"></div></div>
+        <div class="vlab"><a href="/industries/defense/">defense</a></div>
+      </div>
+      <div class="vcol" title="life-sciences: 152">
+        <div class="vval">152</div>
+        <div class="vtrack"><div class="vfill" style="height: 39.89501312335958%"></div></div>
+        <div class="vlab"><a href="/industries/life-sciences/">life-sciences</a></div>
+      </div>
+      <div class="vcol" title="healthcare: 130">
+        <div class="vval">130</div>
+        <div class="vtrack"><div class="vfill" style="height: 34.120734908136484%"></div></div>
+        <div class="vlab"><a href="/industries/healthcare/">healthcare</a></div>
+      </div>
+      <div class="vcol" title="energy: 62">
+        <div class="vval">62</div>
+        <div class="vtrack"><div class="vfill" style="height: 16.27296587926509%"></div></div>
+        <div class="vlab"><a href="/industries/energy/">energy</a></div>
+      </div>
+  </div>
+
+<h2 id="packs-per-industry">Packs per industry</h2>
+<p class="muted">Each wedge is an industry's share of the 121-pack catalog; the unannotated wedge is packs with no industry tag.</p>
+<div class="pie-wrap">
+  <div class="pie" style="background: conic-gradient(#2563eb 0.00% 48.76%, #dc2626 48.76% 63.64%, #16a34a 63.64% 80.17%, #d97706 80.17% 92.56%, #7c3aed 92.56% 95.87%, #0891b2 95.87% 97.52%, #db2777 97.52% 98.35%, #65a30d 98.35% 100.00%);" title="121 packs"></div>
+  <ul class="pie-legend">
+      <li>
+        <span class="swatch" style="background: #2563eb;"></span>
+<a href="/industries/aws/">AWS</a>        <span class="muted">59 (48.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #dc2626;"></span>
+<a href="/industries/finance/">finance</a>        <span class="muted">18 (14.9%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #16a34a;"></span>
+<a href="/industries/public-sector/">public-sector</a>        <span class="muted">20 (16.5%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #d97706;"></span>
+<a href="/industries/general/">general</a>        <span class="muted">15 (12.4%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #7c3aed;"></span>
+<a href="/industries/defense/">defense</a>        <span class="muted">4 (3.3%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #0891b2;"></span>
+<a href="/industries/life-sciences/">life-sciences</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #db2777;"></span>
+<a href="/industries/healthcare/">healthcare</a>        <span class="muted">1 (0.8%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #65a30d;"></span>
+<a href="/industries/energy/">energy</a>        <span class="muted">2 (1.7%)</span>
+      </li>
+  </ul>
+</div>
+
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every industry with pack and rule counts; click a row for its packs and rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Industry</th><td>Industry / sector label. Links to detail.</td></tr>
+          <tr><th scope="row">Packs</th><td>Number of sample packs annotated with this industry.</td></tr>
+          <tr><th scope="row">Rules</th><td>Distinct canonical rules covered across those packs.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Industry</th><th>Packs</th><th>Rules</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/industries/aws/">AWS</a></td><td>59</td><td>381</td></tr>
+      <tr><td><a href="/industries/finance/">finance</a></td><td>18</td><td>277</td></tr>
+      <tr><td><a href="/industries/public-sector/">public-sector</a></td><td>20</td><td>219</td></tr>
+      <tr><td><a href="/industries/general/">general</a></td><td>15</td><td>188</td></tr>
+      <tr><td><a href="/industries/defense/">defense</a></td><td>4</td><td>154</td></tr>
+      <tr><td><a href="/industries/life-sciences/">life-sciences</a></td><td>2</td><td>152</td></tr>
+      <tr><td><a href="/industries/healthcare/">healthcare</a></td><td>1</td><td>130</td></tr>
+      <tr><td><a href="/industries/energy/">energy</a></td><td>2</td><td>62</td></tr>
+  </tbody>
+</table>
+
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>About</h1>
+<p class="page-intro">Project background, data sources, licence, and disclaimer for confpackrulebase.</p>
+
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#about-the-project">About the project</a>
+  <a href="#data-sources">Data sources</a>
+  <a href="#analysis-builder">Analysis builder</a>
+  <a href="#disclaimer">Disclaimer</a>
+  <a href="#credits">Credits</a>
+</nav>
+
+<h2 id="about-the-project">About the project</h2>
+<p>confpackrulebase consolidates every AWS Config Conformance Pack — AWS-managed and sample — into one browsable, cross-linked searchable index. Rules, packs, services, resource types, and compliance standards are indexed together, with hand-curated country and industry tags, so the catalog can be read as a whole rather than one Github yaml at a time.</p>
+
+<h2 id="data-sources">Data sources</h2>
+<p>Three upstream inputs feed the analysis pipeline.</p>
+
+<h3 id="sources">Sources</h3>
+<ul>
+  <li><strong>Sample templates (custom)</strong> — yaml templates under
+    <a href="https://github.com/awslabs/aws-config-rules/tree/master/aws-config-conformance-packs" rel="noopener">awslabs/aws-config-rules</a>.
+    Indexed by the AWS Config
+    <a href="https://docs.aws.amazon.com/config/latest/developerguide/conformancepack-sample-templates.html" rel="noopener">Conformance Pack Sample Templates</a> catalog.</li>
+  <li><strong>Managed packs</strong> — AWS-maintained conformance packs from the
+    <a href="https://docs.aws.amazon.com/config/latest/developerguide/managed-conformance-pack-catalog.html" rel="noopener">AWS Config Managed Conformance Pack Catalog</a>.
+    Rule lists scraped from each managed pack's markdown page on docs.aws.amazon.com.</li>
+  <li><strong>Annotations</strong> — hand-curated country / industry / standard tags per pack, held in <code>builder/annotations/packs.yaml</code>.</li>
+</ul>
+
+<h3 id="upstream-licence">Upstream licence</h3>
+<p>Source yamls and managed-catalog content are AWS-authored and published under the Apache License 2.0.</p>
+
+<h3 id="provenance-caveat">Provenance caveat</h3>
+<p>The sample conformance pack yamls published on Github do not embed any version or publication date for the external standard they implement (e.g. the specific revision of a regulatory framework). When the underlying standard is revised, an AWS-authored pack can silently drift behind the current version, with no signal inside the file itself — only the git commit history on the yaml hints at currency. Coverage and similarity metrics on this site should therefore be read as a comparison between a point-in-time AWS pack and whatever version of the standard the comparison corpus (e.g. OSCAL catalog) encodes; divergence may reflect version skew rather than genuine control gaps.</p>
+
+<h2 id="analysis-builder">confpackrulebase analysis builder</h2>
+<p>The pipeline that fetches, normalises, and publishes the catalog is called confpackrulebase.</p>
+
+<h3 id="builder">Builder</h3>
+<p>Pipeline code is not OSS by default; if you are interested, contact the author below.</p>
+<p>Pipeline runs weekly using Github Actions, and fetches, parses, merges, diffs, creates stats.</p>
+
+<h3 id="data-artifacts">Data artifacts</h3>
+<p>Pipeline stores outputs as JSON artifacts:
+  <a href="/snapshot.json">snapshot.json</a> ·
+  <a href="/stats.json">stats.json</a> ·
+  <a href="/analysis.json">analysis.json</a> ·
+  <a href="/managed_packs.json">managed_packs.json</a> ·
+  <a href="/search.json">search.json</a>.</p>
+
+<h3 id="site-licence">Builder licence</h3>
+<p>Builder is not OSS by default; if you are interested, contact the author below.</p>
+
+<h2 id="disclaimer">Disclaimer</h2>
+<p>confpackrulebase is not affiliated with or endorsed by Amazon Web Services. All AWS product, service and pack names are trademarks of Amazon.com, Inc. or its affiliates.</p>
+<p>Data is derived from the public AWS Config conformance pack sample templates (github awslabs/aws-config-rules) and the AWS Config managed conformance pack catalog on docs.aws.amazon.com. Analysis and presentation are machine-generated and may contain errors based on inconsistency in original source data.</p>
+
+<h2 id="credits">Credits</h2>
+<p>confpackrulebase is an analytical tool and publication by Baden Hughes, an independent security and compliance engineer. Contact: <a href="mailto:hello@confpackrulebase.com">hello@confpackrulebase.com</a>. Low-volume announcements list available on request.</p>
+<p>Conformance pack data &copy; 2026 Amazon.com, Amazon Web Services or its affiliates.</p>
+<p>Pipeline, analysis, site generator and website © 2026 Baden Hughes.</p>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

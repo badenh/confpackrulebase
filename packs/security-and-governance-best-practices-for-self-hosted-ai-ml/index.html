@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML — Packs</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/packs/">Packs</a> / <span>Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML</span></nav>
+<h1>Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML</h1>
+<p class="page-intro">Everything we know about this sample conformance pack: its hand-curated annotations, source links, nearest sibling packs by rule overlap, and the full rule list.</p>
+<p class="muted mono">Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml</p>
+
+<section class="meta">
+  <dl>
+    <dt>Type</dt><dd><a href="/custom/">Custom (sample template)</a></dd>
+<dt>Country</dt><dd><a href="/countries/cloud/">cloud</a></dd><dt>Industry</dt><dd><a href="/industries/aws/">AWS</a></dd><dt>Standard</dt><dd><a href="/standards/self-hosted-ai-ml/">Self-hosted AI/ML</a></dd>    <dt>Source</dt><dd><a href="https://github.com/awslabs/aws-config-rules/blob/master/aws-config-conformance-packs/Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml" rel="noopener">GitHub</a></dd>
+<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/security-and-governance-best-practices-for-self-hosted-AI-ML.html" rel="noopener">Security and Governance Best Practices for Self-Hosted AI/ML</a></dd>    <dt>Rules</dt><dd>122</dd>
+    <dt>Exclusive</dt><dd>27 (22.1%)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Related managed packs — Similarity Score (Jaccard)</h2>
+  <details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Managed pack</th><td>AWS-managed conformance pack with overlapping rules. Links to managed detail.</td></tr>
+          <tr><th scope="row">Similarity Score (Jaccard)</th><td>Similarity of the rule sets. Low scores are expected — managed and sample catalogs are curated independently.</td></tr>
+          <tr><th scope="row">Shared</th><td>Rules present in both packs.</td></tr>
+          <tr><th scope="row">Union</th><td>Distinct rules across the two packs combined.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+  <table class="data">
+    <thead><tr><th>Managed pack</th><th>Similarity Score (Jaccard)</th><th>Shared</th><th>Union</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="/managed/managed-cpack-soc-2-2023/">SOC 2 - AICPA Trust Services Criteria</a></td>
+        <td>0.111</td>
+        <td>41</td>
+        <td>371</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-cost-optimization/">AWS Well-Architected Framework (WAF) v10 - Cost Optimization Pillar</a></td>
+        <td>0.076</td>
+        <td>14</td>
+        <td>183</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-cis-v8-ig1/">CIS Critical Security Controls v8 - Implementation Group 1 (IG1)</a></td>
+        <td>0.064</td>
+        <td>17</td>
+        <td>264</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-aws-waf-v10-sustainability/">AWS Well-Architected Framework (WAF) v10 - Sustainability Pillar</a></td>
+        <td>0.032</td>
+        <td>4</td>
+        <td>126</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+<section>
+  <h2>Exclusive rules (27)</h2>
+  <ul>
+      <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a> <span class="muted mono">ALB_LISTENER_TAGGED</span></li>
+      <li><a href="/rules/alb-tagged/">alb-tagged</a> <span class="muted mono">ALB_TAGGED</span></li>
+      <li><a href="/rules/approved-amis-by-tag/">approved-amis-by-tag</a> <span class="muted mono">APPROVED_AMIS_BY_TAG</span></li>
+      <li><a href="/rules/autoscaling-launch-template/">autoscaling-launch-template</a> <span class="muted mono">AUTOSCALING_LAUNCH_TEMPLATE</span></li>
+      <li><a href="/rules/desired-instance-tenancy/">desired-instance-tenancy</a> <span class="muted mono">DESIRED_INSTANCE_TENANCY</span></li>
+      <li><a href="/rules/desired-instance-type/">desired-instance-type</a> <span class="muted mono">DESIRED_INSTANCE_TYPE</span></li>
+      <li><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a> <span class="muted mono">EC2_CAPACITY_RESERVATION_TAGGED</span></li>
+      <li><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a> <span class="muted mono">EC2_DHCP_OPTIONS_TAGGED</span></li>
+      <li><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a> <span class="muted mono">EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED</span></li>
+      <li><a href="/rules/ec2-fleet-tagged/">ec2-fleet-tagged</a> <span class="muted mono">EC2_FLEET_TAGGED</span></li>
+      <li><a href="/rules/ec2-launch-templates-ebs-volume-encrypted/">ec2-launch-templates-ebs-volume-encrypted</a> <span class="muted mono">EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED</span></li>
+      <li><a href="/rules/ec2-launch-template-tagged/">ec2-launch-template-tagged</a> <span class="muted mono">EC2_LAUNCH_TEMPLATE_TAGGED</span></li>
+      <li><a href="/rules/ec2-paravirtual-instance-check/">ec2-paravirtual-instance-check</a> <span class="muted mono">EC2_PARAVIRTUAL_INSTANCE_CHECK</span></li>
+      <li><a href="/rules/ec2-prefix-list-tagged/">ec2-prefix-list-tagged</a> <span class="muted mono">EC2_PREFIX_LIST_TAGGED</span></li>
+      <li><a href="/rules/ec2-spot-fleet-request-ct-encryption-at-rest/">ec2-spot-fleet-request-ct-encryption-at-rest</a> <span class="muted mono">EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST</span></li>
+      <li><a href="/rules/ecr-repository-cmk-encryption-enabled/">ecr-repository-cmk-encryption-enabled</a> <span class="muted mono">ECR_REPOSITORY_CMK_ENCRYPTION_ENABLED</span></li>
+      <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a> <span class="muted mono">ECR_REPOSITORY_TAGGED</span></li>
+      <li><a href="/rules/elbv2-listener-encryption-in-transit/">elbv2-listener-encryption-in-transit</a> <span class="muted mono">ELBV2_LISTENER_ENCRYPTION_IN_TRANSIT</span></li>
+      <li><a href="/rules/frauddetector-entity-type-tagged/">frauddetector-entity-type-tagged</a> <span class="muted mono">FRAUDDETECTOR_ENTITY_TYPE_TAGGED</span></li>
+      <li><a href="/rules/frauddetector-label-tagged/">frauddetector-label-tagged</a> <span class="muted mono">FRAUDDETECTOR_LABEL_TAGGED</span></li>
+      <li><a href="/rules/frauddetector-outcome-tagged/">frauddetector-outcome-tagged</a> <span class="muted mono">FRAUDDETECTOR_OUTCOME_TAGGED</span></li>
+      <li><a href="/rules/frauddetector-variable-tagged/">frauddetector-variable-tagged</a> <span class="muted mono">FRAUDDETECTOR_VARIABLE_TAGGED</span></li>
+      <li><a href="/rules/kendra-index-tagged/">kendra-index-tagged</a> <span class="muted mono">KENDRA_INDEX_TAGGED</span></li>
+      <li><a href="/rules/nlb-cross-zone-load-balancing-enabled/">nlb-cross-zone-load-balancing-enabled</a> <span class="muted mono">NLB_CROSS_ZONE_LOAD_BALANCING_ENABLED</span></li>
+      <li><a href="/rules/nlb-listener-tagged/">nlb-listener-tagged</a> <span class="muted mono">NLB_LISTENER_TAGGED</span></li>
+      <li><a href="/rules/nlb-logging-enabled/">nlb-logging-enabled</a> <span class="muted mono">NLB_LOGGING_ENABLED</span></li>
+      <li><a href="/rules/nlb-tagged/">nlb-tagged</a> <span class="muted mono">NLB_TAGGED</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>All rules (122)</h2>
+  <ul class="columns-2">
+      <li><a href="/rules/alb-desync-mode-check/">alb-desync-mode-check</a></li>
+      <li><a href="/rules/alb-http-drop-invalid-header-enabled/">alb-http-drop-invalid-header-enabled</a></li>
+      <li><a href="/rules/alb-http-to-https-redirection-check/">alb-http-to-https-redirection-check</a></li>
+      <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a></li>
+      <li><a href="/rules/alb-tagged/">alb-tagged</a></li>
+      <li><a href="/rules/alb-waf-enabled/">alb-waf-enabled</a></li>
+      <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a></li>
+      <li><a href="/rules/api-gwv2-authorization-type-configured/">api-gwv2-authorization-type-configured</a></li>
+      <li><a href="/rules/api-gw-associated-with-waf/">api-gw-associated-with-waf</a></li>
+      <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a></li>
+      <li><a href="/rules/api-gw-endpoint-type-check/">api-gw-endpoint-type-check</a></li>
+      <li><a href="/rules/api-gw-execution-logging-enabled/">api-gw-execution-logging-enabled</a></li>
+      <li><a href="/rules/api-gw-rest-api-tagged/">api-gw-rest-api-tagged</a></li>
+      <li><a href="/rules/api-gw-ssl-enabled/">api-gw-ssl-enabled</a></li>
+      <li><a href="/rules/api-gw-stage-tagged/">api-gw-stage-tagged</a></li>
+      <li><a href="/rules/api-gw-xray-enabled/">api-gw-xray-enabled</a></li>
+      <li><a href="/rules/approved-amis-by-tag/">approved-amis-by-tag</a></li>
+      <li><a href="/rules/autoscaling-capacity-rebalancing/">autoscaling-capacity-rebalancing</a></li>
+      <li><a href="/rules/autoscaling-group-elb-healthcheck-required/">autoscaling-group-elb-healthcheck-required</a></li>
+      <li><a href="/rules/autoscaling-launchconfig-requires-imdsv2/">autoscaling-launchconfig-requires-imdsv2</a></li>
+      <li><a href="/rules/autoscaling-launch-config-hop-limit/">autoscaling-launch-config-hop-limit</a></li>
+      <li><a href="/rules/autoscaling-launch-config-public-ip-disabled/">autoscaling-launch-config-public-ip-disabled</a></li>
+      <li><a href="/rules/autoscaling-launch-template/">autoscaling-launch-template</a></li>
+      <li><a href="/rules/autoscaling-multiple-instance-types/">autoscaling-multiple-instance-types</a></li>
+      <li><a href="/rules/desired-instance-tenancy/">desired-instance-tenancy</a></li>
+      <li><a href="/rules/desired-instance-type/">desired-instance-type</a></li>
+      <li><a href="/rules/ebs-optimized-instance/">ebs-optimized-instance</a></li>
+      <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a></li>
+      <li><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a></li>
+      <li><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a></li>
+      <li><a href="/rules/ec2-ebs-encryption-by-default/">ec2-ebs-encryption-by-default</a></li>
+      <li><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a></li>
+      <li><a href="/rules/ec2-fleet-tagged/">ec2-fleet-tagged</a></li>
+      <li><a href="/rules/ec2-imdsv2-check/">ec2-imdsv2-check</a></li>
+      <li><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a></li>
+      <li><a href="/rules/ec2-instance-launched-with-allowed-ami/">ec2-instance-launched-with-allowed-ami</a></li>
+      <li><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a></li>
+      <li><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a></li>
+      <li><a href="/rules/ec2-instance-no-public-ip/">ec2-instance-no-public-ip</a></li>
+      <li><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a></li>
+      <li><a href="/rules/ec2-launch-templates-ebs-volume-encrypted/">ec2-launch-templates-ebs-volume-encrypted</a></li>
+      <li><a href="/rules/ec2-launch-template-imdsv2-check/">ec2-launch-template-imdsv2-check</a></li>
+      <li><a href="/rules/ec2-launch-template-public-ip-disabled/">ec2-launch-template-public-ip-disabled</a></li>
+      <li><a href="/rules/ec2-launch-template-tagged/">ec2-launch-template-tagged</a></li>
+      <li><a href="/rules/ec2-managedinstance-association-compliance-status-check/">ec2-managedinstance-association-compliance-status-check</a></li>
+      <li><a href="/rules/ec2-managedinstance-patch-compliance-status-check/">ec2-managedinstance-patch-compliance-status-check</a></li>
+      <li><a href="/rules/ec2-no-amazon-key-pair/">ec2-no-amazon-key-pair</a></li>
+      <li><a href="/rules/ec2-paravirtual-instance-check/">ec2-paravirtual-instance-check</a></li>
+      <li><a href="/rules/ec2-prefix-list-tagged/">ec2-prefix-list-tagged</a></li>
+      <li><a href="/rules/ec2-security-group-attached-to-eni/">ec2-security-group-attached-to-eni</a></li>
+      <li><a href="/rules/ec2-spot-fleet-request-ct-encryption-at-rest/">ec2-spot-fleet-request-ct-encryption-at-rest</a></li>
+      <li><a href="/rules/ec2-stopped-instance/">ec2-stopped-instance</a></li>
+      <li><a href="/rules/ec2-token-hop-limit-check/">ec2-token-hop-limit-check</a></li>
+      <li><a href="/rules/ec2-volume-inuse-check/">ec2-volume-inuse-check</a></li>
+      <li><a href="/rules/ecr-private-image-scanning-enabled/">ecr-private-image-scanning-enabled</a></li>
+      <li><a href="/rules/ecr-private-lifecycle-policy-configured/">ecr-private-lifecycle-policy-configured</a></li>
+      <li><a href="/rules/ecr-private-tag-immutability-enabled/">ecr-private-tag-immutability-enabled</a></li>
+      <li><a href="/rules/ecr-repository-cmk-encryption-enabled/">ecr-repository-cmk-encryption-enabled</a></li>
+      <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a></li>
+      <li><a href="/rules/ecs-containers-nonprivileged/">ecs-containers-nonprivileged</a></li>
+      <li><a href="/rules/ecs-containers-readonly-access/">ecs-containers-readonly-access</a></li>
+      <li><a href="/rules/ecs-container-insights-enabled/">ecs-container-insights-enabled</a></li>
+      <li><a href="/rules/ecs-fargate-latest-platform-version/">ecs-fargate-latest-platform-version</a></li>
+      <li><a href="/rules/ecs-no-environment-secrets/">ecs-no-environment-secrets</a></li>
+      <li><a href="/rules/ecs-task-definition-nonroot-user/">ecs-task-definition-nonroot-user</a></li>
+      <li><a href="/rules/ecs-task-definition-pid-mode-check/">ecs-task-definition-pid-mode-check</a></li>
+      <li><a href="/rules/ecs-task-definition-user-for-host-mode-check/">ecs-task-definition-user-for-host-mode-check</a></li>
+      <li><a href="/rules/efs-access-point-enforce-root-directory/">efs-access-point-enforce-root-directory</a></li>
+      <li><a href="/rules/efs-access-point-enforce-user-identity/">efs-access-point-enforce-user-identity</a></li>
+      <li><a href="/rules/efs-encrypted-check/">efs-encrypted-check</a></li>
+      <li><a href="/rules/efs-in-backup-plan/">efs-in-backup-plan</a></li>
+      <li><a href="/rules/eks-cluster-supported-version/">eks-cluster-supported-version</a></li>
+      <li><a href="/rules/eks-endpoint-no-public-access/">eks-endpoint-no-public-access</a></li>
+      <li><a href="/rules/eks-secrets-encrypted/">eks-secrets-encrypted</a></li>
+      <li><a href="/rules/elbv2-acm-certificate-required/">elbv2-acm-certificate-required</a></li>
+      <li><a href="/rules/elbv2-listener-encryption-in-transit/">elbv2-listener-encryption-in-transit</a></li>
+      <li><a href="/rules/elbv2-multiple-az/">elbv2-multiple-az</a></li>
+      <li><a href="/rules/elb-deletion-protection-enabled/">elb-deletion-protection-enabled</a></li>
+      <li><a href="/rules/elb-logging-enabled/">elb-logging-enabled</a></li>
+      <li><a href="/rules/emr-kerberos-enabled/">emr-kerberos-enabled</a></li>
+      <li><a href="/rules/emr-master-no-public-ip/">emr-master-no-public-ip</a></li>
+      <li><a href="/rules/encrypted-volumes/">encrypted-volumes</a></li>
+      <li><a href="/rules/frauddetector-entity-type-tagged/">frauddetector-entity-type-tagged</a></li>
+      <li><a href="/rules/frauddetector-label-tagged/">frauddetector-label-tagged</a></li>
+      <li><a href="/rules/frauddetector-outcome-tagged/">frauddetector-outcome-tagged</a></li>
+      <li><a href="/rules/frauddetector-variable-tagged/">frauddetector-variable-tagged</a></li>
+      <li><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a></li>
+      <li><a href="/rules/kendra-index-tagged/">kendra-index-tagged</a></li>
+      <li><a href="/rules/nlb-cross-zone-load-balancing-enabled/">nlb-cross-zone-load-balancing-enabled</a></li>
+      <li><a href="/rules/nlb-listener-tagged/">nlb-listener-tagged</a></li>
+      <li><a href="/rules/nlb-logging-enabled/">nlb-logging-enabled</a></li>
+      <li><a href="/rules/nlb-tagged/">nlb-tagged</a></li>
+      <li><a href="/rules/opensearchserverless-collection-standbyreplicas-enabled/">opensearchserverless-collection-standbyreplicas-enabled</a></li>
+      <li><a href="/rules/opensearch-access-control-enabled/">opensearch-access-control-enabled</a></li>
+      <li><a href="/rules/opensearch-audit-logging-enabled/">opensearch-audit-logging-enabled</a></li>
+      <li><a href="/rules/opensearch-data-node-fault-tolerance/">opensearch-data-node-fault-tolerance</a></li>
+      <li><a href="/rules/opensearch-encrypted-at-rest/">opensearch-encrypted-at-rest</a></li>
+      <li><a href="/rules/opensearch-https-required/">opensearch-https-required</a></li>
+      <li><a href="/rules/opensearch-in-vpc-only/">opensearch-in-vpc-only</a></li>
+      <li><a href="/rules/opensearch-logs-to-cloudwatch/">opensearch-logs-to-cloudwatch</a></li>
+      <li><a href="/rules/opensearch-node-to-node-encryption-check/">opensearch-node-to-node-encryption-check</a></li>
+      <li><a href="/rules/opensearch-primary-node-fault-tolerance/">opensearch-primary-node-fault-tolerance</a></li>
+      <li><a href="/rules/opensearch-update-check/">opensearch-update-check</a></li>
+      <li><a href="/rules/s3-account-level-public-access-blocks-periodic/">s3-account-level-public-access-blocks-periodic</a></li>
+      <li><a href="/rules/s3-bucket-acl-prohibited/">s3-bucket-acl-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-default-lock-enabled/">s3-bucket-default-lock-enabled</a></li>
+      <li><a href="/rules/s3-bucket-level-public-access-prohibited/">s3-bucket-level-public-access-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-logging-enabled/">s3-bucket-logging-enabled</a></li>
+      <li><a href="/rules/s3-bucket-policy-grantee-check/">s3-bucket-policy-grantee-check</a></li>
+      <li><a href="/rules/s3-bucket-public-read-prohibited/">s3-bucket-public-read-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-public-write-prohibited/">s3-bucket-public-write-prohibited</a></li>
+      <li><a href="/rules/s3-bucket-replication-enabled/">s3-bucket-replication-enabled</a></li>
+      <li><a href="/rules/s3-bucket-server-side-encryption-enabled/">s3-bucket-server-side-encryption-enabled</a></li>
+      <li><a href="/rules/s3-bucket-ssl-requests-only/">s3-bucket-ssl-requests-only</a></li>
+      <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a></li>
+      <li><a href="/rules/s3-default-encryption-kms/">s3-default-encryption-kms</a></li>
+      <li><a href="/rules/s3-lifecycle-policy-check/">s3-lifecycle-policy-check</a></li>
+      <li><a href="/rules/secretsmanager-rotation-enabled-check/">secretsmanager-rotation-enabled-check</a></li>
+      <li><a href="/rules/secretsmanager-scheduled-rotation-success-check/">secretsmanager-scheduled-rotation-success-check</a></li>
+      <li><a href="/rules/secretsmanager-secret-periodic-rotation/">secretsmanager-secret-periodic-rotation</a></li>
+      <li><a href="/rules/secretsmanager-secret-unused/">secretsmanager-secret-unused</a></li>
+      <li><a href="/rules/secretsmanager-using-cmk/">secretsmanager-using-cmk</a></li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

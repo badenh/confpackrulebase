@@ -1,0 +1,1300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom conformance packs (sample templates) — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Custom conformance packs (sample templates)</h1>
+<p class="page-intro">Sample conformance pack templates from awslabs/aws-config-rules — customer-deployed yaml templates, not AWS-managed. Click a pack for annotations and rule contents.</p>
+
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every pack with its type, annotation tags, rule count, and uniqueness share; filter or click a row to drill in.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Pack</th><td>Pack display name. Links to the pack detail page.</td></tr>
+          <tr><th scope="row">Type</th><td>Managed (AWS maintains it) or custom (sample template you deploy yourself).</td></tr>
+          <tr><th scope="row">Country</th><td>Jurisdiction the pack maps to, when annotated.</td></tr>
+          <tr><th scope="row">Industry</th><td>Industry or sector the pack targets, when annotated.</td></tr>
+          <tr><th scope="row">Standard</th><td>Compliance standard or benchmark the pack implements, when annotated.</td></tr>
+          <tr><th scope="row">Rules</th><td>Number of AWS Config rules contained in the pack.</td></tr>
+          <tr><th scope="row">Exclusive</th><td>Rules unique to this pack across the sample corpus (managed packs leave this blank).</td></tr>
+          <tr><th scope="row">Uniqueness</th><td>Share of the pack&#39;s rules that appear only in this pack.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<div class="table-controls">
+  <input class="filter-input" data-target="packs-table" placeholder="Filter rows…">
+</div>
+<table class="data" id="packs-table">
+  <thead>
+    <tr>
+      <th>Pack</th>
+      <th>Type</th>
+      <th>Country</th>
+      <th>Industry</th>
+      <th>Standard</th>
+      <th>Rules</th>
+      <th>Exclusive</th>
+      <th>Uniqueness</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-800-181/">Operational-Best-Practices-For-NIST-800-181</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/nist-800-181/">NIST 800-181</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-abs-ccigv2-standard/">Operational-Best-Practices-for-ABS-CCIGv2-Standard</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/abs-ccig/">ABS CCIG</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-apra-cpg-234/">Operational-Best-Practices-for-APRA-CPG-234</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/australia/">Australia</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/apra-cpg-234/">APRA CPG 234</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cccs-medium/">Operational-Best-Practices-for-CCCS-Medium</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/canada/">Canada</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/cccs-medium/">CCCS Medium</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig2/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/cis-v8-ig2/">CIS v8 IG2</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig3/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG3</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/cis-v8-ig3/">CIS v8 IG3</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cisa-cyber-essentials/">Operational-Best-Practices-for-CISA-Cyber-Essentials</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/cisa-cyber-essentials/">CISA Cyber Essentials</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-hipaa-security/">Operational-Best-Practices-for-HIPAA-Security</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/healthcare/">healthcare</a></td>
+        <td><a href="/standards/hipaa-security/">HIPAA Security</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-mas-trmg/">Operational-Best-Practices-for-MAS-TRMG</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/mas-trmg/">MAS TRMG</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-800-53-rev-5/">Operational-Best-Practices-for-NIST-800-53-rev-5</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/nist-800-53/">NIST 800-53</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-800-171/">Operational-Best-Practices-for-NIST-800-171</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/defense/">defense</a></td>
+        <td><a href="/standards/nist-800-171/">NIST 800-171</a></td>
+        <td>130</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cmmc-2-0-level-2/">Operational-Best-Practices-for-CMMC-2.0-Level-2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/defense/">defense</a></td>
+        <td><a href="/standards/cmmc-2-0/">CMMC 2.0</a></td>
+        <td>129</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp-moderate/">Operational-Best-Practices-for-FedRAMP-Moderate</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/fedramp-moderate/">FedRAMP Moderate</a></td>
+        <td>129</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp/">Operational-Best-Practices-for-FedRAMP</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/fedramp/">FedRAMP</a></td>
+        <td>129</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nbc-trmg/">Operational-Best-Practices-for-NBC-TRMG</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cambodia/">Cambodia</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/nbc-trmg/">NBC TRMG</a></td>
+        <td>129</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-pci-dss/">Operational-Best-Practices-for-PCI-DSS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/pci-dss/">PCI DSS</a></td>
+        <td>129</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-abs-ccigv2-material/">Operational-Best-Practices-for-ABS-CCIGv2-Material</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/abs-ccig/">ABS CCIG</a></td>
+        <td>128</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-bnm-rmit/">Operational-Best-Practices-for-BNM-RMiT</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/malaysia/">Malaysia</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/bnm-rmit/">BNM RMiT</a></td>
+        <td>128</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fda-21cfr-part-11/">Operational-Best-Practices-for-FDA-21CFR-Part-11</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/life-sciences/">life-sciences</a></td>
+        <td><a href="/standards/fda-21-cfr-part-11/">FDA 21 CFR Part 11</a></td>
+        <td>128</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-csf/">Operational-Best-Practices-for-NIST-CSF</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/nist-csf/">NIST CSF</a></td>
+        <td>128</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-aws-well-architected-security-pillar/">Operational-Best-Practices-for-AWS-Well-Architected-Security-Pillar</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-well-architected/">AWS Well-Architected</a></td>
+        <td>127</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-irs-1075/">Operational-Best-Practices-for-IRS-1075</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/irs-1075/">IRS 1075</a></td>
+        <td>127</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ncsc-cloudsec-principles/">Operational-Best-Practices-for-NCSC-CloudSec-Principles</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/uk/">UK</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/ncsc-cloud-security-principles/">NCSC Cloud Security Principles</a></td>
+        <td>127</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nydfs-23-nycrr-500/">Operational-Best-Practices-for-NYDFS-23-NYCRR-500</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/nydfs-23-nycrr-500/">NYDFS 23 NYCRR 500</a></td>
+        <td>127</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-pci-dss-v4-0-including-global-resourcetypes/">Operational-Best-Practices-for-PCI-DSS-v4.0-including-global-resourcetypes</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/pci-dss/">PCI DSS</a></td>
+        <td>127</td>
+        <td>11</td>
+        <td>8.7%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-germany-c5/">Operational-Best-Practices-for-Germany-C5</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/germany/">Germany</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/bsi-c5/">BSI C5</a></td>
+        <td>126</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-privacy-framework/">Operational-Best-Practices-for-NIST-Privacy-Framework</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/nist-privacy-framework/">NIST Privacy Framework</a></td>
+        <td>126</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp-highpart1/">Operational-Best-Practices-for-FedRAMP-HighPart1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/fedramp/">FedRAMP</a></td>
+        <td>125</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-rbi-masterdirection/">Operational-Best-Practices-for-RBI-MasterDirection</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/india/">India</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/rbi/">RBI</a></td>
+        <td>123</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ffiec/">Operational-Best-Practices-for-FFIEC</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/ffiec/">FFIEC</a></td>
+        <td>122</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ncsc-caf/">Operational-Best-Practices-for-NCSC-CAF</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/uk/">UK</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/ncsc-caf/">NCSC CAF</a></td>
+        <td>122</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-and-governance-best-practices-for-self-hosted-ai-ml/">Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/self-hosted-ai-ml/">Self-hosted AI/ML</a></td>
+        <td>122</td>
+        <td>27</td>
+        <td>22.1%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cjis/">Operational-Best-Practices-for-CJIS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/cjis/">CJIS</a></td>
+        <td>117</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp-low/">Operational-Best-Practices-for-FedRAMP-Low</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/fedramp/">FedRAMP</a></td>
+        <td>117</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-kisms-cpack/">Operational-Best-Practices-for-KISMS-cpack</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/south-korea/">South Korea</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/k-isms/">K-ISMS</a></td>
+        <td>116</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-kisms/">Operational-Best-Practices-for-KISMS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/south-korea/">South Korea</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/k-isms/">K-ISMS</a></td>
+        <td>116</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-acsc-ism-part1/">Operational-Best-Practices-for-ACSC-ISM-Part1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/australia/">Australia</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/acsc-ism/">ACSC ISM</a></td>
+        <td>114</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ccn-ens-high/">Operational-Best-Practices-for-CCN-ENS-High</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/spain/">Spain</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/ens/">ENS</a></td>
+        <td>114</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ccn-ens-medium/">Operational-Best-Practices-for-CCN-ENS-Medium</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/spain/">Spain</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/ens/">ENS</a></td>
+        <td>113</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ccn-ens-low/">Operational-Best-Practices-for-CCN-ENS-Low</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/spain/">Spain</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/ens/">ENS</a></td>
+        <td>112</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-enisa-cybersecurity-guide/">Operational-Best-Practices-for-ENISA-Cybersecurity-Guide</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/eu/">EU</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/enisa-cybersecurity-guide/">ENISA Cybersecurity Guide</a></td>
+        <td>111</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-rbi-basic-cyber-security-framework/">Operational-Best-Practices-for-RBI-Basic-Cyber-Security-Framework</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/india/">India</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/rbi/">RBI</a></td>
+        <td>110</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-1800-25/">Operational-Best-Practices-for-NIST-1800-25</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/nist-1800-25/">NIST 1800-25</a></td>
+        <td>109</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-800-53-rev-4/">Operational-Best-Practices-for-NIST-800-53-rev-4</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/nist-800-53/">NIST 800-53</a></td>
+        <td>107</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-pci-dss-v4-0-excluding-global-resourcetypes/">Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/pci-dss/">PCI DSS</a></td>
+        <td>99</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp-highpart2/">Operational-Best-Practices-for-FedRAMP-HighPart2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/fedramp/">FedRAMP</a></td>
+        <td>97</td>
+        <td>1</td>
+        <td>1.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-critical-security-controls-v8-ig1/">Operational-Best-Practices-for-CIS-Critical-Security-Controls-v8-IG1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/cis-v8-ig1/">CIS v8 IG1</a></td>
+        <td>93</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nzism-foundation/">Operational-Best-Practices-for-NZISM-Foundation</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/new-zealand/">New Zealand</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/nzism/">NZISM</a></td>
+        <td>91</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-and-governance-best-practices-for-amazon-sagemaker-ai/">Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-sagemaker-ai/">AWS SageMaker AI</a></td>
+        <td>91</td>
+        <td>29</td>
+        <td>31.9%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-gxp-eu-annex-11/">Operational-Best-Practices-for-GxP-EU-Annex-11</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/eu/">EU</a></td>
+        <td><a href="/industries/life-sciences/">life-sciences</a></td>
+        <td><a href="/standards/gxp/">GxP</a></td>
+        <td>86</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-top20/">Operational-Best-Practices-for-CIS-Top20</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/cis-top-20/">CIS Top 20</a></td>
+        <td>84</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-and-governance-best-practices-for-amazon-bedrock/">Security-and-Governance-Best-Practices-for-Amazon-Bedrock</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-bedrock/">AWS Bedrock</a></td>
+        <td>76</td>
+        <td>7</td>
+        <td>9.2%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-and-governance-best-practices-for-ai-ml-supporting-infrastructure/">Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/ai-ml-supporting-infra/">AI/ML Supporting Infra</a></td>
+        <td>72</td>
+        <td>27</td>
+        <td>37.5%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cmmc-2-0-level-1/">Operational-Best-Practices-for-CMMC-2.0-Level-1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/defense/">defense</a></td>
+        <td><a href="/standards/cmmc-2-0/">CMMC 2.0</a></td>
+        <td>70</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-swift-csp/">Operational-Best-Practices-for-SWIFT-CSP</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/swift-csp/">SWIFT CSP</a></td>
+        <td>69</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-aws-well-architected-reliability-pillar/">Operational-Best-Practices-for-AWS-Well-Architected-Reliability-Pillar</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-well-architected/">AWS Well-Architected</a></td>
+        <td>69</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-mas-notice-655/">Operational-Best-Practices-for-MAS-Notice-655</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/mas-notice/">MAS Notice</a></td>
+        <td>68</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nist-800-172/">Operational-Best-Practices-for-NIST-800-172</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/defense/">defense</a></td>
+        <td><a href="/standards/nist-800-172/">NIST 800-172</a></td>
+        <td>64</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-gramm-leach-bliley-act/">Operational-Best-Practices-for-Gramm-Leach-Bliley-Act</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/glba/">GLBA</a></td>
+        <td>63</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nerc-cip-bcsi/">Operational-Best-Practices-for-NERC-CIP-BCSI</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/energy/">energy</a></td>
+        <td><a href="/standards/nerc-cip/">NERC CIP</a></td>
+        <td>62</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nerc-cip/">Operational-Best-Practices-for-NERC-CIP</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/usa/">USA</a></td>
+        <td><a href="/industries/energy/">energy</a></td>
+        <td><a href="/standards/nerc-cip/">NERC CIP</a></td>
+        <td>62</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nzism-nztransition/">Operational-Best-Practices-for-NZISM-NZTransition</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/new-zealand/">New Zealand</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/nzism/">NZISM</a></td>
+        <td>61</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-acsc-essential8/">Operational-Best-Practices-for-ACSC-Essential8</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/australia/">Australia</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/acsc-essential-8/">ACSC Essential 8</a></td>
+        <td>49</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-security-identity-and-compliance-services/">Operational-Best-Practices-For-Security-Identity-and-Compliance-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/security-identity-compliance/">Security/Identity/Compliance</a></td>
+        <td>48</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-security-services/">Operational-Best-Practices-for-Security-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/security-services/">Security Services</a></td>
+        <td>44</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-datalakes-and-analytics-services/">Operational-Best-Practices-for-Datalakes-and-Analytics-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/datalakes-analytics/">Datalakes &amp; Analytics</a></td>
+        <td>42</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-v1-4-level2/">Operational-Best-Practices-for-CIS-AWS-v1.4-Level2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-v1-4-l2/">CIS AWS v1.4 L2</a></td>
+        <td>38</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-bcp-and-dr/">Operational-Best-Practices-for-BCP-and-DR</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/bcp-dr/">BCP &amp; DR</a></td>
+        <td>38</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-encryption-and-keys/">Operational-Best-Practices-for-Encryption-and-Keys</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/encryption-keys/">Encryption &amp; Keys</a></td>
+        <td>37</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-compute-services/">Operational-Best-Practices-for-Compute-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/compute-services/">Compute Services</a></td>
+        <td>35</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-fb-v1-3-level2/">Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-fb-v1-3-l2/">CIS AWS FB v1.3 L2</a></td>
+        <td>30</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-v1-3-level2/">Operational-Best-Practices-for-CIS-AWS-v1.3-Level2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-v1-3-l2/">CIS AWS v1.3 L2</a></td>
+        <td>30</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-database-services/">Operational-Best-Practices-for-Database-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/database-services/">Database Services</a></td>
+        <td>30</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/aws-control-tower-detective-guardrails/">AWS-Control-Tower-Detective-Guardrails</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-control-tower/">AWS Control Tower</a></td>
+        <td>30</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-devops/">Operational-Best-Practices-for-DevOps</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/devops/">DevOps</a></td>
+        <td>28</td>
+        <td>1</td>
+        <td>3.6%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-storage-services/">Operational-Best-Practices-for-Storage-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/storage-services/">Storage Services</a></td>
+        <td>28</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-v1-4-level1/">Operational-Best-Practices-for-CIS-AWS-v1.4-Level1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-v1-4-l1/">CIS AWS v1.4 L1</a></td>
+        <td>27</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-networking-and-content-delivery-services/">Operational-Best-Practices-For-Networking-and-Content-Delivery-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/networking/">Networking</a></td>
+        <td>27</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-networking-services/">Operational-Best-Practices-for-Networking-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/networking/">Networking</a></td>
+        <td>24</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-data-resiliency/">Operational-Best-Practices-for-Data-Resiliency</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/data-resiliency/">Data Resiliency</a></td>
+        <td>23</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-fb-v1-3-level1/">Operational-Best-Practices-for-CIS-AWS-FB-v1.3-Level1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-fb-v1-3-l1/">CIS AWS FB v1.3 L1</a></td>
+        <td>22</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis-aws-v1-3-level1/">Operational-Best-Practices-for-CIS-AWS-v1.3-Level1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/cis-aws-v1-3-l1/">CIS AWS v1.3 L1</a></td>
+        <td>22</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cis/">Operational-Best-Practices-for-CIS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/global/">global</a></td>
+        <td><a href="/industries/general/">general</a></td>
+        <td><a href="/standards/cis-generic/">CIS (generic)</a></td>
+        <td>22</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-logging/">Operational-Best-Practices-for-Logging</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/logging/">Logging</a></td>
+        <td>22</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-ec2/">Operational-Best-Practices-for-EC2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-ec2/">AWS EC2</a></td>
+        <td>22</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-publicly-accessible-resources/">Operational-Best-Practices-for-Publicly-Accessible-Resources</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/public-access/">Public Access</a></td>
+        <td>21</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-management-governance-services/">Operational-Best-Practices-for-Management-Governance-Services</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/management-governance/">Management &amp; Governance</a></td>
+        <td>18</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-monitoring/">Operational-Best-Practices-for-Monitoring</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/monitoring/">Monitoring</a></td>
+        <td>18</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-aws-identity-and-access-management/">Operational-Best-Practices-for-AWS-Identity-and-Access-Management</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-iam/">AWS IAM</a></td>
+        <td>17</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-rds/">Security-Best-Practices-for-RDS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-rds/">AWS RDS</a></td>
+        <td>17</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-load-balancing/">Operational-Best-Practices-for-Load-Balancing</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/load-balancing/">Load Balancing</a></td>
+        <td>16</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-serverless/">Operational-Best-Practices-for-Serverless</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/serverless/">Serverless</a></td>
+        <td>16</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-abs-ccigv2-material-part-1/">Operational-Best-Practices-for-ABS-CCIGv2-Material-Part-1</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/abs-ccig/">ABS CCIG</a></td>
+        <td>15</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-acsc-ism-part2/">Operational-Best-Practices-for-ACSC-ISM-Part2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/australia/">Australia</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/acsc-ism/">ACSC ISM</a></td>
+        <td>14</td>
+        <td>9</td>
+        <td>64.3%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-abs-ccigv2-material-part-2/">Operational-Best-Practices-for-ABS-CCIGv2-Material-Part-2</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/singapore/">Singapore</a></td>
+        <td><a href="/industries/finance/">finance</a></td>
+        <td><a href="/standards/abs-ccig/">ABS CCIG</a></td>
+        <td>14</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-amazon-s3/">Operational-Best-Practices-for-Amazon-S3</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-s3/">AWS S3</a></td>
+        <td>14</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-asset-management/">Operational-Best-Practices-for-Asset-Management</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/asset-management/">Asset Management</a></td>
+        <td>13</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-aws-backup/">Operational-Best-Practices-for-AWS-Backup</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/backup/">Backup</a></td>
+        <td>13</td>
+        <td>1</td>
+        <td>7.7%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-nzism-extension/">Operational-Best-Practices-for-NZISM-Extension</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/new-zealand/">New Zealand</a></td>
+        <td><a href="/industries/public-sector/">public-sector</a></td>
+        <td><a href="/standards/nzism/">NZISM</a></td>
+        <td>12</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/threat-informed-security-best-practices-fundamental/">Threat-Informed-Security-Best-Practices-Fundamental</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/threat-informed-security/">Threat-Informed Security</a></td>
+        <td>10</td>
+        <td>2</td>
+        <td>20.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-cloudfront/">Security-Best-Practices-for-CloudFront</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-cloudfront/">AWS CloudFront</a></td>
+        <td>10</td>
+        <td>1</td>
+        <td>10.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-ecs/">Security-Best-Practices-for-ECS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-ecs/">AWS ECS</a></td>
+        <td>9</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-redshift/">Security-Best-Practices-for-Redshift</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-redshift/">AWS Redshift</a></td>
+        <td>9</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-api-gateway/">Operational-Best-Practices-for-API-Gateway</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-api-gateway/">AWS API Gateway</a></td>
+        <td>8</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-amazon-opensearch-service/">Security-Best-Practices-for-Amazon-OpenSearch-Service</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-opensearch/">AWS OpenSearch</a></td>
+        <td>8</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-autoscaling/">Security-Best-Practices-for-AutoScaling</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-auto-scaling/">AWS Auto Scaling</a></td>
+        <td>7</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-cloudtrail/">Security-Best-Practices-for-CloudTrail</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-cloudtrail/">AWS CloudTrail</a></td>
+        <td>7</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-amazon-dynamodb/">Operational-Best-Practices-for-Amazon-DynamoDB</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-dynamodb/">AWS DynamoDB</a></td>
+        <td>7</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-codebuild/">Security-Best-Practices-for-CodeBuild</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-codebuild/">AWS CodeBuild</a></td>
+        <td>6</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-amazon-s3-with-remediation/">Operational-Best-Practices-for-Amazon-S3-with-Remediation</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-s3/">AWS S3</a></td>
+        <td>6</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-aws-waf/">Security-Best-Practices-for-AWS-WAF</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-well-architected/">AWS Well-Architected</a></td>
+        <td>5</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-cloudwatch/">Operational-Best-Practices-for-CloudWatch</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-cloudwatch/">AWS CloudWatch</a></td>
+        <td>5</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-secrets-manager/">Security-Best-Practices-for-Secrets-Manager</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-ecr/">AWS ECR</a></td>
+        <td>5</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-efs/">Security-Best-Practices-for-EFS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-efs/">AWS EFS</a></td>
+        <td>4</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-eks/">Security-Best-Practices-for-EKS</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-eks/">AWS EKS</a></td>
+        <td>4</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-lambda/">Security-Best-Practices-for-Lambda</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-lambda/">AWS Lambda</a></td>
+        <td>4</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-network-firewall/">Security-Best-Practices-for-Network-Firewall</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-network-firewall/">AWS Network Firewall</a></td>
+        <td>4</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-ecr/">Security-Best-Practices-for-ECR</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-ecr/">AWS ECR</a></td>
+        <td>3</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/security-best-practices-for-sagemaker/">Security-Best-Practices-for-SageMaker</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-sagemaker/">AWS SageMaker</a></td>
+        <td>3</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/custom-conformance-pack/">custom-conformance-pack</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/example-custom/">example custom</a></td>
+        <td>2</td>
+        <td>1</td>
+        <td>50.0%</td>
+      </tr>
+      <tr>
+        <td><a href="/packs/operational-best-practices-for-amazon-dynamodb-with-remediation/">Operational-Best-Practices-for-Amazon-DynamoDB-with-Remediation</a></td>
+        <td><a href="/custom/">custom</a></td>
+        <td><a href="/countries/cloud/">cloud</a></td>
+        <td><a href="/industries/aws/">AWS</a></td>
+        <td><a href="/standards/aws-dynamodb/">AWS DynamoDB</a></td>
+        <td>2</td>
+        <td>0</td>
+        <td>0.0%</td>
+      </tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

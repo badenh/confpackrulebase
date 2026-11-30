@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ec2-no-amazon-key-pair — Rules</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/rules/">Rules</a> / <span>ec2-no-amazon-key-pair</span></nav>
+<h1>ec2-no-amazon-key-pair</h1>
+<p class="muted mono">EC2_NO_AMAZON_KEY_PAIR</p>
+
+<section class="meta">
+  <dl>
+    <dt>Service</dt><dd><a href="/services/ec2/">EC2</a></dd>
+    <dt>Tier</dt><dd><span class="badge tier-niche">niche</span></dd>
+    <dt>Trigger</dt><dd>config change</dd>
+    <dt>Appears in</dt><dd>6 packs</dd>
+    <dt>Owner</dt><dd>AWS</dd>
+    <dt>First seen</dt><dd>2026-11-26T00-46-07Z</dd>
+    <dt>Last seen</dt><dd>2026-11-30T05-09-47Z</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Description</h2>
+  <p>Checks if running Amazon Elastic Compute Cloud (EC2) instances are launched using amazon key pairs. The rule is NON_COMPLIANT if a running EC2 instance is launched with a key pair.</p>
+</section>
+
+<section>
+  <h2>Resource types</h2>
+  <ul class="chips">
+      <li><a href="/resources/aws-ec2-instance/">AWS::EC2::Instance</a></li>
+  </ul>
+</section>
+
+
+
+
+<section>
+  <h2>Packs (6)</h2>
+  <ul class="pack-list">
+      <li><a href="/packs/operational-best-practices-for-compute-services/">Operational-Best-Practices-for-Compute-Services.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-ec2/">Operational-Best-Practices-for-EC2.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-pci-dss-v4-0-excluding-global-resourcetypes/">Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-pci-dss-v4-0-including-global-resourcetypes/">Operational-Best-Practices-for-PCI-DSS-v4.0-including-global-resourcetypes.yaml</a></li>
+      <li><a href="/packs/operational-best-practices-for-swift-csp/">Operational-Best-Practices-for-SWIFT-CSP.yaml</a></li>
+      <li><a href="/packs/security-and-governance-best-practices-for-self-hosted-ai-ml/">Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Lenses</h2>
+<p><strong>Countries:</strong>
+<a href="/countries/cloud/">cloud</a>, <a href="/countries/global/">global</a>  </p><p><strong>Industries:</strong>
+<a href="/industries/aws/">AWS</a>, <a href="/industries/finance/">finance</a>  </p><p><strong>Standards:</strong>
+<a href="/standards/aws-ec2/">AWS EC2</a>, <a href="/standards/compute-services/">Compute Services</a>, <a href="/standards/pci-dss/">PCI DSS</a>, <a href="/standards/swift-csp/">SWIFT CSP</a>, <a href="/standards/self-hosted-ai-ml/">Self-hosted AI/ML</a>  </p></section>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>

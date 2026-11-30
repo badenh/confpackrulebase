@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — confpackrulebase</title>
+  <link rel="stylesheet" href="/assets/style.css?v=de9bc1b6">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXK8XGTQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand">confpackrulebase</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/rules/">Rules</a>
+      <a href="/types/">Types</a>
+      <a href="/packs/">Packs</a>
+      <a href="/custom/">Custom</a>
+      <a href="/managed/">Managed</a>
+      <a href="/similarity/">Similarity</a>
+      <a href="/services/">Services</a>
+      <a href="/resources/">Resources</a>
+      <a href="/standards/">Standards</a>
+      <a href="/countries/">Countries</a>
+      <a href="/industries/">Industries</a>
+      <a href="/health/">Health</a>
+      <a href="/activity/">Activity</a>
+      <a href="/about/">About</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search rules, packs, …" autocomplete="off">
+    <div id="search-results" hidden></div>
+  </div>
+</header>
+<main class="wrap">
+<h1>Services</h1>
+<p class="page-intro">AWS services covered by rules in the catalog, derived from each rule's resource scope or source identifier. Click a service to see its rules.</p>
+<nav class="page-toc" aria-label="On this page">
+  <strong>On this page:</strong>
+  <a href="#distribution">Distribution</a>
+  <a href="#data-table">Data table</a>
+</nav>
+
+<h2 id="distribution">Distribution</h2>
+<p class="muted">One bar per AWS service, height = number of rules targeting it; hover a bar for the name and count.</p>
+<div class="vbars dense">
+    <a class="vcol" href="/services/ec2/" data-label="EC2: 55 rules">
+      <div class="vtrack"><div class="vfill" style="height: 100.0%"></div></div>
+    </a>
+    <a class="vcol" href="/services/rds/" data-label="RDS: 29 rules">
+      <div class="vtrack"><div class="vfill" style="height: 52.72727272727273%"></div></div>
+    </a>
+    <a class="vcol" href="/services/s3/" data-label="S3: 25 rules">
+      <div class="vtrack"><div class="vfill" style="height: 45.45454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/sagemaker/" data-label="SageMaker: 20 rules">
+      <div class="vtrack"><div class="vfill" style="height: 36.36363636363637%"></div></div>
+    </a>
+    <a class="vcol" href="/services/iam/" data-label="IAM: 19 rules">
+      <div class="vtrack"><div class="vfill" style="height: 34.54545454545455%"></div></div>
+    </a>
+    <a class="vcol" href="/services/elasticloadbalancingv2/" data-label="ElasticLoadBalancingV2: 14 rules">
+      <div class="vtrack"><div class="vfill" style="height: 25.454545454545453%"></div></div>
+    </a>
+    <a class="vcol" href="/services/cloudfront/" data-label="CloudFront: 12 rules">
+      <div class="vtrack"><div class="vfill" style="height: 21.818181818181817%"></div></div>
+    </a>
+    <a class="vcol" href="/services/cloudtrail/" data-label="CloudTrail: 12 rules">
+      <div class="vtrack"><div class="vfill" style="height: 21.818181818181817%"></div></div>
+    </a>
+    <a class="vcol" href="/services/guardduty/" data-label="GuardDuty: 11 rules">
+      <div class="vtrack"><div class="vfill" style="height: 20.0%"></div></div>
+    </a>
+    <a class="vcol" href="/services/opensearch/" data-label="OpenSearch: 11 rules">
+      <div class="vtrack"><div class="vfill" style="height: 20.0%"></div></div>
+    </a>
+    <a class="vcol" href="/services/ecs/" data-label="ECS: 10 rules">
+      <div class="vtrack"><div class="vfill" style="height: 18.181818181818183%"></div></div>
+    </a>
+    <a class="vcol" href="/services/redshift/" data-label="Redshift: 10 rules">
+      <div class="vtrack"><div class="vfill" style="height: 18.181818181818183%"></div></div>
+    </a>
+    <a class="vcol" href="/services/dynamodb/" data-label="DynamoDB: 9 rules">
+      <div class="vtrack"><div class="vfill" style="height: 16.363636363636363%"></div></div>
+    </a>
+    <a class="vcol" href="/services/lambda/" data-label="Lambda: 9 rules">
+      <div class="vtrack"><div class="vfill" style="height: 16.363636363636363%"></div></div>
+    </a>
+    <a class="vcol" href="/services/apigateway/" data-label="ApiGateway: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.545454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/autoscaling/" data-label="AutoScaling: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.545454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/elasticloadbalancing/" data-label="ElasticLoadBalancing: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.545454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/cognito/" data-label="Cognito: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.545454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/networkfirewall/" data-label="NetworkFirewall: 8 rules">
+      <div class="vtrack"><div class="vfill" style="height: 14.545454545454545%"></div></div>
+    </a>
+    <a class="vcol" href="/services/athena/" data-label="Athena: 7 rules">
+      <div class="vtrack"><div class="vfill" style="height: 12.727272727272727%"></div></div>
+    </a>
+    <a class="vcol" href="/services/cloudwatch/" data-label="CloudWatch: 7 rules">
+      <div class="vtrack"><div class="vfill" style="height: 12.727272727272727%"></div></div>
+    </a>
+    <a class="vcol" href="/services/neptune/" data-label="Neptune: 7 rules">
+      <div class="vtrack"><div class="vfill" style="height: 12.727272727272727%"></div></div>
+    </a>
+    <a class="vcol" href="/services/codebuild/" data-label="CodeBuild: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 10.909090909090908%"></div></div>
+    </a>
+    <a class="vcol" href="/services/efs/" data-label="EFS: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 10.909090909090908%"></div></div>
+    </a>
+    <a class="vcol" href="/services/eks/" data-label="EKS: 6 rules">
+      <div class="vtrack"><div class="vfill" style="height: 10.909090909090908%"></div></div>
+    </a>
+    <a class="vcol" href="/services/ecr/" data-label="ECR: 5 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.090909090909092%"></div></div>
+    </a>
+    <a class="vcol" href="/services/secretsmanager/" data-label="SecretsManager: 5 rules">
+      <div class="vtrack"><div class="vfill" style="height: 9.090909090909092%"></div></div>
+    </a>
+    <a class="vcol" href="/services/backup/" data-label="Backup: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/elasticsearch/" data-label="Elasticsearch: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/frauddetector/" data-label="FraudDetector: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/glue/" data-label="Glue: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/inspector/" data-label="Inspector: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/wafv2/" data-label="WAFv2: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/waf/" data-label="WAF: 4 rules">
+      <div class="vtrack"><div class="vfill" style="height: 7.2727272727272725%"></div></div>
+    </a>
+    <a class="vcol" href="/services/elasticbeanstalk/" data-label="ElasticBeanstalk: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/bedrock/" data-label="Bedrock: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/codedeploy/" data-label="CodeDeploy: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/dms/" data-label="DMS: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/ssm/" data-label="SSM: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/emr/" data-label="EMR: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/wafregional/" data-label="WAFRegional: 3 rules">
+      <div class="vtrack"><div class="vfill" style="height: 5.454545454545454%"></div></div>
+    </a>
+    <a class="vcol" href="/services/acm/" data-label="ACM: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/apigatewayv2/" data-label="ApiGatewayV2: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/appmesh/" data-label="AppMesh: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/appsync/" data-label="AppSync: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/config/" data-label="Config: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/kms/" data-label="KMS: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/codepipeline/" data-label="CodePipeline: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/dax/" data-label="DAX: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/macie/" data-label="Macie: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/amazonmq/" data-label="AmazonMQ: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/sns/" data-label="SNS: 2 rules">
+      <div class="vtrack"><div class="vfill" style="height: 3.6363636363636362%"></div></div>
+    </a>
+    <a class="vcol" href="/services/organizations/" data-label="Organizations: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/acmpca/" data-label="ACMPCA: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/cloudformation/" data-label="CloudFormation: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/logs/" data-label="Logs: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/elasticache/" data-label="ElastiCache: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/fsx/" data-label="FSx: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/kendra/" data-label="Kendra: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/kinesis/" data-label="Kinesis: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/msk/" data-label="MSK: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/securityhub/" data-label="SecurityHub: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/servicecatalog/" data-label="ServiceCatalog: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/shield/" data-label="Shield: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/sqs/" data-label="SQS: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/stepfunctions/" data-label="StepFunctions: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+    <a class="vcol" href="/services/transfer/" data-label="Transfer: 1 rules">
+      <div class="vtrack"><div class="vfill" style="height: 1.8181818181818181%"></div></div>
+    </a>
+</div>
+<h2 id="data-table">Data table</h2>
+<p class="muted">Every service with its rule count; click a row to see the rules.</p>
+<details class="legend">
+  <summary><span class="legend-chip">Column legend</span></summary>
+  <div class="legend-card">
+    <table class="legend-table">
+      <thead><tr><th>Column</th><th>Description</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Service</th><td>AWS service prefix. Links to the service detail page.</td></tr>
+          <tr><th scope="row">Rules</th><td>Number of canonical rules whose source identifier starts with this prefix.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>
+<table class="data">
+  <thead><tr><th>Service</th><th>Rules</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/services/ec2/">EC2</a></td><td>55</td></tr>
+      <tr><td><a href="/services/rds/">RDS</a></td><td>29</td></tr>
+      <tr><td><a href="/services/s3/">S3</a></td><td>25</td></tr>
+      <tr><td><a href="/services/sagemaker/">SageMaker</a></td><td>20</td></tr>
+      <tr><td><a href="/services/iam/">IAM</a></td><td>19</td></tr>
+      <tr><td><a href="/services/elasticloadbalancingv2/">ElasticLoadBalancingV2</a></td><td>14</td></tr>
+      <tr><td><a href="/services/cloudfront/">CloudFront</a></td><td>12</td></tr>
+      <tr><td><a href="/services/cloudtrail/">CloudTrail</a></td><td>12</td></tr>
+      <tr><td><a href="/services/guardduty/">GuardDuty</a></td><td>11</td></tr>
+      <tr><td><a href="/services/opensearch/">OpenSearch</a></td><td>11</td></tr>
+      <tr><td><a href="/services/ecs/">ECS</a></td><td>10</td></tr>
+      <tr><td><a href="/services/redshift/">Redshift</a></td><td>10</td></tr>
+      <tr><td><a href="/services/dynamodb/">DynamoDB</a></td><td>9</td></tr>
+      <tr><td><a href="/services/lambda/">Lambda</a></td><td>9</td></tr>
+      <tr><td><a href="/services/apigateway/">ApiGateway</a></td><td>8</td></tr>
+      <tr><td><a href="/services/autoscaling/">AutoScaling</a></td><td>8</td></tr>
+      <tr><td><a href="/services/elasticloadbalancing/">ElasticLoadBalancing</a></td><td>8</td></tr>
+      <tr><td><a href="/services/cognito/">Cognito</a></td><td>8</td></tr>
+      <tr><td><a href="/services/networkfirewall/">NetworkFirewall</a></td><td>8</td></tr>
+      <tr><td><a href="/services/athena/">Athena</a></td><td>7</td></tr>
+      <tr><td><a href="/services/cloudwatch/">CloudWatch</a></td><td>7</td></tr>
+      <tr><td><a href="/services/neptune/">Neptune</a></td><td>7</td></tr>
+      <tr><td><a href="/services/codebuild/">CodeBuild</a></td><td>6</td></tr>
+      <tr><td><a href="/services/efs/">EFS</a></td><td>6</td></tr>
+      <tr><td><a href="/services/eks/">EKS</a></td><td>6</td></tr>
+      <tr><td><a href="/services/ecr/">ECR</a></td><td>5</td></tr>
+      <tr><td><a href="/services/secretsmanager/">SecretsManager</a></td><td>5</td></tr>
+      <tr><td><a href="/services/backup/">Backup</a></td><td>4</td></tr>
+      <tr><td><a href="/services/elasticsearch/">Elasticsearch</a></td><td>4</td></tr>
+      <tr><td><a href="/services/frauddetector/">FraudDetector</a></td><td>4</td></tr>
+      <tr><td><a href="/services/glue/">Glue</a></td><td>4</td></tr>
+      <tr><td><a href="/services/inspector/">Inspector</a></td><td>4</td></tr>
+      <tr><td><a href="/services/wafv2/">WAFv2</a></td><td>4</td></tr>
+      <tr><td><a href="/services/waf/">WAF</a></td><td>4</td></tr>
+      <tr><td><a href="/services/elasticbeanstalk/">ElasticBeanstalk</a></td><td>3</td></tr>
+      <tr><td><a href="/services/bedrock/">Bedrock</a></td><td>3</td></tr>
+      <tr><td><a href="/services/codedeploy/">CodeDeploy</a></td><td>3</td></tr>
+      <tr><td><a href="/services/dms/">DMS</a></td><td>3</td></tr>
+      <tr><td><a href="/services/ssm/">SSM</a></td><td>3</td></tr>
+      <tr><td><a href="/services/emr/">EMR</a></td><td>3</td></tr>
+      <tr><td><a href="/services/wafregional/">WAFRegional</a></td><td>3</td></tr>
+      <tr><td><a href="/services/acm/">ACM</a></td><td>2</td></tr>
+      <tr><td><a href="/services/apigatewayv2/">ApiGatewayV2</a></td><td>2</td></tr>
+      <tr><td><a href="/services/appmesh/">AppMesh</a></td><td>2</td></tr>
+      <tr><td><a href="/services/appsync/">AppSync</a></td><td>2</td></tr>
+      <tr><td><a href="/services/config/">Config</a></td><td>2</td></tr>
+      <tr><td><a href="/services/kms/">KMS</a></td><td>2</td></tr>
+      <tr><td><a href="/services/codepipeline/">CodePipeline</a></td><td>2</td></tr>
+      <tr><td><a href="/services/dax/">DAX</a></td><td>2</td></tr>
+      <tr><td><a href="/services/macie/">Macie</a></td><td>2</td></tr>
+      <tr><td><a href="/services/amazonmq/">AmazonMQ</a></td><td>2</td></tr>
+      <tr><td><a href="/services/sns/">SNS</a></td><td>2</td></tr>
+      <tr><td><a href="/services/organizations/">Organizations</a></td><td>1</td></tr>
+      <tr><td><a href="/services/acmpca/">ACMPCA</a></td><td>1</td></tr>
+      <tr><td><a href="/services/cloudformation/">CloudFormation</a></td><td>1</td></tr>
+      <tr><td><a href="/services/logs/">Logs</a></td><td>1</td></tr>
+      <tr><td><a href="/services/elasticache/">ElastiCache</a></td><td>1</td></tr>
+      <tr><td><a href="/services/fsx/">FSx</a></td><td>1</td></tr>
+      <tr><td><a href="/services/kendra/">Kendra</a></td><td>1</td></tr>
+      <tr><td><a href="/services/kinesis/">Kinesis</a></td><td>1</td></tr>
+      <tr><td><a href="/services/msk/">MSK</a></td><td>1</td></tr>
+      <tr><td><a href="/services/securityhub/">SecurityHub</a></td><td>1</td></tr>
+      <tr><td><a href="/services/servicecatalog/">ServiceCatalog</a></td><td>1</td></tr>
+      <tr><td><a href="/services/shield/">Shield</a></td><td>1</td></tr>
+      <tr><td><a href="/services/sqs/">SQS</a></td><td>1</td></tr>
+      <tr><td><a href="/services/stepfunctions/">StepFunctions</a></td><td>1</td></tr>
+      <tr><td><a href="/services/transfer/">Transfer</a></td><td>1</td></tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap">
+  <p>Generated 2026-11-30T05:09:51.882222+00:00 · run <code>2026-11-30T05-09-48Z</code></p>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/table.js" defer></script>
+</body>
+</html>
