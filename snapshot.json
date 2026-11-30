@@ -127,7 +127,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ACCOUNT_PART_OF_ORGANIZATIONS": {
     "source_identifier": "ACCOUNT_PART_OF_ORGANIZATIONS",
@@ -216,7 +216,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ACM_CERTIFICATE_EXPIRATION_CHECK": {
     "source_identifier": "ACM_CERTIFICATE_EXPIRATION_CHECK",
@@ -333,7 +333,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ACM_CERTIFICATE_RSA_CHECK": {
     "source_identifier": "ACM_CERTIFICATE_RSA_CHECK",
@@ -364,7 +364,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ACM_PCA_ROOT_CA_DISABLED": {
     "source_identifier": "ACM_PCA_ROOT_CA_DISABLED",
@@ -395,7 +395,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_DESYNC_MODE_CHECK": {
     "source_identifier": "ALB_DESYNC_MODE_CHECK",
@@ -434,7 +434,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_HTTP_DROP_INVALID_HEADER_ENABLED": {
     "source_identifier": "ALB_HTTP_DROP_INVALID_HEADER_ENABLED",
@@ -511,7 +511,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_HTTP_TO_HTTPS_REDIRECTION_CHECK": {
     "source_identifier": "ALB_HTTP_TO_HTTPS_REDIRECTION_CHECK",
@@ -644,7 +644,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_LISTENER_TAGGED": {
     "source_identifier": "ALB_LISTENER_TAGGED",
@@ -669,7 +669,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_TAGGED": {
     "source_identifier": "ALB_TAGGED",
@@ -694,7 +694,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ALB_WAF_ENABLED": {
     "source_identifier": "ALB_WAF_ENABLED",
@@ -818,7 +818,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GWV2_ACCESS_LOGS_ENABLED": {
     "source_identifier": "API_GWV2_ACCESS_LOGS_ENABLED",
@@ -849,7 +849,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GWV2_AUTHORIZATION_TYPE_CONFIGURED": {
     "source_identifier": "API_GWV2_AUTHORIZATION_TYPE_CONFIGURED",
@@ -876,7 +876,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_ASSOCIATED_WITH_WAF": {
     "source_identifier": "API_GW_ASSOCIATED_WITH_WAF",
@@ -994,7 +994,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_CACHE_ENABLED_AND_ENCRYPTED": {
     "source_identifier": "API_GW_CACHE_ENABLED_AND_ENCRYPTED",
@@ -1121,7 +1121,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_ENDPOINT_TYPE_CHECK": {
     "source_identifier": "API_GW_ENDPOINT_TYPE_CHECK",
@@ -1160,7 +1160,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_EXECUTION_LOGGING_ENABLED": {
     "source_identifier": "API_GW_EXECUTION_LOGGING_ENABLED",
@@ -1304,7 +1304,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_REST_API_TAGGED": {
     "source_identifier": "API_GW_REST_API_TAGGED",
@@ -1331,7 +1331,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_SSL_ENABLED": {
     "source_identifier": "API_GW_SSL_ENABLED",
@@ -1452,7 +1452,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_STAGE_TAGGED": {
     "source_identifier": "API_GW_STAGE_TAGGED",
@@ -1479,7 +1479,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "API_GW_XRAY_ENABLED": {
     "source_identifier": "API_GW_XRAY_ENABLED",
@@ -1532,7 +1532,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "APPMESH_VIRTUAL_GATEWAY_BACKEND_DEFAULTS_TLS": {
     "source_identifier": "APPMESH_VIRTUAL_GATEWAY_BACKEND_DEFAULTS_TLS",
@@ -1561,7 +1561,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "APPMESH_VIRTUAL_NODE_BACKEND_DEFAULTS_TLS_ON": {
     "source_identifier": "APPMESH_VIRTUAL_NODE_BACKEND_DEFAULTS_TLS_ON",
@@ -1590,7 +1590,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "APPROVED_AMIS_BY_TAG": {
     "source_identifier": "APPROVED_AMIS_BY_TAG",
@@ -1617,7 +1617,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "APPSYNC_ASSOCIATED_WITH_WAF": {
     "source_identifier": "APPSYNC_ASSOCIATED_WITH_WAF",
@@ -1650,7 +1650,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "APPSYNC_LOGGING_ENABLED": {
     "source_identifier": "APPSYNC_LOGGING_ENABLED",
@@ -1681,7 +1681,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_DATA_CATALOG_DESCRIPTION": {
     "source_identifier": "ATHENA_DATA_CATALOG_DESCRIPTION",
@@ -1706,7 +1706,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_PREPARED_STATEMENT_DESCRIPTION": {
     "source_identifier": "ATHENA_PREPARED_STATEMENT_DESCRIPTION",
@@ -1731,7 +1731,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_WORKGROUP_DESCRIPTION": {
     "source_identifier": "ATHENA_WORKGROUP_DESCRIPTION",
@@ -1756,7 +1756,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_WORKGROUP_ENCRYPTED_AT_REST": {
     "source_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
@@ -1785,7 +1785,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_WORKGROUP_ENFORCE_WORKGROUP_CONFIGURATION": {
     "source_identifier": "ATHENA_WORKGROUP_ENFORCE_WORKGROUP_CONFIGURATION",
@@ -1810,7 +1810,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_WORKGROUP_ENGINE_VERSION_AUTO_UPGRADE": {
     "source_identifier": "ATHENA_WORKGROUP_ENGINE_VERSION_AUTO_UPGRADE",
@@ -1835,7 +1835,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ATHENA_WORKGROUP_LOGGING_ENABLED": {
     "source_identifier": "ATHENA_WORKGROUP_LOGGING_ENABLED",
@@ -1860,7 +1860,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AURORA_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT": {
     "source_identifier": "AURORA_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
@@ -1889,7 +1889,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AURORA_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "AURORA_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -1972,7 +1972,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_CAPACITY_REBALANCING": {
     "source_identifier": "AUTOSCALING_CAPACITY_REBALANCING",
@@ -2007,7 +2007,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_GROUP_ELB_HEALTHCHECK_REQUIRED": {
     "source_identifier": "AUTOSCALING_GROUP_ELB_HEALTHCHECK_REQUIRED",
@@ -2103,7 +2103,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_LAUNCHCONFIG_REQUIRES_IMDSV2": {
     "source_identifier": "AUTOSCALING_LAUNCHCONFIG_REQUIRES_IMDSV2",
@@ -2143,7 +2143,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_LAUNCH_CONFIG_HOP_LIMIT": {
     "source_identifier": "AUTOSCALING_LAUNCH_CONFIG_HOP_LIMIT",
@@ -2176,7 +2176,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_LAUNCH_CONFIG_PUBLIC_IP_DISABLED": {
     "source_identifier": "AUTOSCALING_LAUNCH_CONFIG_PUBLIC_IP_DISABLED",
@@ -2291,7 +2291,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_LAUNCH_TEMPLATE": {
     "source_identifier": "AUTOSCALING_LAUNCH_TEMPLATE",
@@ -2316,7 +2316,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_MULTIPLE_AZ": {
     "source_identifier": "AUTOSCALING_MULTIPLE_AZ",
@@ -2349,7 +2349,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AUTOSCALING_MULTIPLE_INSTANCE_TYPES": {
     "source_identifier": "AUTOSCALING_MULTIPLE_INSTANCE_TYPES",
@@ -2384,7 +2384,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "AWS_CONFIG_PROCESS_CHECK": {
     "source_identifier": "AWS_CONFIG_PROCESS_CHECK",
@@ -2503,7 +2503,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK": {
     "source_identifier": "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK",
@@ -2597,7 +2597,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BACKUP_RECOVERY_POINT_ENCRYPTED": {
     "source_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
@@ -2680,7 +2680,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BACKUP_RECOVERY_POINT_MANUAL_DELETION_DISABLED": {
     "source_identifier": "BACKUP_RECOVERY_POINT_MANUAL_DELETION_DISABLED",
@@ -2753,7 +2753,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BACKUP_RECOVERY_POINT_MINIMUM_RETENTION_CHECK": {
     "source_identifier": "BACKUP_RECOVERY_POINT_MINIMUM_RETENTION_CHECK",
@@ -2818,7 +2818,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BEANSTALK_ENHANCED_HEALTH_REPORTING_ENABLED": {
     "source_identifier": "BEANSTALK_ENHANCED_HEALTH_REPORTING_ENABLED",
@@ -2883,7 +2883,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BEDROCKAGENTCORE_GATEWAY_AUTHORIZER_ENABLED": {
     "source_identifier": "BEDROCKAGENTCORE_GATEWAY_AUTHORIZER_ENABLED",
@@ -2908,7 +2908,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BEDROCKAGENTCORE_RUNTIME_PRIVATE_NETWORK_REQUIRED": {
     "source_identifier": "BEDROCKAGENTCORE_RUNTIME_PRIVATE_NETWORK_REQUIRED",
@@ -2933,7 +2933,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "BEDROCK_AGENTCORE_MEMORY_ENCRYPTION_ENABLED": {
     "source_identifier": "BEDROCK_AGENTCORE_MEMORY_ENCRYPTION_ENABLED",
@@ -2958,7 +2958,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLB_DESYNC_MODE_CHECK": {
     "source_identifier": "CLB_DESYNC_MODE_CHECK",
@@ -2993,7 +2993,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLB_MULTIPLE_AZ": {
     "source_identifier": "CLB_MULTIPLE_AZ",
@@ -3030,7 +3030,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFORMATION_STACK_NOTIFICATION_CHECK": {
     "source_identifier": "CLOUDFORMATION_STACK_NOTIFICATION_CHECK",
@@ -3061,7 +3061,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_ACCESSLOGS_ENABLED": {
     "source_identifier": "CLOUDFRONT_ACCESSLOGS_ENABLED",
@@ -3096,7 +3096,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_ASSOCIATED_WITH_WAF": {
     "source_identifier": "CLOUDFRONT_ASSOCIATED_WITH_WAF",
@@ -3134,7 +3134,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_CUSTOM_SSL_CERTIFICATE": {
     "source_identifier": "CLOUDFRONT_CUSTOM_SSL_CERTIFICATE",
@@ -3165,7 +3165,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_DEFAULT_ROOT_OBJECT_CONFIGURED": {
     "source_identifier": "CLOUDFRONT_DEFAULT_ROOT_OBJECT_CONFIGURED",
@@ -3198,7 +3198,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_NO_DEPRECATED_SSL_PROTOCOLS": {
     "source_identifier": "CLOUDFRONT_NO_DEPRECATED_SSL_PROTOCOLS",
@@ -3229,7 +3229,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_ORIGIN_ACCESS_IDENTITY_ENABLED": {
     "source_identifier": "CLOUDFRONT_ORIGIN_ACCESS_IDENTITY_ENABLED",
@@ -3260,7 +3260,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_ORIGIN_FAILOVER_ENABLED": {
     "source_identifier": "CLOUDFRONT_ORIGIN_FAILOVER_ENABLED",
@@ -3289,7 +3289,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_S3_ORIGIN_ACCESS_CONTROL_ENABLED": {
     "source_identifier": "CLOUDFRONT_S3_ORIGIN_ACCESS_CONTROL_ENABLED",
@@ -3318,7 +3318,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_SECURITY_POLICY_CHECK": {
     "source_identifier": "CLOUDFRONT_SECURITY_POLICY_CHECK",
@@ -3347,7 +3347,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_SNI_ENABLED": {
     "source_identifier": "CLOUDFRONT_SNI_ENABLED",
@@ -3378,7 +3378,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_TRAFFIC_TO_ORIGIN_ENCRYPTED": {
     "source_identifier": "CLOUDFRONT_TRAFFIC_TO_ORIGIN_ENCRYPTED",
@@ -3409,7 +3409,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDFRONT_VIEWER_POLICY_HTTPS": {
     "source_identifier": "CLOUDFRONT_VIEWER_POLICY_HTTPS",
@@ -3444,7 +3444,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_ALL_READ_S3_DATA_EVENT_CHECK": {
     "source_identifier": "CLOUDTRAIL_ALL_READ_S3_DATA_EVENT_CHECK",
@@ -3469,7 +3469,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_ALL_WRITE_S3_DATA_EVENT_CHECK": {
     "source_identifier": "CLOUDTRAIL_ALL_WRITE_S3_DATA_EVENT_CHECK",
@@ -3494,7 +3494,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_EVENT_DATA_STORE_MULTI_REGION": {
     "source_identifier": "CLOUDTRAIL_EVENT_DATA_STORE_MULTI_REGION",
@@ -3519,7 +3519,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_S3_BUCKET_ACCESS_LOGGING": {
     "source_identifier": "CLOUDTRAIL_S3_BUCKET_ACCESS_LOGGING",
@@ -3544,7 +3544,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_S3_BUCKET_PUBLIC_ACCESS_PROHIBITED": {
     "source_identifier": "CLOUDTRAIL_S3_BUCKET_PUBLIC_ACCESS_PROHIBITED",
@@ -3575,7 +3575,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_S3_DATAEVENTS_ENABLED": {
     "source_identifier": "CLOUDTRAIL_S3_DATAEVENTS_ENABLED",
@@ -3712,7 +3712,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDTRAIL_SECURITY_TRAIL_ENABLED": {
     "source_identifier": "CLOUDTRAIL_SECURITY_TRAIL_ENABLED",
@@ -3793,7 +3793,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_ALARM_ACTION_CHECK": {
     "source_identifier": "CLOUDWATCH_ALARM_ACTION_CHECK",
@@ -3902,7 +3902,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_ALARM_ACTION_ENABLED_CHECK": {
     "source_identifier": "CLOUDWATCH_ALARM_ACTION_ENABLED_CHECK",
@@ -3935,7 +3935,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_ALARM_DESCRIPTION": {
     "source_identifier": "CLOUDWATCH_ALARM_DESCRIPTION",
@@ -3960,7 +3960,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_ALARM_RESOURCE_CHECK": {
     "source_identifier": "CLOUDWATCH_ALARM_RESOURCE_CHECK",
@@ -3998,7 +3998,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_ALARM_SETTINGS_CHECK": {
     "source_identifier": "CLOUDWATCH_ALARM_SETTINGS_CHECK",
@@ -4033,7 +4033,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_LOG_GROUP_ENCRYPTED": {
     "source_identifier": "CLOUDWATCH_LOG_GROUP_ENCRYPTED",
@@ -4146,7 +4146,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUDWATCH_METRIC_STREAM_TAGGED": {
     "source_identifier": "CLOUDWATCH_METRIC_STREAM_TAGGED",
@@ -4171,7 +4171,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED": {
     "source_identifier": "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED",
@@ -4329,7 +4329,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUD_TRAIL_ENABLED": {
     "source_identifier": "CLOUD_TRAIL_ENABLED",
@@ -4471,7 +4471,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUD_TRAIL_ENCRYPTION_ENABLED": {
     "source_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
@@ -4611,7 +4611,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CLOUD_TRAIL_LOG_FILE_VALIDATION_ENABLED": {
     "source_identifier": "CLOUD_TRAIL_LOG_FILE_VALIDATION_ENABLED",
@@ -4731,7 +4731,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CMK_BACKING_KEY_ROTATION_ENABLED": {
     "source_identifier": "CMK_BACKING_KEY_ROTATION_ENABLED",
@@ -4838,7 +4838,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION": {
     "source_identifier": "CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION",
@@ -4901,7 +4901,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK": {
     "source_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
@@ -4952,7 +4952,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_ENVVAR_AWSCRED_CHECK": {
     "source_identifier": "CODEBUILD_PROJECT_ENVVAR_AWSCRED_CHECK",
@@ -5047,7 +5047,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_LOGGING_ENABLED": {
     "source_identifier": "CODEBUILD_PROJECT_LOGGING_ENABLED",
@@ -5110,7 +5110,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_S3_LOGS_ENCRYPTED": {
     "source_identifier": "CODEBUILD_PROJECT_S3_LOGS_ENCRYPTED",
@@ -5161,7 +5161,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEBUILD_PROJECT_SOURCE_REPO_URL_CHECK": {
     "source_identifier": "CODEBUILD_PROJECT_SOURCE_REPO_URL_CHECK",
@@ -5248,7 +5248,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED": {
     "source_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
@@ -5279,7 +5279,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEDEPLOY_EC2_MINIMUM_HEALTHY_HOSTS_CONFIGURED": {
     "source_identifier": "CODEDEPLOY_EC2_MINIMUM_HEALTHY_HOSTS_CONFIGURED",
@@ -5310,7 +5310,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEDEPLOY_LAMBDA_ALLATONCE_TRAFFIC_SHIFT_DISABLED": {
     "source_identifier": "CODEDEPLOY_LAMBDA_ALLATONCE_TRAFFIC_SHIFT_DISABLED",
@@ -5343,7 +5343,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEPIPELINE_DEPLOYMENT_COUNT_CHECK": {
     "source_identifier": "CODEPIPELINE_DEPLOYMENT_COUNT_CHECK",
@@ -5374,7 +5374,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CODEPIPELINE_REGION_FANOUT_CHECK": {
     "source_identifier": "CODEPIPELINE_REGION_FANOUT_CHECK",
@@ -5405,7 +5405,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS": {
     "source_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
@@ -5430,7 +5430,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK": {
     "source_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
@@ -5455,7 +5455,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK": {
     "source_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
@@ -5480,7 +5480,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED": {
     "source_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
@@ -5505,7 +5505,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USER_POOL_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "COGNITO_USER_POOL_DELETION_PROTECTION_ENABLED",
@@ -5530,7 +5530,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USER_POOL_MFA_ENABLED": {
     "source_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
@@ -5555,7 +5555,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK": {
     "source_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
@@ -5580,7 +5580,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "COGNITO_USER_POOL_TAGGED": {
     "source_identifier": "COGNITO_USER_POOL_TAGGED",
@@ -5605,7 +5605,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "CW_LOGGROUP_RETENTION_PERIOD_CHECK": {
     "source_identifier": "CW_LOGGROUP_RETENTION_PERIOD_CHECK",
@@ -5714,7 +5714,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DAX_ENCRYPTION_ENABLED": {
     "source_identifier": "DAX_ENCRYPTION_ENABLED",
@@ -5745,7 +5745,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DAX_TLS_ENDPOINT_ENCRYPTION": {
     "source_identifier": "DAX_TLS_ENDPOINT_ENCRYPTION",
@@ -5774,7 +5774,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DB_INSTANCE_BACKUP_ENABLED": {
     "source_identifier": "DB_INSTANCE_BACKUP_ENABLED",
@@ -5905,7 +5905,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DESIRED_INSTANCE_TENANCY": {
     "source_identifier": "DESIRED_INSTANCE_TENANCY",
@@ -5932,7 +5932,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DESIRED_INSTANCE_TYPE": {
     "source_identifier": "DESIRED_INSTANCE_TYPE",
@@ -5959,7 +5959,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DMS_ENDPOINT_SSL_CONFIGURED": {
     "source_identifier": "DMS_ENDPOINT_SSL_CONFIGURED",
@@ -5990,7 +5990,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DMS_REDIS_TLS_ENABLED": {
     "source_identifier": "DMS_REDIS_TLS_ENABLED",
@@ -6021,7 +6021,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DMS_REPLICATION_NOT_PUBLIC": {
     "source_identifier": "DMS_REPLICATION_NOT_PUBLIC",
@@ -6148,7 +6148,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DOCDB_CLUSTER_ENCRYPTED": {
     "source_identifier": "DOCDB_CLUSTER_ENCRYPTED",
@@ -6177,7 +6177,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DOCDB_CLUSTER_SNAPSHOT_PUBLIC_PROHIBITED": {
     "source_identifier": "DOCDB_CLUSTER_SNAPSHOT_PUBLIC_PROHIBITED",
@@ -6206,7 +6206,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_AUTOSCALING_ENABLED": {
     "source_identifier": "DYNAMODB_AUTOSCALING_ENABLED",
@@ -6328,7 +6328,7 @@
       "Operational-Best-Practices-for-Amazon-DynamoDB-with-Remediation.yaml"
     ],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_IN_BACKUP_PLAN": {
     "source_identifier": "DYNAMODB_IN_BACKUP_PLAN",
@@ -6449,7 +6449,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_LAST_BACKUP_RECOVERY_POINT_CREATED": {
     "source_identifier": "DYNAMODB_LAST_BACKUP_RECOVERY_POINT_CREATED",
@@ -6474,7 +6474,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_PITR_ENABLED": {
     "source_identifier": "DYNAMODB_PITR_ENABLED",
@@ -6599,7 +6599,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "DYNAMODB_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -6654,7 +6654,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_TABLE_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "DYNAMODB_TABLE_DELETION_PROTECTION_ENABLED",
@@ -6679,7 +6679,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_TABLE_ENCRYPTED_KMS": {
     "source_identifier": "DYNAMODB_TABLE_ENCRYPTED_KMS",
@@ -6794,7 +6794,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_TABLE_ENCRYPTION_ENABLED": {
     "source_identifier": "DYNAMODB_TABLE_ENCRYPTION_ENABLED",
@@ -6825,7 +6825,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "DYNAMODB_THROUGHPUT_LIMIT_CHECK": {
     "source_identifier": "DYNAMODB_THROUGHPUT_LIMIT_CHECK",
@@ -6912,7 +6912,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EBS_IN_BACKUP_PLAN": {
     "source_identifier": "EBS_IN_BACKUP_PLAN",
@@ -7027,7 +7027,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EBS_OPTIMIZED_INSTANCE": {
     "source_identifier": "EBS_OPTIMIZED_INSTANCE",
@@ -7118,7 +7118,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EBS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT": {
     "source_identifier": "EBS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
@@ -7147,7 +7147,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EBS_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "EBS_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -7202,7 +7202,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK": {
     "source_identifier": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
@@ -7346,7 +7346,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_CAPACITY_RESERVATION_TAGGED": {
     "source_identifier": "EC2_CAPACITY_RESERVATION_TAGGED",
@@ -7371,7 +7371,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_CLIENT_VPN_NOT_AUTHORIZE_ALL": {
     "source_identifier": "EC2_CLIENT_VPN_NOT_AUTHORIZE_ALL",
@@ -7402,7 +7402,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_DHCP_OPTIONS_TAGGED": {
     "source_identifier": "EC2_DHCP_OPTIONS_TAGGED",
@@ -7427,7 +7427,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_EBS_ENCRYPTION_BY_DEFAULT": {
     "source_identifier": "EC2_EBS_ENCRYPTION_BY_DEFAULT",
@@ -7574,7 +7574,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED": {
     "source_identifier": "EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED",
@@ -7599,7 +7599,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_FLEET_TAGGED": {
     "source_identifier": "EC2_FLEET_TAGGED",
@@ -7624,7 +7624,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_IMDSV2_CHECK": {
     "source_identifier": "EC2_IMDSV2_CHECK",
@@ -7724,7 +7724,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_DETAILED_MONITORING_ENABLED": {
     "source_identifier": "EC2_INSTANCE_DETAILED_MONITORING_ENABLED",
@@ -7807,7 +7807,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_LAUNCHED_WITH_ALLOWED_AMI": {
     "source_identifier": "EC2_INSTANCE_LAUNCHED_WITH_ALLOWED_AMI",
@@ -7834,7 +7834,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_MANAGED_BY_SSM": {
     "source_identifier": "EC2_INSTANCE_MANAGED_BY_SSM",
@@ -7960,7 +7960,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_MULTIPLE_ENI_CHECK": {
     "source_identifier": "EC2_INSTANCE_MULTIPLE_ENI_CHECK",
@@ -8001,7 +8001,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_NO_PUBLIC_IP": {
     "source_identifier": "EC2_INSTANCE_NO_PUBLIC_IP",
@@ -8138,7 +8138,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_INSTANCE_PROFILE_ATTACHED": {
     "source_identifier": "EC2_INSTANCE_PROFILE_ATTACHED",
@@ -8249,7 +8249,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED": {
     "source_identifier": "EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED",
@@ -8274,7 +8274,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_LAUNCH_TEMPLATE_IMDSV2_CHECK": {
     "source_identifier": "EC2_LAUNCH_TEMPLATE_IMDSV2_CHECK",
@@ -8306,7 +8306,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_LAUNCH_TEMPLATE_PUBLIC_IP_DISABLED": {
     "source_identifier": "EC2_LAUNCH_TEMPLATE_PUBLIC_IP_DISABLED",
@@ -8339,7 +8339,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_LAUNCH_TEMPLATE_TAGGED": {
     "source_identifier": "EC2_LAUNCH_TEMPLATE_TAGGED",
@@ -8364,7 +8364,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_MANAGEDINSTANCE_ASSOCIATION_COMPLIANCE_STATUS_CHECK": {
     "source_identifier": "EC2_MANAGEDINSTANCE_ASSOCIATION_COMPLIANCE_STATUS_CHECK",
@@ -8501,7 +8501,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_MANAGEDINSTANCE_PATCH_COMPLIANCE_STATUS_CHECK": {
     "source_identifier": "EC2_MANAGEDINSTANCE_PATCH_COMPLIANCE_STATUS_CHECK",
@@ -8632,7 +8632,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_NO_AMAZON_KEY_PAIR": {
     "source_identifier": "EC2_NO_AMAZON_KEY_PAIR",
@@ -8671,7 +8671,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_PARAVIRTUAL_INSTANCE_CHECK": {
     "source_identifier": "EC2_PARAVIRTUAL_INSTANCE_CHECK",
@@ -8696,7 +8696,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_PREFIX_LIST_TAGGED": {
     "source_identifier": "EC2_PREFIX_LIST_TAGGED",
@@ -8721,7 +8721,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT": {
     "source_identifier": "EC2_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
@@ -8750,7 +8750,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "EC2_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -8835,7 +8835,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_SECURITY_GROUP_ATTACHED_TO_ENI": {
     "source_identifier": "EC2_SECURITY_GROUP_ATTACHED_TO_ENI",
@@ -8874,7 +8874,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_SECURITY_GROUP_ATTACHED_TO_ENI_PERIODIC": {
     "source_identifier": "EC2_SECURITY_GROUP_ATTACHED_TO_ENI_PERIODIC",
@@ -8919,7 +8919,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST": {
     "source_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
@@ -8944,7 +8944,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_STOPPED_INSTANCE": {
     "source_identifier": "EC2_STOPPED_INSTANCE",
@@ -9045,7 +9045,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_TOKEN_HOP_LIMIT_CHECK": {
     "source_identifier": "EC2_TOKEN_HOP_LIMIT_CHECK",
@@ -9082,7 +9082,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_TRANSIT_GATEWAY_AUTO_VPC_ATTACH_DISABLED": {
     "source_identifier": "EC2_TRANSIT_GATEWAY_AUTO_VPC_ATTACH_DISABLED",
@@ -9107,7 +9107,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EC2_VOLUME_INUSE_CHECK": {
     "source_identifier": "EC2_VOLUME_INUSE_CHECK",
@@ -9216,7 +9216,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECR_PRIVATE_IMAGE_SCANNING_ENABLED": {
     "source_identifier": "ECR_PRIVATE_IMAGE_SCANNING_ENABLED",
@@ -9273,7 +9273,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECR_PRIVATE_LIFECYCLE_POLICY_CONFIGURED": {
     "source_identifier": "ECR_PRIVATE_LIFECYCLE_POLICY_CONFIGURED",
@@ -9314,7 +9314,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECR_PRIVATE_TAG_IMMUTABILITY_ENABLED": {
     "source_identifier": "ECR_PRIVATE_TAG_IMMUTABILITY_ENABLED",
@@ -9357,7 +9357,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECR_REPOSITORY_CMK_ENCRYPTION_ENABLED": {
     "source_identifier": "ECR_REPOSITORY_CMK_ENCRYPTION_ENABLED",
@@ -9382,7 +9382,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECR_REPOSITORY_TAGGED": {
     "source_identifier": "ECR_REPOSITORY_TAGGED",
@@ -9407,7 +9407,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_CONTAINERS_NONPRIVILEGED": {
     "source_identifier": "ECS_CONTAINERS_NONPRIVILEGED",
@@ -9468,7 +9468,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_CONTAINERS_READONLY_ACCESS": {
     "source_identifier": "ECS_CONTAINERS_READONLY_ACCESS",
@@ -9539,7 +9539,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_CONTAINER_INSIGHTS_ENABLED": {
     "source_identifier": "ECS_CONTAINER_INSIGHTS_ENABLED",
@@ -9582,7 +9582,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_FARGATE_LATEST_PLATFORM_VERSION": {
     "source_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
@@ -9639,7 +9639,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_NO_ENVIRONMENT_SECRETS": {
     "source_identifier": "ECS_NO_ENVIRONMENT_SECRETS",
@@ -9676,7 +9676,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_TASK_DEFINITION_LOG_CONFIGURATION": {
     "source_identifier": "ECS_TASK_DEFINITION_LOG_CONFIGURATION",
@@ -9703,7 +9703,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_TASK_DEFINITION_MEMORY_HARD_LIMIT": {
     "source_identifier": "ECS_TASK_DEFINITION_MEMORY_HARD_LIMIT",
@@ -9742,7 +9742,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_TASK_DEFINITION_NONROOT_USER": {
     "source_identifier": "ECS_TASK_DEFINITION_NONROOT_USER",
@@ -9803,7 +9803,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_TASK_DEFINITION_PID_MODE_CHECK": {
     "source_identifier": "ECS_TASK_DEFINITION_PID_MODE_CHECK",
@@ -9842,7 +9842,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ECS_TASK_DEFINITION_USER_FOR_HOST_MODE_CHECK": {
     "source_identifier": "ECS_TASK_DEFINITION_USER_FOR_HOST_MODE_CHECK",
@@ -9945,7 +9945,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_ACCESS_POINT_ENFORCE_ROOT_DIRECTORY": {
     "source_identifier": "EFS_ACCESS_POINT_ENFORCE_ROOT_DIRECTORY",
@@ -9996,7 +9996,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_ACCESS_POINT_ENFORCE_USER_IDENTITY": {
     "source_identifier": "EFS_ACCESS_POINT_ENFORCE_USER_IDENTITY",
@@ -10055,7 +10055,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_ENCRYPTED_CHECK": {
     "source_identifier": "EFS_ENCRYPTED_CHECK",
@@ -10188,7 +10188,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_IN_BACKUP_PLAN": {
     "source_identifier": "EFS_IN_BACKUP_PLAN",
@@ -10305,7 +10305,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT": {
     "source_identifier": "EFS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
@@ -10334,7 +10334,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EFS_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "EFS_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -10387,7 +10387,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EIP_ATTACHED": {
     "source_identifier": "EIP_ATTACHED",
@@ -10460,7 +10460,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_CLUSTER_LOGGING_ENABLED": {
     "source_identifier": "EKS_CLUSTER_LOGGING_ENABLED",
@@ -10491,7 +10491,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_CLUSTER_OLDEST_SUPPORTED_VERSION": {
     "source_identifier": "EKS_CLUSTER_OLDEST_SUPPORTED_VERSION",
@@ -10526,7 +10526,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_CLUSTER_SECRETS_ENCRYPTED": {
     "source_identifier": "EKS_CLUSTER_SECRETS_ENCRYPTED",
@@ -10557,7 +10557,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_CLUSTER_SUPPORTED_VERSION": {
     "source_identifier": "EKS_CLUSTER_SUPPORTED_VERSION",
@@ -10592,7 +10592,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_ENDPOINT_NO_PUBLIC_ACCESS": {
     "source_identifier": "EKS_ENDPOINT_NO_PUBLIC_ACCESS",
@@ -10635,7 +10635,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EKS_SECRETS_ENCRYPTED": {
     "source_identifier": "EKS_SECRETS_ENCRYPTED",
@@ -10674,7 +10674,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTICACHE_REDIS_CLUSTER_AUTOMATIC_BACKUP_CHECK": {
     "source_identifier": "ELASTICACHE_REDIS_CLUSTER_AUTOMATIC_BACKUP_CHECK",
@@ -10802,7 +10802,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTICSEARCH_ENCRYPTED_AT_REST": {
     "source_identifier": "ELASTICSEARCH_ENCRYPTED_AT_REST",
@@ -10925,7 +10925,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTICSEARCH_IN_VPC_ONLY": {
     "source_identifier": "ELASTICSEARCH_IN_VPC_ONLY",
@@ -11044,7 +11044,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTICSEARCH_LOGS_TO_CLOUDWATCH": {
     "source_identifier": "ELASTICSEARCH_LOGS_TO_CLOUDWATCH",
@@ -11155,7 +11155,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTICSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK": {
     "source_identifier": "ELASTICSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK",
@@ -11280,7 +11280,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTIC_BEANSTALK_LOGS_TO_CLOUDWATCH": {
     "source_identifier": "ELASTIC_BEANSTALK_LOGS_TO_CLOUDWATCH",
@@ -11311,7 +11311,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELASTIC_BEANSTALK_MANAGED_UPDATES_ENABLED": {
     "source_identifier": "ELASTIC_BEANSTALK_MANAGED_UPDATES_ENABLED",
@@ -11416,7 +11416,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELBV2_ACM_CERTIFICATE_REQUIRED": {
     "source_identifier": "ELBV2_ACM_CERTIFICATE_REQUIRED",
@@ -11521,7 +11521,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELBV2_LISTENER_ENCRYPTION_IN_TRANSIT": {
     "source_identifier": "ELBV2_LISTENER_ENCRYPTION_IN_TRANSIT",
@@ -11546,7 +11546,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELBV2_MULTIPLE_AZ": {
     "source_identifier": "ELBV2_MULTIPLE_AZ",
@@ -11589,7 +11589,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_ACM_CERTIFICATE_REQUIRED": {
     "source_identifier": "ELB_ACM_CERTIFICATE_REQUIRED",
@@ -11712,7 +11712,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_CROSS_ZONE_LOAD_BALANCING_ENABLED": {
     "source_identifier": "ELB_CROSS_ZONE_LOAD_BALANCING_ENABLED",
@@ -11827,7 +11827,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_CUSTOM_SECURITY_POLICY_SSL_CHECK": {
     "source_identifier": "ELB_CUSTOM_SECURITY_POLICY_SSL_CHECK",
@@ -11862,7 +11862,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "ELB_DELETION_PROTECTION_ENABLED",
@@ -11973,7 +11973,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_LOGGING_ENABLED": {
     "source_identifier": "ELB_LOGGING_ENABLED",
@@ -12113,7 +12113,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_PREDEFINED_SECURITY_POLICY_SSL_CHECK": {
     "source_identifier": "ELB_PREDEFINED_SECURITY_POLICY_SSL_CHECK",
@@ -12156,7 +12156,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ELB_TLS_HTTPS_LISTENERS_ONLY": {
     "source_identifier": "ELB_TLS_HTTPS_LISTENERS_ONLY",
@@ -12289,7 +12289,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EMR_BLOCK_PUBLIC_ACCESS": {
     "source_identifier": "EMR_BLOCK_PUBLIC_ACCESS",
@@ -12320,7 +12320,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EMR_KERBEROS_ENABLED": {
     "source_identifier": "EMR_KERBEROS_ENABLED",
@@ -12423,7 +12423,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "EMR_MASTER_NO_PUBLIC_IP": {
     "source_identifier": "EMR_MASTER_NO_PUBLIC_IP",
@@ -12550,7 +12550,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ENCRYPTED_VOLUMES": {
     "source_identifier": "ENCRYPTED_VOLUMES",
@@ -12701,7 +12701,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "FRAUDDETECTOR_ENTITY_TYPE_TAGGED": {
     "source_identifier": "FRAUDDETECTOR_ENTITY_TYPE_TAGGED",
@@ -12726,7 +12726,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "FRAUDDETECTOR_LABEL_TAGGED": {
     "source_identifier": "FRAUDDETECTOR_LABEL_TAGGED",
@@ -12751,7 +12751,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "FRAUDDETECTOR_OUTCOME_TAGGED": {
     "source_identifier": "FRAUDDETECTOR_OUTCOME_TAGGED",
@@ -12776,7 +12776,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "FRAUDDETECTOR_VARIABLE_TAGGED": {
     "source_identifier": "FRAUDDETECTOR_VARIABLE_TAGGED",
@@ -12801,7 +12801,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "FSX_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "FSX_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -12872,7 +12872,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GLUE_JOB_LOGGING_ENABLED": {
     "source_identifier": "GLUE_JOB_LOGGING_ENABLED",
@@ -12897,7 +12897,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GLUE_ML_TRANSFORM_ENCRYPTED_AT_REST": {
     "source_identifier": "GLUE_ML_TRANSFORM_ENCRYPTED_AT_REST",
@@ -12922,7 +12922,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GLUE_ML_TRANSFORM_TAGGED": {
     "source_identifier": "GLUE_ML_TRANSFORM_TAGGED",
@@ -12947,7 +12947,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GLUE_SPARK_JOB_SUPPORTED_VERSION": {
     "source_identifier": "GLUE_SPARK_JOB_SUPPORTED_VERSION",
@@ -12974,7 +12974,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED": {
     "source_identifier": "GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED",
@@ -12999,7 +12999,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED": {
     "source_identifier": "GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED",
@@ -13024,7 +13024,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED": {
     "source_identifier": "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED",
@@ -13055,7 +13055,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_EKS_PROTECTION_RUNTIME_ENABLED": {
     "source_identifier": "GUARDDUTY_EKS_PROTECTION_RUNTIME_ENABLED",
@@ -13086,7 +13086,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_ENABLED_CENTRALIZED": {
     "source_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
@@ -13223,7 +13223,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_LAMBDA_PROTECTION_ENABLED": {
     "source_identifier": "GUARDDUTY_LAMBDA_PROTECTION_ENABLED",
@@ -13254,7 +13254,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_MALWARE_PROTECTION_ENABLED": {
     "source_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
@@ -13279,7 +13279,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_NON_ARCHIVED_FINDINGS": {
     "source_identifier": "GUARDDUTY_NON_ARCHIVED_FINDINGS",
@@ -13371,7 +13371,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_RDS_PROTECTION_ENABLED": {
     "source_identifier": "GUARDDUTY_RDS_PROTECTION_ENABLED",
@@ -13396,7 +13396,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_RUNTIME_MONITORING_ENABLED": {
     "source_identifier": "GUARDDUTY_RUNTIME_MONITORING_ENABLED",
@@ -13427,7 +13427,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "GUARDDUTY_S3_PROTECTION_ENABLED": {
     "source_identifier": "GUARDDUTY_S3_PROTECTION_ENABLED",
@@ -13458,7 +13458,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_CUSTOMER_POLICY_BLOCKED_KMS_ACTIONS": {
     "source_identifier": "IAM_CUSTOMER_POLICY_BLOCKED_KMS_ACTIONS",
@@ -13563,7 +13563,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED": {
     "source_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
@@ -13588,7 +13588,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_GROUP_HAS_USERS_CHECK": {
     "source_identifier": "IAM_GROUP_HAS_USERS_CHECK",
@@ -13699,7 +13699,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS": {
     "source_identifier": "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS",
@@ -13802,7 +13802,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_NO_INLINE_POLICY_CHECK": {
     "source_identifier": "IAM_NO_INLINE_POLICY_CHECK",
@@ -13927,7 +13927,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_PASSWORD_POLICY": {
     "source_identifier": "IAM_PASSWORD_POLICY",
@@ -14088,7 +14088,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_POLICY_DESCRIPTION": {
     "source_identifier": "IAM_POLICY_DESCRIPTION",
@@ -14113,7 +14113,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_POLICY_IN_USE": {
     "source_identifier": "IAM_POLICY_IN_USE",
@@ -14150,7 +14150,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS": {
     "source_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
@@ -14304,7 +14304,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS": {
     "source_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
@@ -14431,7 +14431,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_ROOT_ACCESS_KEY_CHECK": {
     "source_identifier": "IAM_ROOT_ACCESS_KEY_CHECK",
@@ -14583,7 +14583,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_USER_GROUP_MEMBERSHIP_CHECK": {
     "source_identifier": "IAM_USER_GROUP_MEMBERSHIP_CHECK",
@@ -14708,7 +14708,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_USER_MFA_ENABLED": {
     "source_identifier": "IAM_USER_MFA_ENABLED",
@@ -14839,7 +14839,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_USER_NO_POLICIES_CHECK": {
     "source_identifier": "IAM_USER_NO_POLICIES_CHECK",
@@ -14975,7 +14975,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "IAM_USER_UNUSED_CREDENTIALS_CHECK": {
     "source_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
@@ -15119,7 +15119,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INCOMING_SSH_DISABLED": {
     "source_identifier": "INCOMING_SSH_DISABLED",
@@ -15267,7 +15267,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INSPECTOR_EC2_SCAN_ENABLED": {
     "source_identifier": "INSPECTOR_EC2_SCAN_ENABLED",
@@ -15296,7 +15296,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INSPECTOR_ECR_SCAN_ENABLED": {
     "source_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
@@ -15325,7 +15325,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INSPECTOR_LAMBDA_CODE_SCAN_ENABLED": {
     "source_identifier": "INSPECTOR_LAMBDA_CODE_SCAN_ENABLED",
@@ -15350,7 +15350,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED": {
     "source_identifier": "INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED",
@@ -15379,7 +15379,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INSTANCES_IN_VPC": {
     "source_identifier": "INSTANCES_IN_VPC",
@@ -15510,7 +15510,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY": {
     "source_identifier": "INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY",
@@ -15597,7 +15597,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "KENDRA_INDEX_TAGGED": {
     "source_identifier": "KENDRA_INDEX_TAGGED",
@@ -15624,7 +15624,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "KINESIS_STREAM_ENCRYPTED": {
     "source_identifier": "KINESIS_STREAM_ENCRYPTED",
@@ -15689,7 +15689,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "KMS_CMK_NOT_SCHEDULED_FOR_DELETION": {
     "source_identifier": "KMS_CMK_NOT_SCHEDULED_FOR_DELETION",
@@ -15798,7 +15798,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_CONCURRENCY_CHECK": {
     "source_identifier": "LAMBDA_CONCURRENCY_CHECK",
@@ -15870,7 +15870,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_DLQ_CHECK": {
     "source_identifier": "LAMBDA_DLQ_CHECK",
@@ -15939,7 +15939,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_FUNCTION_APPLICATION_LOG_LEVEL_CHECK": {
     "source_identifier": "LAMBDA_FUNCTION_APPLICATION_LOG_LEVEL_CHECK",
@@ -15966,7 +15966,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_FUNCTION_LOG_FORMAT_JSON": {
     "source_identifier": "LAMBDA_FUNCTION_LOG_FORMAT_JSON",
@@ -15991,7 +15991,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED": {
     "source_identifier": "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED",
@@ -16132,7 +16132,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_FUNCTION_SETTINGS_CHECK": {
     "source_identifier": "LAMBDA_FUNCTION_SETTINGS_CHECK",
@@ -16167,7 +16167,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_FUNCTION_SYSTEM_LOG_LEVEL_CHECK": {
     "source_identifier": "LAMBDA_FUNCTION_SYSTEM_LOG_LEVEL_CHECK",
@@ -16194,7 +16194,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_INSIDE_VPC": {
     "source_identifier": "LAMBDA_INSIDE_VPC",
@@ -16321,7 +16321,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "LAMBDA_VPC_MULTI_AZ_CHECK": {
     "source_identifier": "LAMBDA_VPC_MULTI_AZ_CHECK",
@@ -16364,7 +16364,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK": {
     "source_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
@@ -16393,7 +16393,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MACIE_STATUS_CHECK": {
     "source_identifier": "MACIE_STATUS_CHECK",
@@ -16422,7 +16422,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS": {
     "source_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
@@ -16568,7 +16568,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MQ_CLOUDWATCH_AUDIT_LOGGING_ENABLED": {
     "source_identifier": "MQ_CLOUDWATCH_AUDIT_LOGGING_ENABLED",
@@ -16599,7 +16599,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MQ_CLOUDWATCH_AUDIT_LOG_ENABLED": {
     "source_identifier": "MQ_CLOUDWATCH_AUDIT_LOG_ENABLED",
@@ -16630,7 +16630,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MSK_IN_CLUSTER_NODE_REQUIRE_TLS": {
     "source_identifier": "MSK_IN_CLUSTER_NODE_REQUIRE_TLS",
@@ -16664,7 +16664,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "MULTI_REGION_CLOUD_TRAIL_ENABLED": {
     "source_identifier": "MULTI_REGION_CLOUD_TRAIL_ENABLED",
@@ -16806,7 +16806,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NACL_NO_UNRESTRICTED_SSH_RDP": {
     "source_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
@@ -16847,7 +16847,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_BACKUP_RETENTION_CHECK": {
     "source_identifier": "NEPTUNE_CLUSTER_BACKUP_RETENTION_CHECK",
@@ -16880,7 +16880,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_CLOUDWATCH_LOG_EXPORT_ENABLED": {
     "source_identifier": "NEPTUNE_CLUSTER_CLOUDWATCH_LOG_EXPORT_ENABLED",
@@ -16909,7 +16909,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_COPY_TAGS_TO_SNAPSHOT_ENABLED": {
     "source_identifier": "NEPTUNE_CLUSTER_COPY_TAGS_TO_SNAPSHOT_ENABLED",
@@ -16934,7 +16934,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED",
@@ -16959,7 +16959,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_ENCRYPTED": {
     "source_identifier": "NEPTUNE_CLUSTER_ENCRYPTED",
@@ -16992,7 +16992,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_IAM_DATABASE_AUTHENTICATION": {
     "source_identifier": "NEPTUNE_CLUSTER_IAM_DATABASE_AUTHENTICATION",
@@ -17021,7 +17021,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_MULTI_AZ_ENABLED": {
     "source_identifier": "NEPTUNE_CLUSTER_MULTI_AZ_ENABLED",
@@ -17046,7 +17046,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_SNAPSHOT_ENCRYPTED": {
     "source_identifier": "NEPTUNE_CLUSTER_SNAPSHOT_ENCRYPTED",
@@ -17075,7 +17075,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NEPTUNE_CLUSTER_SNAPSHOT_PUBLIC_PROHIBITED": {
     "source_identifier": "NEPTUNE_CLUSTER_SNAPSHOT_PUBLIC_PROHIBITED",
@@ -17105,7 +17105,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "NETFW_DELETION_PROTECTION_ENABLED",
@@ -17130,7 +17130,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_LOGGING_ENABLED": {
     "source_identifier": "NETFW_LOGGING_ENABLED",
@@ -17163,7 +17163,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_MULTI_AZ_ENABLED": {
     "source_identifier": "NETFW_MULTI_AZ_ENABLED",
@@ -17188,7 +17188,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_POLICY_DEFAULT_ACTION_FRAGMENT_PACKETS": {
     "source_identifier": "NETFW_POLICY_DEFAULT_ACTION_FRAGMENT_PACKETS",
@@ -17227,7 +17227,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_POLICY_DEFAULT_ACTION_FULL_PACKETS": {
     "source_identifier": "NETFW_POLICY_DEFAULT_ACTION_FULL_PACKETS",
@@ -17266,7 +17266,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_POLICY_RULE_GROUP_ASSOCIATED": {
     "source_identifier": "NETFW_POLICY_RULE_GROUP_ASSOCIATED",
@@ -17307,7 +17307,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_STATELESS_RULE_GROUP_NOT_EMPTY": {
     "source_identifier": "NETFW_STATELESS_RULE_GROUP_NOT_EMPTY",
@@ -17348,7 +17348,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NETFW_SUBNET_CHANGE_PROTECTION_ENABLED": {
     "source_identifier": "NETFW_SUBNET_CHANGE_PROTECTION_ENABLED",
@@ -17373,7 +17373,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NLB_CROSS_ZONE_LOAD_BALANCING_ENABLED": {
     "source_identifier": "NLB_CROSS_ZONE_LOAD_BALANCING_ENABLED",
@@ -17398,7 +17398,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NLB_LISTENER_TAGGED": {
     "source_identifier": "NLB_LISTENER_TAGGED",
@@ -17423,7 +17423,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NLB_LOGGING_ENABLED": {
     "source_identifier": "NLB_LOGGING_ENABLED",
@@ -17448,7 +17448,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NLB_TAGGED": {
     "source_identifier": "NLB_TAGGED",
@@ -17473,7 +17473,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "NO_UNRESTRICTED_ROUTE_TO_IGW": {
     "source_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
@@ -17584,7 +17584,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCHSERVERLESS_COLLECTION_STANDBYREPLICAS_ENABLED": {
     "source_identifier": "OPENSEARCHSERVERLESS_COLLECTION_STANDBYREPLICAS_ENABLED",
@@ -17611,7 +17611,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_ACCESS_CONTROL_ENABLED": {
     "source_identifier": "OPENSEARCH_ACCESS_CONTROL_ENABLED",
@@ -17668,7 +17668,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_AUDIT_LOGGING_ENABLED": {
     "source_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
@@ -17733,7 +17733,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_DATA_NODE_FAULT_TOLERANCE": {
     "source_identifier": "OPENSEARCH_DATA_NODE_FAULT_TOLERANCE",
@@ -17782,7 +17782,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_ENCRYPTED_AT_REST": {
     "source_identifier": "OPENSEARCH_ENCRYPTED_AT_REST",
@@ -17899,7 +17899,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_HTTPS_REQUIRED": {
     "source_identifier": "OPENSEARCH_HTTPS_REQUIRED",
@@ -17978,7 +17978,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_IN_VPC_ONLY": {
     "source_identifier": "OPENSEARCH_IN_VPC_ONLY",
@@ -18089,7 +18089,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_LOGS_TO_CLOUDWATCH": {
     "source_identifier": "OPENSEARCH_LOGS_TO_CLOUDWATCH",
@@ -18194,7 +18194,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK": {
     "source_identifier": "OPENSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK",
@@ -18313,7 +18313,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_PRIMARY_NODE_FAULT_TOLERANCE": {
     "source_identifier": "OPENSEARCH_PRIMARY_NODE_FAULT_TOLERANCE",
@@ -18340,7 +18340,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "OPENSEARCH_UPDATE_CHECK": {
     "source_identifier": "OPENSEARCH_UPDATE_CHECK",
@@ -18367,7 +18367,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_AUTOMATIC_MINOR_VERSION_UPGRADE_ENABLED": {
     "source_identifier": "RDS_AUTOMATIC_MINOR_VERSION_UPGRADE_ENABLED",
@@ -18454,7 +18454,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_CLUSTER_DEFAULT_ADMIN_CHECK": {
     "source_identifier": "RDS_CLUSTER_DEFAULT_ADMIN_CHECK",
@@ -18493,7 +18493,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_CLUSTER_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "RDS_CLUSTER_DELETION_PROTECTION_ENABLED",
@@ -18538,7 +18538,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_CLUSTER_ENCRYPTED_AT_REST": {
     "source_identifier": "RDS_CLUSTER_ENCRYPTED_AT_REST",
@@ -18565,7 +18565,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_CLUSTER_IAM_AUTHENTICATION_ENABLED": {
     "source_identifier": "RDS_CLUSTER_IAM_AUTHENTICATION_ENABLED",
@@ -18600,7 +18600,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_CLUSTER_MULTI_AZ_ENABLED": {
     "source_identifier": "RDS_CLUSTER_MULTI_AZ_ENABLED",
@@ -18715,7 +18715,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_DB_SECURITY_GROUP_NOT_ALLOWED": {
     "source_identifier": "RDS_DB_SECURITY_GROUP_NOT_ALLOWED",
@@ -18744,7 +18744,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_ENHANCED_MONITORING_ENABLED": {
     "source_identifier": "RDS_ENHANCED_MONITORING_ENABLED",
@@ -18835,7 +18835,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_INSTANCE_DEFAULT_ADMIN_CHECK": {
     "source_identifier": "RDS_INSTANCE_DEFAULT_ADMIN_CHECK",
@@ -18878,7 +18878,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_INSTANCE_DELETION_PROTECTION_ENABLED": {
     "source_identifier": "RDS_INSTANCE_DELETION_PROTECTION_ENABLED",
@@ -18989,7 +18989,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_INSTANCE_IAM_AUTHENTICATION_ENABLED": {
     "source_identifier": "RDS_INSTANCE_IAM_AUTHENTICATION_ENABLED",
@@ -19036,7 +19036,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_INSTANCE_PUBLIC_ACCESS_CHECK": {
     "source_identifier": "RDS_INSTANCE_PUBLIC_ACCESS_CHECK",
@@ -19181,7 +19181,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_IN_BACKUP_PLAN": {
     "source_identifier": "RDS_IN_BACKUP_PLAN",
@@ -19292,7 +19292,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_LAST_BACKUP_RECOVERY_POINT_CREATED": {
     "source_identifier": "RDS_LAST_BACKUP_RECOVERY_POINT_CREATED",
@@ -19319,7 +19319,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_LOGGING_ENABLED": {
     "source_identifier": "RDS_LOGGING_ENABLED",
@@ -19458,7 +19458,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_MULTI_AZ_SUPPORT": {
     "source_identifier": "RDS_MULTI_AZ_SUPPORT",
@@ -19573,7 +19573,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT": {
     "source_identifier": "RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT",
@@ -19602,7 +19602,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT": {
     "source_identifier": "RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT",
@@ -19631,7 +19631,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "RDS_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -19684,7 +19684,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_SNAPSHOTS_PUBLIC_PROHIBITED": {
     "source_identifier": "RDS_SNAPSHOTS_PUBLIC_PROHIBITED",
@@ -19826,7 +19826,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_SNAPSHOT_ENCRYPTED": {
     "source_identifier": "RDS_SNAPSHOT_ENCRYPTED",
@@ -19964,7 +19964,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RDS_STORAGE_ENCRYPTED": {
     "source_identifier": "RDS_STORAGE_ENCRYPTED",
@@ -20107,7 +20107,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_AUDIT_LOGGING_ENABLED": {
     "source_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
@@ -20164,7 +20164,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_BACKUP_ENABLED": {
     "source_identifier": "REDSHIFT_BACKUP_ENABLED",
@@ -20291,7 +20291,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_CLUSTER_CONFIGURATION_CHECK": {
     "source_identifier": "REDSHIFT_CLUSTER_CONFIGURATION_CHECK",
@@ -20431,7 +20431,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_CLUSTER_KMS_ENABLED": {
     "source_identifier": "REDSHIFT_CLUSTER_KMS_ENABLED",
@@ -20540,7 +20540,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_CLUSTER_MAINTENANCESETTINGS_CHECK": {
     "source_identifier": "REDSHIFT_CLUSTER_MAINTENANCESETTINGS_CHECK",
@@ -20654,7 +20654,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_CLUSTER_PUBLIC_ACCESS_CHECK": {
     "source_identifier": "REDSHIFT_CLUSTER_PUBLIC_ACCESS_CHECK",
@@ -20795,7 +20795,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_DEFAULT_ADMIN_CHECK": {
     "source_identifier": "REDSHIFT_DEFAULT_ADMIN_CHECK",
@@ -20836,7 +20836,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_DEFAULT_DB_NAME_CHECK": {
     "source_identifier": "REDSHIFT_DEFAULT_DB_NAME_CHECK",
@@ -20871,7 +20871,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_ENHANCED_VPC_ROUTING_ENABLED": {
     "source_identifier": "REDSHIFT_ENHANCED_VPC_ROUTING_ENABLED",
@@ -20952,7 +20952,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REDSHIFT_REQUIRE_TLS_SSL": {
     "source_identifier": "REDSHIFT_REQUIRE_TLS_SSL",
@@ -21087,7 +21087,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "REQUIRED_TAGS": {
     "source_identifier": "REQUIRED_TAGS",
@@ -21118,7 +21118,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "RESTRICTED_INCOMING_TRAFFIC": {
     "source_identifier": "RESTRICTED_INCOMING_TRAFFIC",
@@ -21271,7 +21271,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ROOT_ACCOUNT_HARDWARE_MFA_ENABLED": {
     "source_identifier": "ROOT_ACCOUNT_HARDWARE_MFA_ENABLED",
@@ -21397,7 +21397,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "ROOT_ACCOUNT_MFA_ENABLED": {
     "source_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
@@ -21535,7 +21535,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_ACCESS_POINT_IN_VPC_ONLY": {
     "source_identifier": "S3_ACCESS_POINT_IN_VPC_ONLY",
@@ -21564,7 +21564,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_ACCESS_POINT_PUBLIC_ACCESS_BLOCKS": {
     "source_identifier": "S3_ACCESS_POINT_PUBLIC_ACCESS_BLOCKS",
@@ -21600,7 +21600,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS": {
     "source_identifier": "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS",
@@ -21648,7 +21648,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS_PERIODIC": {
     "source_identifier": "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS_PERIODIC",
@@ -21807,7 +21807,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_ACL_PROHIBITED": {
     "source_identifier": "S3_BUCKET_ACL_PROHIBITED",
@@ -21866,7 +21866,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_BLACKLISTED_ACTIONS_PROHIBITED": {
     "source_identifier": "S3_BUCKET_BLACKLISTED_ACTIONS_PROHIBITED",
@@ -21901,7 +21901,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_CROSS_REGION_REPLICATION_ENABLED": {
     "source_identifier": "S3_BUCKET_CROSS_REGION_REPLICATION_ENABLED",
@@ -21930,7 +21930,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_DEFAULT_LOCK_ENABLED": {
     "source_identifier": "S3_BUCKET_DEFAULT_LOCK_ENABLED",
@@ -22027,7 +22027,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_LEVEL_PUBLIC_ACCESS_PROHIBITED": {
     "source_identifier": "S3_BUCKET_LEVEL_PUBLIC_ACCESS_PROHIBITED",
@@ -22137,7 +22137,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_LOGGING_ENABLED": {
     "source_identifier": "S3_BUCKET_LOGGING_ENABLED",
@@ -22299,7 +22299,7 @@
       "Operational-Best-Practices-for-Amazon-S3-with-Remediation.yaml"
     ],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_MFA_DELETE_ENABLED": {
     "source_identifier": "S3_BUCKET_MFA_DELETE_ENABLED",
@@ -22333,7 +22333,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_POLICY_GRANTEE_CHECK": {
     "source_identifier": "S3_BUCKET_POLICY_GRANTEE_CHECK",
@@ -22420,7 +22420,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_POLICY_NOT_MORE_PERMISSIVE": {
     "source_identifier": "S3_BUCKET_POLICY_NOT_MORE_PERMISSIVE",
@@ -22453,7 +22453,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_PUBLIC_READ_PROHIBITED": {
     "source_identifier": "S3_BUCKET_PUBLIC_READ_PROHIBITED",
@@ -22625,7 +22625,7 @@
       "Operational-Best-Practices-for-Amazon-S3-with-Remediation.yaml"
     ],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_PUBLIC_WRITE_PROHIBITED": {
     "source_identifier": "S3_BUCKET_PUBLIC_WRITE_PROHIBITED",
@@ -22797,7 +22797,7 @@
       "Operational-Best-Practices-for-Amazon-S3-with-Remediation.yaml"
     ],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_REPLICATION_ENABLED": {
     "source_identifier": "S3_BUCKET_REPLICATION_ENABLED",
@@ -22931,7 +22931,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED": {
     "source_identifier": "S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED",
@@ -23083,7 +23083,7 @@
       "Operational-Best-Practices-for-Amazon-S3-with-Remediation.yaml"
     ],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_SSL_REQUESTS_ONLY": {
     "source_identifier": "S3_BUCKET_SSL_REQUESTS_ONLY",
@@ -23233,7 +23233,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_BUCKET_VERSIONING_ENABLED": {
     "source_identifier": "S3_BUCKET_VERSIONING_ENABLED",
@@ -23384,7 +23384,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_DEFAULT_ENCRYPTION_KMS": {
     "source_identifier": "S3_DEFAULT_ENCRYPTION_KMS",
@@ -23511,7 +23511,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_EVENT_NOTIFICATIONS_ENABLED": {
     "source_identifier": "S3_EVENT_NOTIFICATIONS_ENABLED",
@@ -23558,7 +23558,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_LIFECYCLE_POLICY_CHECK": {
     "source_identifier": "S3_LIFECYCLE_POLICY_CHECK",
@@ -23601,7 +23601,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT": {
     "source_identifier": "S3_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
@@ -23630,7 +23630,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "S3_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -23667,7 +23667,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "S3_VERSION_LIFECYCLE_POLICY_CHECK": {
     "source_identifier": "S3_VERSION_LIFECYCLE_POLICY_CHECK",
@@ -23720,7 +23720,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_APP_IMAGE_CONFIG_TAGGED": {
     "source_identifier": "SAGEMAKER_APP_IMAGE_CONFIG_TAGGED",
@@ -23745,7 +23745,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_DOMAIN_IN_VPC": {
     "source_identifier": "SAGEMAKER_DOMAIN_IN_VPC",
@@ -23770,7 +23770,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_DOMAIN_TAGGED": {
     "source_identifier": "SAGEMAKER_DOMAIN_TAGGED",
@@ -23795,7 +23795,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_ENDPOINT_CONFIGURATION_KMS_KEY_CONFIGURED": {
     "source_identifier": "SAGEMAKER_ENDPOINT_CONFIGURATION_KMS_KEY_CONFIGURED",
@@ -23920,7 +23920,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_ENDPOINT_CONFIG_PROD_INSTANCE_COUNT": {
     "source_identifier": "SAGEMAKER_ENDPOINT_CONFIG_PROD_INSTANCE_COUNT",
@@ -23945,7 +23945,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_FEATUREGROUP_DESCRIPTION": {
     "source_identifier": "SAGEMAKER_FEATUREGROUP_DESCRIPTION",
@@ -23970,7 +23970,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_FEATUREGROUP_ENCRYPTION_AT_REST": {
     "source_identifier": "SAGEMAKER_FEATUREGROUP_ENCRYPTION_AT_REST",
@@ -23995,7 +23995,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_FEATUREGROUP_ONLINE_STORE_ENCRYPTION": {
     "source_identifier": "SAGEMAKER_FEATUREGROUP_ONLINE_STORE_ENCRYPTION",
@@ -24020,7 +24020,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_FEATURE_GROUP_TAGGED": {
     "source_identifier": "SAGEMAKER_FEATURE_GROUP_TAGGED",
@@ -24045,7 +24045,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_IMAGE_DESCRIPTION": {
     "source_identifier": "SAGEMAKER_IMAGE_DESCRIPTION",
@@ -24070,7 +24070,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_IMAGE_TAGGED": {
     "source_identifier": "SAGEMAKER_IMAGE_TAGGED",
@@ -24095,7 +24095,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_MODEL_IN_VPC": {
     "source_identifier": "SAGEMAKER_MODEL_IN_VPC",
@@ -24120,7 +24120,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_MODEL_ISOLATION_ENABLED": {
     "source_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
@@ -24145,7 +24145,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_MODEL_MULTICONTAINER_PRIVATE_REGISTRY": {
     "source_identifier": "SAGEMAKER_MODEL_MULTICONTAINER_PRIVATE_REGISTRY",
@@ -24170,7 +24170,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_MODEL_PRIVATE_REGISTRY_REQUIRED": {
     "source_identifier": "SAGEMAKER_MODEL_PRIVATE_REGISTRY_REQUIRED",
@@ -24195,7 +24195,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_NOTEBOOK_INSTANCE_INSIDE_VPC": {
     "source_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_INSIDE_VPC",
@@ -24220,7 +24220,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_NOTEBOOK_INSTANCE_KMS_KEY_CONFIGURED": {
     "source_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_KMS_KEY_CONFIGURED",
@@ -24345,7 +24345,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION": {
     "source_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION",
@@ -24372,7 +24372,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_NOTEBOOK_INSTANCE_ROOT_ACCESS_CHECK": {
     "source_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_ROOT_ACCESS_CHECK",
@@ -24397,7 +24397,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS": {
     "source_identifier": "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS",
@@ -24534,7 +24534,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECRETSMANAGER_ROTATION_ENABLED_CHECK": {
     "source_identifier": "SECRETSMANAGER_ROTATION_ENABLED_CHECK",
@@ -24625,7 +24625,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECRETSMANAGER_SCHEDULED_ROTATION_SUCCESS_CHECK": {
     "source_identifier": "SECRETSMANAGER_SCHEDULED_ROTATION_SUCCESS_CHECK",
@@ -24698,7 +24698,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECRETSMANAGER_SECRET_PERIODIC_ROTATION": {
     "source_identifier": "SECRETSMANAGER_SECRET_PERIODIC_ROTATION",
@@ -24749,7 +24749,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECRETSMANAGER_SECRET_UNUSED": {
     "source_identifier": "SECRETSMANAGER_SECRET_UNUSED",
@@ -24809,7 +24809,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECRETSMANAGER_USING_CMK": {
     "source_identifier": "SECRETSMANAGER_USING_CMK",
@@ -24902,7 +24902,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECURITYHUB_ENABLED": {
     "source_identifier": "SECURITYHUB_ENABLED",
@@ -25043,7 +25043,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SECURITY_ACCOUNT_INFORMATION_PROVIDED": {
     "source_identifier": "SECURITY_ACCOUNT_INFORMATION_PROVIDED",
@@ -25074,7 +25074,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SERVICE_CATALOG_SHARED_WITHIN_ORGANIZATION": {
     "source_identifier": "SERVICE_CATALOG_SHARED_WITHIN_ORGANIZATION",
@@ -25105,7 +25105,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SERVICE_VPC_ENDPOINT_ENABLED": {
     "source_identifier": "SERVICE_VPC_ENDPOINT_ENABLED",
@@ -25139,7 +25139,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SHIELD_DRT_ACCESS": {
     "source_identifier": "SHIELD_DRT_ACCESS",
@@ -25164,7 +25164,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SNS_ENCRYPTED_KMS": {
     "source_identifier": "SNS_ENCRYPTED_KMS",
@@ -25287,7 +25287,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SNS_TOPIC_MESSAGE_DELIVERY_NOTIFICATION_ENABLED": {
     "source_identifier": "SNS_TOPIC_MESSAGE_DELIVERY_NOTIFICATION_ENABLED",
@@ -25322,7 +25322,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SQS_QUEUE_DLQ_CHECK": {
     "source_identifier": "SQS_QUEUE_DLQ_CHECK",
@@ -25347,7 +25347,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SSM_DOCUMENT_NOT_PUBLIC": {
     "source_identifier": "SSM_DOCUMENT_NOT_PUBLIC",
@@ -25462,7 +25462,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "STEP_FUNCTIONS_STATE_MACHINE_LOGGING_ENABLED": {
     "source_identifier": "STEP_FUNCTIONS_STATE_MACHINE_LOGGING_ENABLED",
@@ -25495,7 +25495,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "SUBNET_AUTO_ASSIGN_PUBLIC_IP_DISABLED": {
     "source_identifier": "SUBNET_AUTO_ASSIGN_PUBLIC_IP_DISABLED",
@@ -25606,7 +25606,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "TRANSFER_FAMILY_SERVER_NO_FTP": {
     "source_identifier": "TRANSFER_FAMILY_SERVER_NO_FTP",
@@ -25637,7 +25637,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN": {
     "source_identifier": "VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
@@ -25664,7 +25664,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_DEFAULT_SECURITY_GROUP_CLOSED": {
     "source_identifier": "VPC_DEFAULT_SECURITY_GROUP_CLOSED",
@@ -25806,7 +25806,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_FLOW_LOGS_ENABLED": {
     "source_identifier": "VPC_FLOW_LOGS_ENABLED",
@@ -25946,7 +25946,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_NETWORK_ACL_UNUSED_CHECK": {
     "source_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
@@ -26019,7 +26019,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS": {
     "source_identifier": "VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS",
@@ -26163,7 +26163,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_SG_PORT_RESTRICTION_CHECK": {
     "source_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
@@ -26197,7 +26197,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "VPC_VPN_2_TUNNELS_UP": {
     "source_identifier": "VPC_VPN_2_TUNNELS_UP",
@@ -26294,7 +26294,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAFV2_LOGGING_ENABLED": {
     "source_identifier": "WAFV2_LOGGING_ENABLED",
@@ -26417,7 +26417,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAFV2_RULEGROUP_LOGGING_ENABLED": {
     "source_identifier": "WAFV2_RULEGROUP_LOGGING_ENABLED",
@@ -26450,7 +26450,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAFV2_RULEGROUP_NOT_EMPTY": {
     "source_identifier": "WAFV2_RULEGROUP_NOT_EMPTY",
@@ -26483,7 +26483,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAFV2_WEBACL_NOT_EMPTY": {
     "source_identifier": "WAFV2_WEBACL_NOT_EMPTY",
@@ -26516,7 +26516,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_CLASSIC_LOGGING_ENABLED": {
     "source_identifier": "WAF_CLASSIC_LOGGING_ENABLED",
@@ -26545,7 +26545,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_GLOBAL_RULEGROUP_NOT_EMPTY": {
     "source_identifier": "WAF_GLOBAL_RULEGROUP_NOT_EMPTY",
@@ -26574,7 +26574,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_GLOBAL_RULE_NOT_EMPTY": {
     "source_identifier": "WAF_GLOBAL_RULE_NOT_EMPTY",
@@ -26603,7 +26603,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_GLOBAL_WEBACL_NOT_EMPTY": {
     "source_identifier": "WAF_GLOBAL_WEBACL_NOT_EMPTY",
@@ -26632,7 +26632,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_REGIONAL_RULEGROUP_NOT_EMPTY": {
     "source_identifier": "WAF_REGIONAL_RULEGROUP_NOT_EMPTY",
@@ -26681,7 +26681,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_REGIONAL_RULE_NOT_EMPTY": {
     "source_identifier": "WAF_REGIONAL_RULE_NOT_EMPTY",
@@ -26730,7 +26730,7 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   },
   "WAF_REGIONAL_WEBACL_NOT_EMPTY": {
     "source_identifier": "WAF_REGIONAL_WEBACL_NOT_EMPTY",
@@ -26781,6 +26781,6 @@
     "has_remediation": false,
     "remediation_pack_ids": [],
     "first_seen_run": "2026-11-26T00-46-07Z",
-    "last_seen_run": "2026-11-30T21-50-55Z"
+    "last_seen_run": "2026-11-30T21-52-38Z"
   }
 }
