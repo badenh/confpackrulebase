@@ -54,27 +54,27 @@
 <p class="muted">We bucket rules into four classes by how many packs include them: baseline (a rule appears in ≥50 packs), common (a rule appears in 11–49 packs), niche (a rule appears in 2–10 packs), framework-specific (a rule appears in 1 pack). The chart and table count rules and percentages per class.</p>
 <div class="row">
   <div class="col">  <div class="pie-wrap">
-    <div class="pie" style="background: conic-gradient(#2563eb 0% 15.4%, #16a34a 15.4% 42.5%, #d97706 42.5% 72.2%, #dc2626 72.2% 100.0%);" title="421 rules"></div>
+    <div class="pie" style="background: conic-gradient(#2563eb 0% 13.7%, #16a34a 13.7% 37.8%, #d97706 37.8% 66.5%, #dc2626 66.5% 100.0%);" title="474 rules"></div>
     <ul class="pie-legend">
         <li>
           <span class="swatch" style="background: #2563eb;"></span>
           <a href="#tier-baseline">baseline</a>
-          <span class="muted">65 (15.4%)</span>
+          <span class="muted">65 (13.7%)</span>
         </li>
         <li>
           <span class="swatch" style="background: #16a34a;"></span>
           <a href="#tier-common">common</a>
-          <span class="muted">114 (27.1%)</span>
+          <span class="muted">114 (24.1%)</span>
         </li>
         <li>
           <span class="swatch" style="background: #d97706;"></span>
           <a href="#tier-niche">niche</a>
-          <span class="muted">125 (29.7%)</span>
+          <span class="muted">136 (28.7%)</span>
         </li>
         <li>
           <span class="swatch" style="background: #dc2626;"></span>
           <a href="#tier-framework_specific">framework specific</a>
-          <span class="muted">117 (27.8%)</span>
+          <span class="muted">159 (33.5%)</span>
         </li>
     </ul>
   </div></div>
@@ -82,10 +82,10 @@
     <table class="data">
       <thead><tr><th>Class</th><th>Rules</th><th>Share</th></tr></thead>
       <tbody>
-          <tr><td><a href="#tier-baseline">baseline</a></td><td>65</td><td>15.4%</td></tr>
-          <tr><td><a href="#tier-common">common</a></td><td>114</td><td>27.1%</td></tr>
-          <tr><td><a href="#tier-niche">niche</a></td><td>125</td><td>29.7%</td></tr>
-          <tr><td><a href="#tier-framework_specific">framework specific</a></td><td>117</td><td>27.8%</td></tr>
+          <tr><td><a href="#tier-baseline">baseline</a></td><td>65</td><td>13.7%</td></tr>
+          <tr><td><a href="#tier-common">common</a></td><td>114</td><td>24.1%</td></tr>
+          <tr><td><a href="#tier-niche">niche</a></td><td>136</td><td>28.7%</td></tr>
+          <tr><td><a href="#tier-framework_specific">framework specific</a></td><td>159</td><td>33.5%</td></tr>
       </tbody>
     </table>
   </div>
@@ -95,17 +95,17 @@
 <p class="muted">How each rule fires — config-change (on resource change, resource scope set) or periodic (on an AWS Config schedule, no resource scope).</p>
 <div class="row">
   <div class="col">  <div class="pie-wrap">
-    <div class="pie" style="background: conic-gradient(#2563eb 0% 62.5%, #d97706 62.5% 100.0%);" title="421 rules"></div>
+    <div class="pie" style="background: conic-gradient(#2563eb 0% 55.5%, #d97706 55.5% 100.0%);" title="474 rules"></div>
     <ul class="pie-legend">
         <li>
           <span class="swatch" style="background: #2563eb;"></span>
           <a href="#trigger-config_change">config change</a>
-          <span class="muted">263 (62.5%)</span>
+          <span class="muted">263 (55.5%)</span>
         </li>
         <li>
           <span class="swatch" style="background: #d97706;"></span>
           <a href="#trigger-periodic">periodic</a>
-          <span class="muted">158 (37.5%)</span>
+          <span class="muted">211 (44.5%)</span>
         </li>
     </ul>
   </div></div>
@@ -113,8 +113,8 @@
     <table class="data">
       <thead><tr><th>Trigger</th><th>Rules</th><th>Share</th></tr></thead>
       <tbody>
-          <tr><td><a href="#trigger-config_change">config change</a></td><td>263</td><td>62.5%</td></tr>
-          <tr><td><a href="#trigger-periodic">periodic</a></td><td>158</td><td>37.5%</td></tr>
+          <tr><td><a href="#trigger-config_change">config change</a></td><td>263</td><td>55.5%</td></tr>
+          <tr><td><a href="#trigger-periodic">periodic</a></td><td>211</td><td>44.5%</td></tr>
       </tbody>
     </table>
   </div>
@@ -126,7 +126,7 @@
 <ul class="columns-2">
     <li><a href="/rules/s3-bucket-public-read-prohibited/">s3-bucket-public-read-prohibited</a> <span class="muted">70 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-public-write-prohibited/">s3-bucket-public-write-prohibited</a> <span class="muted">70 packs · S3</span></li>
-    <li><a href="/rules/cloud-trail-cloud-watch-logs-enabled/">cloud-trail-cloud-watch-logs-enabled</a> <span class="muted">67 packs · CloudTrail</span></li>
+    <li><a href="/rules/cloud-trail-cloud-watch-logs-enabled/">cloud-trail-cloud-watch-logs-enabled</a> <span class="muted">68 packs · CloudTrail</span></li>
     <li><a href="/rules/s3-bucket-logging-enabled/">s3-bucket-logging-enabled</a> <span class="muted">66 packs · S3</span></li>
     <li><a href="/rules/iam-password-policy/">iam-password-policy</a> <span class="muted">64 packs · IAM</span></li>
     <li><a href="/rules/iam-root-access-key-check/">iam-root-access-key-check</a> <span class="muted">64 packs · IAM</span></li>
@@ -139,19 +139,19 @@
     <li><a href="/rules/s3-bucket-ssl-requests-only/">s3-bucket-ssl-requests-only</a> <span class="muted">61 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a> <span class="muted">61 packs · S3</span></li>
     <li><a href="/rules/restricted-ssh/">restricted-ssh</a> <span class="muted">60 packs · EC2</span></li>
+    <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted">59 packs · CloudTrail</span></li>
     <li><a href="/rules/iam-user-unused-credentials-check/">iam-user-unused-credentials-check</a> <span class="muted">59 packs · IAM</span></li>
     <li><a href="/rules/multi-region-cloudtrail-enabled/">multi-region-cloudtrail-enabled</a> <span class="muted">59 packs · CloudTrail</span></li>
     <li><a href="/rules/rds-instance-public-access-check/">rds-instance-public-access-check</a> <span class="muted">59 packs · RDS</span></li>
     <li><a href="/rules/restricted-common-ports/">restricted-common-ports</a> <span class="muted">59 packs · EC2</span></li>
     <li><a href="/rules/securityhub-enabled/">securityhub-enabled</a> <span class="muted">59 packs · SecurityHub</span></li>
-    <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted">58 packs · CloudTrail</span></li>
     <li><a href="/rules/cloudtrail-enabled/">cloudtrail-enabled</a> <span class="muted">58 packs · CloudTrail</span></li>
     <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a> <span class="muted">58 packs · EC2</span></li>
+    <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a> <span class="muted">58 packs · Lambda</span></li>
     <li><a href="/rules/rds-storage-encrypted/">rds-storage-encrypted</a> <span class="muted">58 packs · RDS</span></li>
     <li><a href="/rules/api-gw-execution-logging-enabled/">api-gw-execution-logging-enabled</a> <span class="muted">57 packs · ApiGateway</span></li>
     <li><a href="/rules/cloudtrail-s3-dataevents-enabled/">cloudtrail-s3-dataevents-enabled</a> <span class="muted">57 packs · CloudTrail</span></li>
     <li><a href="/rules/guardduty-enabled-centralized/">guardduty-enabled-centralized</a> <span class="muted">57 packs · GuardDuty</span></li>
-    <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a> <span class="muted">57 packs · Lambda</span></li>
     <li><a href="/rules/rds-snapshots-public-prohibited/">rds-snapshots-public-prohibited</a> <span class="muted">57 packs · RDS</span></li>
     <li><a href="/rules/redshift-cluster-public-access-check/">redshift-cluster-public-access-check</a> <span class="muted">57 packs · Redshift</span></li>
     <li><a href="/rules/root-account-mfa-enabled/">root-account-mfa-enabled</a> <span class="muted">57 packs · IAM</span></li>
@@ -170,21 +170,21 @@
     <li><a href="/rules/iam-user-mfa-enabled/">iam-user-mfa-enabled</a> <span class="muted">54 packs · IAM</span></li>
     <li><a href="/rules/iam-user-no-policies-check/">iam-user-no-policies-check</a> <span class="muted">54 packs · IAM</span></li>
     <li><a href="/rules/redshift-require-tls-ssl/">redshift-require-tls-ssl</a> <span class="muted">54 packs · Redshift</span></li>
+    <li><a href="/rules/db-instance-backup-enabled/">db-instance-backup-enabled</a> <span class="muted">53 packs · RDS</span></li>
     <li><a href="/rules/elb-tls-https-listeners-only/">elb-tls-https-listeners-only</a> <span class="muted">53 packs · ElasticLoadBalancing</span></li>
     <li><a href="/rules/s3-bucket-replication-enabled/">s3-bucket-replication-enabled</a> <span class="muted">53 packs · S3</span></li>
     <li><a href="/rules/access-keys-rotated/">access-keys-rotated</a> <span class="muted">52 packs · IAM</span></li>
-    <li><a href="/rules/db-instance-backup-enabled/">db-instance-backup-enabled</a> <span class="muted">52 packs · RDS</span></li>
     <li><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a> <span class="muted">52 packs · EC2</span></li>
     <li><a href="/rules/ec2-managedinstance-patch-compliance-status-check/">ec2-managedinstance-patch-compliance-status-check</a> <span class="muted">52 packs · SSM</span></li>
     <li><a href="/rules/dms-replication-not-public/">dms-replication-not-public</a> <span class="muted">51 packs · DMS</span></li>
     <li><a href="/rules/emr-master-no-public-ip/">emr-master-no-public-ip</a> <span class="muted">51 packs · EMR</span></li>
+    <li><a href="/rules/iam-policy-no-statements-with-full-access/">iam-policy-no-statements-with-full-access</a> <span class="muted">51 packs · IAM</span></li>
     <li><a href="/rules/root-account-hardware-mfa-enabled/">root-account-hardware-mfa-enabled</a> <span class="muted">51 packs · IAM</span></li>
     <li><a href="/rules/sagemaker-endpoint-configuration-kms-key-configured/">sagemaker-endpoint-configuration-kms-key-configured</a> <span class="muted">51 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-kms-key-configured/">sagemaker-notebook-instance-kms-key-configured</a> <span class="muted">51 packs · SageMaker</span></li>
     <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a> <span class="muted">50 packs · ApiGateway</span></li>
     <li><a href="/rules/elasticache-redis-cluster-automatic-backup-check/">elasticache-redis-cluster-automatic-backup-check</a> <span class="muted">50 packs · ElastiCache</span></li>
     <li><a href="/rules/elasticsearch-encrypted-at-rest/">elasticsearch-encrypted-at-rest</a> <span class="muted">50 packs · Elasticsearch</span></li>
-    <li><a href="/rules/iam-policy-no-statements-with-full-access/">iam-policy-no-statements-with-full-access</a> <span class="muted">50 packs · IAM</span></li>
     <li><a href="/rules/lambda-inside-vpc/">lambda-inside-vpc</a> <span class="muted">50 packs · Lambda</span></li>
     <li><a href="/rules/redshift-backup-enabled/">redshift-backup-enabled</a> <span class="muted">50 packs · Redshift</span></li>
     <li><a href="/rules/s3-default-encryption-kms/">s3-default-encryption-kms</a> <span class="muted">50 packs · S3</span></li>
@@ -195,12 +195,12 @@
     <li><a href="/rules/dynamodb-pitr-enabled/">dynamodb-pitr-enabled</a> <span class="muted">49 packs · DynamoDB</span></li>
     <li><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a> <span class="muted">49 packs · EC2</span></li>
     <li><a href="/rules/elasticsearch-node-to-node-encryption-check/">elasticsearch-node-to-node-encryption-check</a> <span class="muted">49 packs · Elasticsearch</span></li>
+    <li><a href="/rules/iam-no-inline-policy-check/">iam-no-inline-policy-check</a> <span class="muted">49 packs · IAM</span></li>
     <li><a href="/rules/iam-user-group-membership-check/">iam-user-group-membership-check</a> <span class="muted">49 packs · IAM</span></li>
     <li><a href="/rules/alb-waf-enabled/">alb-waf-enabled</a> <span class="muted">48 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/cloud-trail-log-file-validation-enabled/">cloud-trail-log-file-validation-enabled</a> <span class="muted">48 packs · CloudTrail</span></li>
     <li><a href="/rules/elasticsearch-in-vpc-only/">elasticsearch-in-vpc-only</a> <span class="muted">48 packs · Elasticsearch</span></li>
     <li><a href="/rules/elb-acm-certificate-required/">elb-acm-certificate-required</a> <span class="muted">48 packs · ElasticLoadBalancing</span></li>
-    <li><a href="/rules/iam-no-inline-policy-check/">iam-no-inline-policy-check</a> <span class="muted">48 packs · IAM</span></li>
     <li><a href="/rules/sns-encrypted-kms/">sns-encrypted-kms</a> <span class="muted">48 packs · SNS</span></li>
     <li><a href="/rules/api-gw-ssl-enabled/">api-gw-ssl-enabled</a> <span class="muted">47 packs · ApiGateway</span></li>
     <li><a href="/rules/dynamodb-in-backup-plan/">dynamodb-in-backup-plan</a> <span class="muted">47 packs · DynamoDB</span></li>
@@ -218,6 +218,7 @@
     <li><a href="/rules/rds-cluster-multi-az-enabled/">rds-cluster-multi-az-enabled</a> <span class="muted">44 packs · RDS</span></li>
     <li><a href="/rules/rds-multi-az-support/">rds-multi-az-support</a> <span class="muted">44 packs · RDS</span></li>
     <li><a href="/rules/ssm-document-not-public/">ssm-document-not-public</a> <span class="muted">44 packs · SSM</span></li>
+    <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted">43 packs · EC2</span></li>
     <li><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a> <span class="muted">42 packs · EC2</span></li>
     <li><a href="/rules/elasticsearch-logs-to-cloudwatch/">elasticsearch-logs-to-cloudwatch</a> <span class="muted">42 packs · Elasticsearch</span></li>
     <li><a href="/rules/elb-deletion-protection-enabled/">elb-deletion-protection-enabled</a> <span class="muted">42 packs · ElasticLoadBalancingV2</span></li>
@@ -226,7 +227,6 @@
     <li><a href="/rules/rds-in-backup-plan/">rds-in-backup-plan</a> <span class="muted">42 packs · RDS</span></li>
     <li><a href="/rules/rds-instance-deletion-protection-enabled/">rds-instance-deletion-protection-enabled</a> <span class="muted">42 packs · RDS</span></li>
     <li><a href="/rules/redshift-cluster-maintenancesettings-check/">redshift-cluster-maintenancesettings-check</a> <span class="muted">42 packs · Redshift</span></li>
-    <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted">42 packs · EC2</span></li>
     <li><a href="/rules/cmk-backing-key-rotation-enabled/">cmk-backing-key-rotation-enabled</a> <span class="muted">41 packs · KMS</span></li>
     <li><a href="/rules/elbv2-acm-certificate-required/">elbv2-acm-certificate-required</a> <span class="muted">41 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/kms-cmk-not-scheduled-for-deletion/">kms-cmk-not-scheduled-for-deletion</a> <span class="muted">41 packs · KMS</span></li>
@@ -257,12 +257,12 @@
     <li><a href="/rules/secretsmanager-rotation-enabled-check/">secretsmanager-rotation-enabled-check</a> <span class="muted">31 packs · SecretsManager</span></li>
     <li><a href="/rules/codebuild-project-source-repo-url-check/">codebuild-project-source-repo-url-check</a> <span class="muted">30 packs · CodeBuild</span></li>
     <li><a href="/rules/dynamodb-throughput-limit-check/">dynamodb-throughput-limit-check</a> <span class="muted">30 packs · DynamoDB</span></li>
+    <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted">30 packs · EC2</span></li>
     <li><a href="/rules/rds-automatic-minor-version-upgrade-enabled/">rds-automatic-minor-version-upgrade-enabled</a> <span class="muted">30 packs · RDS</span></li>
     <li><a href="/rules/s3-bucket-policy-grantee-check/">s3-bucket-policy-grantee-check</a> <span class="muted">30 packs · S3</span></li>
     <li><a href="/rules/security-awareness-program-exists/">security-awareness-program-exists</a> <span class="muted">30 packs · Config</span></li>
     <li><a href="/rules/cloudtrail-security-trail-enabled/">cloudtrail-security-trail-enabled</a> <span class="muted">29 packs · CloudTrail</span></li>
     <li><a href="/rules/ec2-resources-protected-by-backup-plan/">ec2-resources-protected-by-backup-plan</a> <span class="muted">29 packs · EC2</span></li>
-    <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted">29 packs · EC2</span></li>
     <li><a href="/rules/aurora-resources-protected-by-backup-plan/">aurora-resources-protected-by-backup-plan</a> <span class="muted">28 packs · RDS</span></li>
     <li><a href="/rules/backup-recovery-point-encrypted/">backup-recovery-point-encrypted</a> <span class="muted">28 packs · Backup</span></li>
     <li><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a> <span class="muted">28 packs · EC2</span></li>
@@ -307,7 +307,7 @@
     <li><a href="/rules/waf-regional-rule-not-empty/">waf-regional-rule-not-empty</a> <span class="muted">11 packs · WAFRegional</span></li>
     <li><a href="/rules/waf-regional-rulegroup-not-empty/">waf-regional-rulegroup-not-empty</a> <span class="muted">11 packs · WAFRegional</span></li>
 </ul>
-<h3 id="tier-niche">niche (125)</h3>
+<h3 id="tier-niche">niche (136)</h3>
 <ul class="columns-2">
     <li><a href="/rules/rds-instance-iam-authentication-enabled/">rds-instance-iam-authentication-enabled</a> <span class="muted">10 packs · RDS</span></li>
     <li><a href="/rules/s3-event-notifications-enabled/">s3-event-notifications-enabled</a> <span class="muted">10 packs · S3</span></li>
@@ -318,13 +318,13 @@
     <li><a href="/rules/eks-endpoint-no-public-access/">eks-endpoint-no-public-access</a> <span class="muted">8 packs · EKS</span></li>
     <li><a href="/rules/elbv2-multiple-az/">elbv2-multiple-az</a> <span class="muted">8 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/lambda-vpc-multi-az-check/">lambda-vpc-multi-az-check</a> <span class="muted">8 packs · Lambda</span></li>
+    <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted">8 packs · EC2</span></li>
     <li><a href="/rules/rds-instance-default-admin-check/">rds-instance-default-admin-check</a> <span class="muted">8 packs · RDS</span></li>
     <li><a href="/rules/s3-account-level-public-access-blocks/">s3-account-level-public-access-blocks</a> <span class="muted">8 packs · S3</span></li>
     <li><a href="/rules/s3-lifecycle-policy-check/">s3-lifecycle-policy-check</a> <span class="muted">8 packs · S3</span></li>
     <li><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a> <span class="muted">7 packs · EC2</span></li>
     <li><a href="/rules/ecr-private-lifecycle-policy-configured/">ecr-private-lifecycle-policy-configured</a> <span class="muted">7 packs · ECR</span></li>
     <li><a href="/rules/elb-predefined-security-policy-ssl-check/">elb-predefined-security-policy-ssl-check</a> <span class="muted">7 packs · ElasticLoadBalancing</span></li>
-    <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted">7 packs · EC2</span></li>
     <li><a href="/rules/netfw-policy-rule-group-associated/">netfw-policy-rule-group-associated</a> <span class="muted">7 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-stateless-rule-group-not-empty/">netfw-stateless-rule-group-not-empty</a> <span class="muted">7 packs · NetworkFirewall</span></li>
     <li><a href="/rules/redshift-default-admin-check/">redshift-default-admin-check</a> <span class="muted">7 packs · Redshift</span></li>
@@ -344,6 +344,7 @@
     <li><a href="/rules/iam-policy-in-use/">iam-policy-in-use</a> <span class="muted">5 packs · IAM</span></li>
     <li><a href="/rules/netfw-policy-default-action-fragment-packets/">netfw-policy-default-action-fragment-packets</a> <span class="muted">5 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-policy-default-action-full-packets/">netfw-policy-default-action-full-packets</a> <span class="muted">5 packs · NetworkFirewall</span></li>
+    <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a> <span class="muted">5 packs · S3</span></li>
     <li><a href="/rules/s3-resources-protected-by-backup-plan/">s3-resources-protected-by-backup-plan</a> <span class="muted">5 packs · S3</span></li>
     <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a> <span class="muted">4 packs · ApiGatewayV2</span></li>
     <li><a href="/rules/autoscaling-capacity-rebalancing/">autoscaling-capacity-rebalancing</a> <span class="muted">4 packs · AutoScaling</span></li>
@@ -351,6 +352,8 @@
     <li><a href="/rules/cloudfront-accesslogs-enabled/">cloudfront-accesslogs-enabled</a> <span class="muted">4 packs · CloudFront</span></li>
     <li><a href="/rules/cloudfront-viewer-policy-https/">cloudfront-viewer-policy-https</a> <span class="muted">4 packs · CloudFront</span></li>
     <li><a href="/rules/ecs-no-environment-secrets/">ecs-no-environment-secrets</a> <span class="muted">4 packs · ECS</span></li>
+    <li><a href="/rules/eks-cluster-logging-enabled/">eks-cluster-logging-enabled</a> <span class="muted">4 packs · EKS</span></li>
+    <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a> <span class="muted">4 packs · EMR</span></li>
     <li><a href="/rules/rds-cluster-iam-authentication-enabled/">rds-cluster-iam-authentication-enabled</a> <span class="muted">4 packs · RDS</span></li>
     <li><a href="/rules/redshift-default-db-name-check/">redshift-default-db-name-check</a> <span class="muted">4 packs · Redshift</span></li>
     <li><a href="/rules/service-vpc-endpoint-enabled/">service-vpc-endpoint-enabled</a> <span class="muted">4 packs · EC2</span></li>
@@ -365,6 +368,7 @@
     <li><a href="/rules/cloudwatch-alarm-settings-check/">cloudwatch-alarm-settings-check</a> <span class="muted">3 packs · CloudWatch</span></li>
     <li><a href="/rules/codedeploy-lambda-allatonce-traffic-shift-disabled/">codedeploy-lambda-allatonce-traffic-shift-disabled</a> <span class="muted">3 packs · CodeDeploy</span></li>
     <li><a href="/rules/ec2-launch-template-public-ip-disabled/">ec2-launch-template-public-ip-disabled</a> <span class="muted">3 packs · EC2</span></li>
+    <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a> <span class="muted">3 packs · ECS</span></li>
     <li><a href="/rules/eks-cluster-oldest-supported-version/">eks-cluster-oldest-supported-version</a> <span class="muted">3 packs · EKS</span></li>
     <li><a href="/rules/eks-cluster-supported-version/">eks-cluster-supported-version</a> <span class="muted">3 packs · EKS</span></li>
     <li><a href="/rules/elb-custom-security-policy-ssl-check/">elb-custom-security-policy-ssl-check</a> <span class="muted">3 packs · ElasticLoadBalancing</span></li>
@@ -380,7 +384,9 @@
     <li><a href="/rules/neptune-cluster-snapshot-public-encrypted/">neptune-cluster-snapshot-public-encrypted</a> <span class="muted">3 packs · Neptune</span></li>
     <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a> <span class="muted">3 packs · NetworkFirewall</span></li>
     <li><a href="/rules/rds-db-security-group-not-allowed/">rds-db-security-group-not-allowed</a> <span class="muted">3 packs · RDS</span></li>
-    <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a> <span class="muted">3 packs · S3</span></li>
+    <li><a href="/rules/rds-mysql-instance-encrypted-in-transit/">rds-mysql-instance-encrypted-in-transit</a> <span class="muted">3 packs · RDS</span></li>
+    <li><a href="/rules/rds-postgres-instance-encrypted-in-transit/">rds-postgres-instance-encrypted-in-transit</a> <span class="muted">3 packs · RDS</span></li>
+    <li><a href="/rules/s3-access-point-in-vpc-only/">s3-access-point-in-vpc-only</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-blacklisted-actions-prohibited/">s3-bucket-blacklisted-actions-prohibited</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-mfa-delete-enabled/">s3-bucket-mfa-delete-enabled</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/step-functions-state-machine-logging-enabled/">step-functions-state-machine-logging-enabled</a> <span class="muted">3 packs · StepFunctions</span></li>
@@ -393,6 +399,7 @@
     <li><a href="/rules/api-gw-stage-tagged/">api-gw-stage-tagged</a> <span class="muted">2 packs · ApiGateway</span></li>
     <li><a href="/rules/api-gwv2-authorization-type-configured/">api-gwv2-authorization-type-configured</a> <span class="muted">2 packs · ApiGatewayV2</span></li>
     <li><a href="/rules/appsync-logging-enabled/">appsync-logging-enabled</a> <span class="muted">2 packs · AppSync</span></li>
+    <li><a href="/rules/aurora-global-database-encryption-at-rest/">aurora-global-database-encryption-at-rest</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/cloudformation-stack-notification-check/">cloudformation-stack-notification-check</a> <span class="muted">2 packs · CloudFormation</span></li>
     <li><a href="/rules/cloudfront-custom-ssl-certificate/">cloudfront-custom-ssl-certificate</a> <span class="muted">2 packs · CloudFront</span></li>
     <li><a href="/rules/cloudfront-no-deprecated-ssl-protocols/">cloudfront-no-deprecated-ssl-protocols</a> <span class="muted">2 packs · CloudFront</span></li>
@@ -410,11 +417,11 @@
     <li><a href="/rules/ec2-client-vpn-not-authorize-all/">ec2-client-vpn-not-authorize-all</a> <span class="muted">2 packs · EC2</span></li>
     <li><a href="/rules/ec2-instance-launched-with-allowed-ami/">ec2-instance-launched-with-allowed-ami</a> <span class="muted">2 packs · EC2</span></li>
     <li><a href="/rules/ec2-launch-template-imdsv2-check/">ec2-launch-template-imdsv2-check</a> <span class="muted">2 packs · EC2</span></li>
-    <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a> <span class="muted">2 packs · ECS</span></li>
-    <li><a href="/rules/eks-cluster-logging-enabled/">eks-cluster-logging-enabled</a> <span class="muted">2 packs · EKS</span></li>
+    <li><a href="/rules/ecs-task-definition-network-mode-not-host/">ecs-task-definition-network-mode-not-host</a> <span class="muted">2 packs · ECS</span></li>
+    <li><a href="/rules/ecs-task-definition-windows-user-non-admin/">ecs-task-definition-windows-user-non-admin</a> <span class="muted">2 packs · ECS</span></li>
+    <li><a href="/rules/efs-mount-target-public-accessible/">efs-mount-target-public-accessible</a> <span class="muted">2 packs · EFS</span></li>
     <li><a href="/rules/eks-cluster-secrets-encrypted/">eks-cluster-secrets-encrypted</a> <span class="muted">2 packs · EKS</span></li>
     <li><a href="/rules/elastic-beanstalk-logs-to-cloudwatch/">elastic-beanstalk-logs-to-cloudwatch</a> <span class="muted">2 packs · ElasticBeanstalk</span></li>
-    <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a> <span class="muted">2 packs · EMR</span></li>
     <li><a href="/rules/guardduty-eks-protection-audit-enabled/">guardduty-eks-protection-audit-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
     <li><a href="/rules/guardduty-eks-protection-runtime-enabled/">guardduty-eks-protection-runtime-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
     <li><a href="/rules/guardduty-lambda-protection-enabled/">guardduty-lambda-protection-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
@@ -429,17 +436,24 @@
     <li><a href="/rules/opensearch-update-check/">opensearch-update-check</a> <span class="muted">2 packs · OpenSearch</span></li>
     <li><a href="/rules/opensearchserverless-collection-standbyreplicas-enabled/">opensearchserverless-collection-standbyreplicas-enabled</a> <span class="muted">2 packs · OpenSearch</span></li>
     <li><a href="/rules/rds-cluster-encrypted-at-rest/">rds-cluster-encrypted-at-rest</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-instance-subnet-igw-check/">rds-instance-subnet-igw-check</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/rds-last-backup-recovery-point-created/">rds-last-backup-recovery-point-created</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-mariadb-instance-encrypted-in-transit/">rds-mariadb-instance-encrypted-in-transit</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-proxy-tls-encryption/">rds-proxy-tls-encryption</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-sqlserver-encrypted-in-transit/">rds-sqlserver-encrypted-in-transit</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/s3-bucket-policy-not-more-permissive/">s3-bucket-policy-not-more-permissive</a> <span class="muted">2 packs · S3</span></li>
     <li><a href="/rules/security-account-information-provided/">security-account-information-provided</a> <span class="muted">2 packs · Config</span></li>
     <li><a href="/rules/service-catalog-shared-within-organization/">service-catalog-shared-within-organization</a> <span class="muted">2 packs · ServiceCatalog</span></li>
     <li><a href="/rules/transfer-family-server-no-ftp/">transfer-family-server-no-ftp</a> <span class="muted">2 packs · Transfer</span></li>
 </ul>
-<h3 id="tier-framework_specific">framework specific (117)</h3>
+<h3 id="tier-framework_specific">framework specific (159)</h3>
 <ul class="columns-2">
     <li><a href="/rules/configruleforvolumetags/">ConfigRuleForVolumeTags</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/alb-tagged/">alb-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
+    <li><a href="/rules/apigateway-domain-name-tls-check/">apigateway-domain-name-tls-check</a> <span class="muted">1 packs · Other</span></li>
+    <li><a href="/rules/apigateway-stage-access-logs-enabled/">apigateway-stage-access-logs-enabled</a> <span class="muted">1 packs · Other</span></li>
+    <li><a href="/rules/apigatewayv2-integration-private-https-enabled/">apigatewayv2-integration-private-https-enabled</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/appmesh-virtual-gateway-backend-defaults-tls-1984/">appmesh-virtual-gateway-backend-defaults-tls-1984</a> <span class="muted">1 packs · AppMesh</span></li>
     <li><a href="/rules/appmesh-virtual-node-backend-defaults-tls-on-1984/">appmesh-virtual-node-backend-defaults-tls-on-1984</a> <span class="muted">1 packs · AppMesh</span></li>
     <li><a href="/rules/approved-amis-by-tag/">approved-amis-by-tag</a> <span class="muted">1 packs · EC2</span></li>
@@ -452,7 +466,13 @@
     <li><a href="/rules/aurora-resources-in-logically-air-gapped-vault-1985/">aurora-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · RDS</span></li>
     <li><a href="/rules/autoscaling-launch-template/">autoscaling-launch-template</a> <span class="muted">1 packs · AutoScaling</span></li>
     <li><a href="/rules/bedrock-agentcore-memory-encryption-enabled/">bedrock-agentcore-memory-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrock-agentcore-memory-event-expiry-duration/">bedrock-agentcore-memory-event-expiry-duration</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrock-data-source-encryption-enabled/">bedrock-data-source-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-browsercustom-network-mode-not-public/">bedrockagentcore-browsercustom-network-mode-not-public</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-browsercustom-recording-enabled/">bedrockagentcore-browsercustom-recording-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-codeinterpreter-networkmode-check/">bedrockagentcore-codeinterpreter-networkmode-check</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/bedrockagentcore-gateway-authorizer-enabled/">bedrockagentcore-gateway-authorizer-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-gateway-encryption-enabled/">bedrockagentcore-gateway-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/bedrockagentcore-runtime-private-network-required/">bedrockagentcore-runtime-private-network-required</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/cloudfront-origin-failover-enabled/">cloudfront-origin-failover-enabled</a> <span class="muted">1 packs · CloudFront</span></li>
     <li><a href="/rules/cloudfront-s3-origin-access-control-enabled/">cloudfront-s3-origin-access-control-enabled</a> <span class="muted">1 packs · CloudFront</span></li>
@@ -480,6 +500,7 @@
     <li><a href="/rules/dynamodb-last-backup-recovery-point-created/">dynamodb-last-backup-recovery-point-created</a> <span class="muted">1 packs · DynamoDB</span></li>
     <li><a href="/rules/dynamodb-table-deletion-protection-enabled/">dynamodb-table-deletion-protection-enabled</a> <span class="muted">1 packs · DynamoDB</span></li>
     <li><a href="/rules/ebs-resources-in-logically-air-gapped-vault-1985/">ebs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · EC2</span></li>
+    <li><a href="/rules/ebs-snapshot-block-public-access/">ebs-snapshot-block-public-access</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a> <span class="muted">1 packs · EC2</span></li>
@@ -493,8 +514,14 @@
     <li><a href="/rules/ec2-transit-gateway-auto-vpc-attach-disabled/">ec2-transit-gateway-auto-vpc-attach-disabled</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ecr-repository-cmk-encryption-enabled/">ecr-repository-cmk-encryption-enabled</a> <span class="muted">1 packs · ECR</span></li>
     <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a> <span class="muted">1 packs · ECR</span></li>
+    <li><a href="/rules/ecs-awsvpc-networking-enabled/">ecs-awsvpc-networking-enabled</a> <span class="muted">1 packs · ECS</span></li>
+    <li><a href="/rules/ecs-task-definition-efs-encryption-enabled/">ecs-task-definition-efs-encryption-enabled</a> <span class="muted">1 packs · ECS</span></li>
+    <li><a href="/rules/efs-automatic-backups-enabled/">efs-automatic-backups-enabled</a> <span class="muted">1 packs · EFS</span></li>
     <li><a href="/rules/efs-resources-in-logically-air-gapped-vault-1985/">efs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · EFS</span></li>
     <li><a href="/rules/elbv2-listener-encryption-in-transit/">elbv2-listener-encryption-in-transit</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
+    <li><a href="/rules/emr-security-configuration-encryption-rest/">emr-security-configuration-encryption-rest</a> <span class="muted">1 packs · EMR</span></li>
+    <li><a href="/rules/emr-security-configuration-encryption-transit/">emr-security-configuration-encryption-transit</a> <span class="muted">1 packs · EMR</span></li>
+    <li><a href="/rules/event-data-store-cmk-encryption-enabled/">event-data-store-cmk-encryption-enabled</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/frauddetector-entity-type-tagged/">frauddetector-entity-type-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
     <li><a href="/rules/frauddetector-label-tagged/">frauddetector-label-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
     <li><a href="/rules/frauddetector-outcome-tagged/">frauddetector-outcome-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
@@ -509,14 +536,18 @@
     <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a> <span class="muted">1 packs · GuardDuty</span></li>
     <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a> <span class="muted">1 packs · IAM</span></li>
     <li><a href="/rules/iam-policy-description/">iam-policy-description</a> <span class="muted">1 packs · IAM</span></li>
+    <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a> <span class="muted">1 packs · IAM</span></li>
     <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a> <span class="muted">1 packs · Inspector</span></li>
     <li><a href="/rules/kendra-index-tagged/">kendra-index-tagged</a> <span class="muted">1 packs · Kendra</span></li>
     <li><a href="/rules/lambda-function-application-log-level-check/">lambda-function-application-log-level-check</a> <span class="muted">1 packs · Lambda</span></li>
     <li><a href="/rules/lambda-function-log-format-json/">lambda-function-log-format-json</a> <span class="muted">1 packs · Lambda</span></li>
     <li><a href="/rules/lambda-function-system-log-level-check/">lambda-function-system-log-level-check</a> <span class="muted">1 packs · Lambda</span></li>
+    <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a> <span class="muted">1 packs · Lambda</span></li>
+    <li><a href="/rules/mariadb-publish-logs-to-cloudwatch-logs/">mariadb-publish-logs-to-cloudwatch-logs</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/neptune-cluster-copy-tags-to-snapshot-enabled/">neptune-cluster-copy-tags-to-snapshot-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/neptune-cluster-deletion-protection-enabled/">neptune-cluster-deletion-protection-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/neptune-cluster-multi-az-enabled/">neptune-cluster-multi-az-enabled</a> <span class="muted">1 packs · Neptune</span></li>
+    <li><a href="/rules/neptune-cluster-snapshot-iam-database-auth-enabled/">neptune-cluster-snapshot-iam-database-auth-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/netfw-deletion-protection-enabled/">netfw-deletion-protection-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-multi-az-enabled/">netfw-multi-az-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
@@ -524,13 +555,20 @@
     <li><a href="/rules/nlb-listener-tagged/">nlb-listener-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/nlb-logging-enabled/">nlb-logging-enabled</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/nlb-tagged/">nlb-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
-    <li><a href="/rules/rds-mysql-instance-encrypted-in-transit-1984/">rds-mysql-instance-encrypted-in-transit-1984</a> <span class="muted">1 packs · RDS</span></li>
-    <li><a href="/rules/rds-postgres-instance-encrypted-in-transit-1984/">rds-postgres-instance-encrypted-in-transit-1984</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-aurora-mysql-audit-logging-enabled/">rds-aurora-mysql-audit-logging-enabled</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-aurora-postgresql-logs-to-cloudwatch/">rds-aurora-postgresql-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-cluster-auto-minor-version-upgrade-enable/">rds-cluster-auto-minor-version-upgrade-enable</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-cluster-backup-retention-check/">rds-cluster-backup-retention-check</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-postgresql-logs-to-cloudwatch/">rds-postgresql-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-sql-server-logs-to-cloudwatch/">rds-sql-server-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
     <li><a href="/rules/s3-bucket-cross-region-replication-enabled/">s3-bucket-cross-region-replication-enabled</a> <span class="muted">1 packs · S3</span></li>
     <li><a href="/rules/s3-resources-in-logically-air-gapped-vault-1985/">s3-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · S3</span></li>
     <li><a href="/rules/sagemaker-app-image-config-tagged/">sagemaker-app-image-config-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-data-quality-job-encrypt-in-transit/">sagemaker-data-quality-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-data-quality-job-isolation/">sagemaker-data-quality-job-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-endpoint-config-kms-key-required/">sagemaker-endpoint-config-kms-key-required</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-endpoint-config-prod-instance-count/">sagemaker-endpoint-config-prod-instance-count</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-featuregroup-description/">sagemaker-featuregroup-description</a> <span class="muted">1 packs · SageMaker</span></li>
@@ -538,18 +576,33 @@
     <li><a href="/rules/sagemaker-featuregroup-online-store-encryption/">sagemaker-featuregroup-online-store-encryption</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-image-description/">sagemaker-image-description</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-image-tagged/">sagemaker-image-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inf-experiment-data-storage-kms-encrypted/">sagemaker-inf-experiment-data-storage-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inf-experiment-instance-storage-kms-encrypted/">sagemaker-inf-experiment-instance-storage-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inferenceexperiment-tagged/">sagemaker-inferenceexperiment-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-bias-job-encrypt-in-transit/">sagemaker-model-bias-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-bias-job-isolation/">sagemaker-model-bias-job-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-explainability-job-encrypt-in-transit/">sagemaker-model-explainability-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-explainability-job-network-isolation/">sagemaker-model-explainability-job-network-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-multicontainer-private-registry/">sagemaker-model-multicontainer-private-registry</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-private-registry-required/">sagemaker-model-private-registry-required</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-quality-job-definition-isolation/">sagemaker-model-quality-job-definition-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-quality-job-encrypt-in-transit/">sagemaker-model-quality-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-monitoring-schedule-isolation/">sagemaker-monitoring-schedule-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-monitoring-schedule-traffic-encryption/">sagemaker-monitoring-schedule-traffic-encryption</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-inside-vpc/">sagemaker-notebook-instance-inside-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-platform-version/">sagemaker-notebook-instance-platform-version</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-root-access-check/">sagemaker-notebook-instance-root-access-check</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-notebook-instance-storage-vol-kms-encrypted/">sagemaker-notebook-instance-storage-vol-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/shield-drt-access/">shield-drt-access</a> <span class="muted">1 packs · Shield</span></li>
     <li><a href="/rules/sire-ia-ra-vpc-sg-port-restriction-check/">sire-ia-ra-vpc-sg-port-restriction-check</a> <span class="muted">1 packs · EC2</span></li>
-    <li><a href="/rules/sire-ia-s3-s3-access-point-in-vpc-only/">sire-ia-s3-s3-access-point-in-vpc-only</a> <span class="muted">1 packs · S3</span></li>
+    <li><a href="/rules/sns-topic-no-public-access/">sns-topic-no-public-access</a> <span class="muted">1 packs · SNS</span></li>
     <li><a href="/rules/sqs-queue-dlq-check/">sqs-queue-dlq-check</a> <span class="muted">1 packs · SQS</span></li>
+    <li><a href="/rules/sqs-queue-no-public-access/">sqs-queue-no-public-access</a> <span class="muted">1 packs · SQS</span></li>
+    <li><a href="/rules/sqs-queue-policy-full-access-check/">sqs-queue-policy-full-access-check</a> <span class="muted">1 packs · SQS</span></li>
     <li><a href="/rules/virtualmachine-resources-protected-by-backup-plan/">virtualmachine-resources-protected-by-backup-plan</a> <span class="muted">1 packs · EC2</span></li>
+    <li><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/waf-classic-logging-enabled/">waf-classic-logging-enabled</a> <span class="muted">1 packs · WAF</span></li>
     <li><a href="/rules/waf-global-rule-not-empty/">waf-global-rule-not-empty</a> <span class="muted">1 packs · WAF</span></li>
     <li><a href="/rules/waf-global-rulegroup-not-empty/">waf-global-rulegroup-not-empty</a> <span class="muted">1 packs · WAF</span></li>
@@ -572,9 +625,9 @@
     <li><a href="/rules/rds-instance-public-access-check/">rds-instance-public-access-check</a> <span class="muted">59 packs · RDS</span></li>
     <li><a href="/rules/restricted-common-ports/">restricted-common-ports</a> <span class="muted">59 packs · EC2</span></li>
     <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a> <span class="muted">58 packs · EC2</span></li>
+    <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a> <span class="muted">58 packs · Lambda</span></li>
     <li><a href="/rules/rds-storage-encrypted/">rds-storage-encrypted</a> <span class="muted">58 packs · RDS</span></li>
     <li><a href="/rules/api-gw-execution-logging-enabled/">api-gw-execution-logging-enabled</a> <span class="muted">57 packs · ApiGateway</span></li>
-    <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a> <span class="muted">57 packs · Lambda</span></li>
     <li><a href="/rules/rds-snapshots-public-prohibited/">rds-snapshots-public-prohibited</a> <span class="muted">57 packs · RDS</span></li>
     <li><a href="/rules/redshift-cluster-public-access-check/">redshift-cluster-public-access-check</a> <span class="muted">57 packs · Redshift</span></li>
     <li><a href="/rules/vpc-default-security-group-closed/">vpc-default-security-group-closed</a> <span class="muted">57 packs · EC2</span></li>
@@ -587,24 +640,24 @@
     <li><a href="/rules/redshift-cluster-configuration-check/">redshift-cluster-configuration-check</a> <span class="muted">55 packs · Redshift</span></li>
     <li><a href="/rules/iam-user-no-policies-check/">iam-user-no-policies-check</a> <span class="muted">54 packs · IAM</span></li>
     <li><a href="/rules/redshift-require-tls-ssl/">redshift-require-tls-ssl</a> <span class="muted">54 packs · Redshift</span></li>
+    <li><a href="/rules/db-instance-backup-enabled/">db-instance-backup-enabled</a> <span class="muted">53 packs · RDS</span></li>
     <li><a href="/rules/elb-tls-https-listeners-only/">elb-tls-https-listeners-only</a> <span class="muted">53 packs · ElasticLoadBalancing</span></li>
     <li><a href="/rules/s3-bucket-replication-enabled/">s3-bucket-replication-enabled</a> <span class="muted">53 packs · S3</span></li>
-    <li><a href="/rules/db-instance-backup-enabled/">db-instance-backup-enabled</a> <span class="muted">52 packs · RDS</span></li>
     <li><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a> <span class="muted">52 packs · EC2</span></li>
     <li><a href="/rules/ec2-managedinstance-patch-compliance-status-check/">ec2-managedinstance-patch-compliance-status-check</a> <span class="muted">52 packs · SSM</span></li>
+    <li><a href="/rules/iam-policy-no-statements-with-full-access/">iam-policy-no-statements-with-full-access</a> <span class="muted">51 packs · IAM</span></li>
     <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a> <span class="muted">50 packs · ApiGateway</span></li>
     <li><a href="/rules/elasticache-redis-cluster-automatic-backup-check/">elasticache-redis-cluster-automatic-backup-check</a> <span class="muted">50 packs · ElastiCache</span></li>
-    <li><a href="/rules/iam-policy-no-statements-with-full-access/">iam-policy-no-statements-with-full-access</a> <span class="muted">50 packs · IAM</span></li>
     <li><a href="/rules/lambda-inside-vpc/">lambda-inside-vpc</a> <span class="muted">50 packs · Lambda</span></li>
     <li><a href="/rules/redshift-backup-enabled/">redshift-backup-enabled</a> <span class="muted">50 packs · Redshift</span></li>
     <li><a href="/rules/s3-default-encryption-kms/">s3-default-encryption-kms</a> <span class="muted">50 packs · S3</span></li>
     <li><a href="/rules/dynamodb-pitr-enabled/">dynamodb-pitr-enabled</a> <span class="muted">49 packs · DynamoDB</span></li>
     <li><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a> <span class="muted">49 packs · EC2</span></li>
     <li><a href="/rules/elasticsearch-node-to-node-encryption-check/">elasticsearch-node-to-node-encryption-check</a> <span class="muted">49 packs · Elasticsearch</span></li>
+    <li><a href="/rules/iam-no-inline-policy-check/">iam-no-inline-policy-check</a> <span class="muted">49 packs · IAM</span></li>
     <li><a href="/rules/iam-user-group-membership-check/">iam-user-group-membership-check</a> <span class="muted">49 packs · IAM</span></li>
     <li><a href="/rules/alb-waf-enabled/">alb-waf-enabled</a> <span class="muted">48 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/elb-acm-certificate-required/">elb-acm-certificate-required</a> <span class="muted">48 packs · ElasticLoadBalancing</span></li>
-    <li><a href="/rules/iam-no-inline-policy-check/">iam-no-inline-policy-check</a> <span class="muted">48 packs · IAM</span></li>
     <li><a href="/rules/sns-encrypted-kms/">sns-encrypted-kms</a> <span class="muted">48 packs · SNS</span></li>
     <li><a href="/rules/api-gw-ssl-enabled/">api-gw-ssl-enabled</a> <span class="muted">47 packs · ApiGateway</span></li>
     <li><a href="/rules/dynamodb-in-backup-plan/">dynamodb-in-backup-plan</a> <span class="muted">47 packs · DynamoDB</span></li>
@@ -621,6 +674,7 @@
     <li><a href="/rules/rds-cluster-multi-az-enabled/">rds-cluster-multi-az-enabled</a> <span class="muted">44 packs · RDS</span></li>
     <li><a href="/rules/rds-multi-az-support/">rds-multi-az-support</a> <span class="muted">44 packs · RDS</span></li>
     <li><a href="/rules/ssm-document-not-public/">ssm-document-not-public</a> <span class="muted">44 packs · SSM</span></li>
+    <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted">43 packs · EC2</span></li>
     <li><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a> <span class="muted">42 packs · EC2</span></li>
     <li><a href="/rules/elasticsearch-logs-to-cloudwatch/">elasticsearch-logs-to-cloudwatch</a> <span class="muted">42 packs · Elasticsearch</span></li>
     <li><a href="/rules/elb-deletion-protection-enabled/">elb-deletion-protection-enabled</a> <span class="muted">42 packs · ElasticLoadBalancingV2</span></li>
@@ -629,7 +683,6 @@
     <li><a href="/rules/rds-in-backup-plan/">rds-in-backup-plan</a> <span class="muted">42 packs · RDS</span></li>
     <li><a href="/rules/rds-instance-deletion-protection-enabled/">rds-instance-deletion-protection-enabled</a> <span class="muted">42 packs · RDS</span></li>
     <li><a href="/rules/redshift-cluster-maintenancesettings-check/">redshift-cluster-maintenancesettings-check</a> <span class="muted">42 packs · Redshift</span></li>
-    <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted">42 packs · EC2</span></li>
     <li><a href="/rules/kms-cmk-not-scheduled-for-deletion/">kms-cmk-not-scheduled-for-deletion</a> <span class="muted">41 packs · KMS</span></li>
     <li><a href="/rules/no-unrestricted-route-to-igw/">no-unrestricted-route-to-igw</a> <span class="muted">41 packs · EC2</span></li>
     <li><a href="/rules/redshift-cluster-kms-enabled/">redshift-cluster-kms-enabled</a> <span class="muted">41 packs · Redshift</span></li>
@@ -653,10 +706,10 @@
     <li><a href="/rules/backup-plan-min-frequency-and-min-retention-check/">backup-plan-min-frequency-and-min-retention-check</a> <span class="muted">31 packs · Backup</span></li>
     <li><a href="/rules/secretsmanager-rotation-enabled-check/">secretsmanager-rotation-enabled-check</a> <span class="muted">31 packs · SecretsManager</span></li>
     <li><a href="/rules/codebuild-project-source-repo-url-check/">codebuild-project-source-repo-url-check</a> <span class="muted">30 packs · CodeBuild</span></li>
+    <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted">30 packs · EC2</span></li>
     <li><a href="/rules/rds-automatic-minor-version-upgrade-enabled/">rds-automatic-minor-version-upgrade-enabled</a> <span class="muted">30 packs · RDS</span></li>
     <li><a href="/rules/s3-bucket-policy-grantee-check/">s3-bucket-policy-grantee-check</a> <span class="muted">30 packs · S3</span></li>
     <li><a href="/rules/ec2-resources-protected-by-backup-plan/">ec2-resources-protected-by-backup-plan</a> <span class="muted">29 packs · EC2</span></li>
-    <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted">29 packs · EC2</span></li>
     <li><a href="/rules/aurora-resources-protected-by-backup-plan/">aurora-resources-protected-by-backup-plan</a> <span class="muted">28 packs · RDS</span></li>
     <li><a href="/rules/backup-recovery-point-encrypted/">backup-recovery-point-encrypted</a> <span class="muted">28 packs · Backup</span></li>
     <li><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a> <span class="muted">28 packs · EC2</span></li>
@@ -708,13 +761,13 @@
     <li><a href="/rules/eks-endpoint-no-public-access/">eks-endpoint-no-public-access</a> <span class="muted">8 packs · EKS</span></li>
     <li><a href="/rules/elbv2-multiple-az/">elbv2-multiple-az</a> <span class="muted">8 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/lambda-vpc-multi-az-check/">lambda-vpc-multi-az-check</a> <span class="muted">8 packs · Lambda</span></li>
+    <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted">8 packs · EC2</span></li>
     <li><a href="/rules/rds-instance-default-admin-check/">rds-instance-default-admin-check</a> <span class="muted">8 packs · RDS</span></li>
     <li><a href="/rules/s3-account-level-public-access-blocks/">s3-account-level-public-access-blocks</a> <span class="muted">8 packs · S3</span></li>
     <li><a href="/rules/s3-lifecycle-policy-check/">s3-lifecycle-policy-check</a> <span class="muted">8 packs · S3</span></li>
     <li><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a> <span class="muted">7 packs · EC2</span></li>
     <li><a href="/rules/ecr-private-lifecycle-policy-configured/">ecr-private-lifecycle-policy-configured</a> <span class="muted">7 packs · ECR</span></li>
     <li><a href="/rules/elb-predefined-security-policy-ssl-check/">elb-predefined-security-policy-ssl-check</a> <span class="muted">7 packs · ElasticLoadBalancing</span></li>
-    <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted">7 packs · EC2</span></li>
     <li><a href="/rules/netfw-policy-rule-group-associated/">netfw-policy-rule-group-associated</a> <span class="muted">7 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-stateless-rule-group-not-empty/">netfw-stateless-rule-group-not-empty</a> <span class="muted">7 packs · NetworkFirewall</span></li>
     <li><a href="/rules/redshift-default-admin-check/">redshift-default-admin-check</a> <span class="muted">7 packs · Redshift</span></li>
@@ -732,12 +785,15 @@
     <li><a href="/rules/ec2-token-hop-limit-check/">ec2-token-hop-limit-check</a> <span class="muted">5 packs · EC2</span></li>
     <li><a href="/rules/netfw-policy-default-action-fragment-packets/">netfw-policy-default-action-fragment-packets</a> <span class="muted">5 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-policy-default-action-full-packets/">netfw-policy-default-action-full-packets</a> <span class="muted">5 packs · NetworkFirewall</span></li>
+    <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a> <span class="muted">5 packs · S3</span></li>
     <li><a href="/rules/s3-resources-protected-by-backup-plan/">s3-resources-protected-by-backup-plan</a> <span class="muted">5 packs · S3</span></li>
     <li><a href="/rules/autoscaling-capacity-rebalancing/">autoscaling-capacity-rebalancing</a> <span class="muted">4 packs · AutoScaling</span></li>
     <li><a href="/rules/autoscaling-multiple-instance-types/">autoscaling-multiple-instance-types</a> <span class="muted">4 packs · AutoScaling</span></li>
     <li><a href="/rules/cloudfront-accesslogs-enabled/">cloudfront-accesslogs-enabled</a> <span class="muted">4 packs · CloudFront</span></li>
     <li><a href="/rules/cloudfront-viewer-policy-https/">cloudfront-viewer-policy-https</a> <span class="muted">4 packs · CloudFront</span></li>
     <li><a href="/rules/ecs-no-environment-secrets/">ecs-no-environment-secrets</a> <span class="muted">4 packs · ECS</span></li>
+    <li><a href="/rules/eks-cluster-logging-enabled/">eks-cluster-logging-enabled</a> <span class="muted">4 packs · EKS</span></li>
+    <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a> <span class="muted">4 packs · EMR</span></li>
     <li><a href="/rules/rds-cluster-iam-authentication-enabled/">rds-cluster-iam-authentication-enabled</a> <span class="muted">4 packs · RDS</span></li>
     <li><a href="/rules/redshift-default-db-name-check/">redshift-default-db-name-check</a> <span class="muted">4 packs · Redshift</span></li>
     <li><a href="/rules/sns-topic-message-delivery-notification-enabled/">sns-topic-message-delivery-notification-enabled</a> <span class="muted">4 packs · SNS</span></li>
@@ -758,7 +814,9 @@
     <li><a href="/rules/neptune-cluster-backup-retention-check/">neptune-cluster-backup-retention-check</a> <span class="muted">3 packs · RDS</span></li>
     <li><a href="/rules/neptune-cluster-encrypted/">neptune-cluster-encrypted</a> <span class="muted">3 packs · RDS</span></li>
     <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a> <span class="muted">3 packs · NetworkFirewall</span></li>
-    <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a> <span class="muted">3 packs · S3</span></li>
+    <li><a href="/rules/rds-mysql-instance-encrypted-in-transit/">rds-mysql-instance-encrypted-in-transit</a> <span class="muted">3 packs · RDS</span></li>
+    <li><a href="/rules/rds-postgres-instance-encrypted-in-transit/">rds-postgres-instance-encrypted-in-transit</a> <span class="muted">3 packs · RDS</span></li>
+    <li><a href="/rules/s3-access-point-in-vpc-only/">s3-access-point-in-vpc-only</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-blacklisted-actions-prohibited/">s3-bucket-blacklisted-actions-prohibited</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/s3-bucket-mfa-delete-enabled/">s3-bucket-mfa-delete-enabled</a> <span class="muted">3 packs · S3</span></li>
     <li><a href="/rules/step-functions-state-machine-logging-enabled/">step-functions-state-machine-logging-enabled</a> <span class="muted">3 packs · StepFunctions</span></li>
@@ -784,10 +842,8 @@
     <li><a href="/rules/dynamodb-table-encryption-enabled/">dynamodb-table-encryption-enabled</a> <span class="muted">2 packs · DynamoDB</span></li>
     <li><a href="/rules/ec2-client-vpn-not-authorize-all/">ec2-client-vpn-not-authorize-all</a> <span class="muted">2 packs · EC2</span></li>
     <li><a href="/rules/ec2-launch-template-imdsv2-check/">ec2-launch-template-imdsv2-check</a> <span class="muted">2 packs · EC2</span></li>
-    <li><a href="/rules/eks-cluster-logging-enabled/">eks-cluster-logging-enabled</a> <span class="muted">2 packs · EKS</span></li>
     <li><a href="/rules/eks-cluster-secrets-encrypted/">eks-cluster-secrets-encrypted</a> <span class="muted">2 packs · EKS</span></li>
     <li><a href="/rules/elastic-beanstalk-logs-to-cloudwatch/">elastic-beanstalk-logs-to-cloudwatch</a> <span class="muted">2 packs · ElasticBeanstalk</span></li>
-    <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a> <span class="muted">2 packs · EMR</span></li>
     <li><a href="/rules/guardduty-eks-protection-audit-enabled/">guardduty-eks-protection-audit-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
     <li><a href="/rules/guardduty-eks-protection-runtime-enabled/">guardduty-eks-protection-runtime-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
     <li><a href="/rules/guardduty-lambda-protection-enabled/">guardduty-lambda-protection-enabled</a> <span class="muted">2 packs · GuardDuty</span></li>
@@ -813,29 +869,26 @@
     <li><a href="/rules/ebs-resources-in-logically-air-gapped-vault-1985/">ebs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-resources-in-logically-air-gapped-vault-1985/">ec2-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/efs-resources-in-logically-air-gapped-vault-1985/">efs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · EFS</span></li>
-    <li><a href="/rules/rds-mysql-instance-encrypted-in-transit-1984/">rds-mysql-instance-encrypted-in-transit-1984</a> <span class="muted">1 packs · RDS</span></li>
-    <li><a href="/rules/rds-postgres-instance-encrypted-in-transit-1984/">rds-postgres-instance-encrypted-in-transit-1984</a> <span class="muted">1 packs · RDS</span></li>
     <li><a href="/rules/s3-bucket-cross-region-replication-enabled/">s3-bucket-cross-region-replication-enabled</a> <span class="muted">1 packs · S3</span></li>
     <li><a href="/rules/s3-resources-in-logically-air-gapped-vault-1985/">s3-resources-in-logically-air-gapped-vault-1985</a> <span class="muted">1 packs · S3</span></li>
     <li><a href="/rules/sire-ia-ra-vpc-sg-port-restriction-check/">sire-ia-ra-vpc-sg-port-restriction-check</a> <span class="muted">1 packs · EC2</span></li>
-    <li><a href="/rules/sire-ia-s3-s3-access-point-in-vpc-only/">sire-ia-s3-s3-access-point-in-vpc-only</a> <span class="muted">1 packs · S3</span></li>
     <li><a href="/rules/waf-classic-logging-enabled/">waf-classic-logging-enabled</a> <span class="muted">1 packs · WAF</span></li>
     <li><a href="/rules/waf-global-rule-not-empty/">waf-global-rule-not-empty</a> <span class="muted">1 packs · WAF</span></li>
     <li><a href="/rules/waf-global-rulegroup-not-empty/">waf-global-rulegroup-not-empty</a> <span class="muted">1 packs · WAF</span></li>
     <li><a href="/rules/waf-global-webacl-not-empty/">waf-global-webacl-not-empty</a> <span class="muted">1 packs · WAF</span></li>
 </ul>
-<h3 id="trigger-periodic">periodic (158)</h3>
+<h3 id="trigger-periodic">periodic (211)</h3>
 <ul class="columns-2">
-    <li><a href="/rules/cloud-trail-cloud-watch-logs-enabled/">cloud-trail-cloud-watch-logs-enabled</a> <span class="muted">67 packs · CloudTrail</span></li>
+    <li><a href="/rules/cloud-trail-cloud-watch-logs-enabled/">cloud-trail-cloud-watch-logs-enabled</a> <span class="muted">68 packs · CloudTrail</span></li>
     <li><a href="/rules/iam-password-policy/">iam-password-policy</a> <span class="muted">64 packs · IAM</span></li>
     <li><a href="/rules/iam-root-access-key-check/">iam-root-access-key-check</a> <span class="muted">64 packs · IAM</span></li>
     <li><a href="/rules/s3-account-level-public-access-blocks-periodic/">s3-account-level-public-access-blocks-periodic</a> <span class="muted">64 packs · S3</span></li>
     <li><a href="/rules/ec2-ebs-encryption-by-default/">ec2-ebs-encryption-by-default</a> <span class="muted">62 packs · EC2</span></li>
     <li><a href="/rules/mfa-enabled-for-iam-console-access/">mfa-enabled-for-iam-console-access</a> <span class="muted">61 packs · IAM</span></li>
+    <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted">59 packs · CloudTrail</span></li>
     <li><a href="/rules/iam-user-unused-credentials-check/">iam-user-unused-credentials-check</a> <span class="muted">59 packs · IAM</span></li>
     <li><a href="/rules/multi-region-cloudtrail-enabled/">multi-region-cloudtrail-enabled</a> <span class="muted">59 packs · CloudTrail</span></li>
     <li><a href="/rules/securityhub-enabled/">securityhub-enabled</a> <span class="muted">59 packs · SecurityHub</span></li>
-    <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted">58 packs · CloudTrail</span></li>
     <li><a href="/rules/cloudtrail-enabled/">cloudtrail-enabled</a> <span class="muted">58 packs · CloudTrail</span></li>
     <li><a href="/rules/cloudtrail-s3-dataevents-enabled/">cloudtrail-s3-dataevents-enabled</a> <span class="muted">57 packs · CloudTrail</span></li>
     <li><a href="/rules/guardduty-enabled-centralized/">guardduty-enabled-centralized</a> <span class="muted">57 packs · GuardDuty</span></li>
@@ -871,6 +924,7 @@
     <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a> <span class="muted">4 packs · ApiGatewayV2</span></li>
     <li><a href="/rules/service-vpc-endpoint-enabled/">service-vpc-endpoint-enabled</a> <span class="muted">4 packs · EC2</span></li>
     <li><a href="/rules/athena-workgroup-encrypted-at-rest/">athena-workgroup-encrypted-at-rest</a> <span class="muted">3 packs · Athena</span></li>
+    <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a> <span class="muted">3 packs · ECS</span></li>
     <li><a href="/rules/macie-auto-sensitive-data-discovery-check/">macie-auto-sensitive-data-discovery-check</a> <span class="muted">3 packs · Macie</span></li>
     <li><a href="/rules/macie-status-check/">macie-status-check</a> <span class="muted">3 packs · Macie</span></li>
     <li><a href="/rules/neptune-cluster-cloudwatch-log-export-enabled/">neptune-cluster-cloudwatch-log-export-enabled</a> <span class="muted">3 packs · Neptune</span></li>
@@ -881,8 +935,11 @@
     <li><a href="/rules/api-gw-rest-api-tagged/">api-gw-rest-api-tagged</a> <span class="muted">2 packs · ApiGateway</span></li>
     <li><a href="/rules/api-gw-stage-tagged/">api-gw-stage-tagged</a> <span class="muted">2 packs · ApiGateway</span></li>
     <li><a href="/rules/api-gwv2-authorization-type-configured/">api-gwv2-authorization-type-configured</a> <span class="muted">2 packs · ApiGatewayV2</span></li>
+    <li><a href="/rules/aurora-global-database-encryption-at-rest/">aurora-global-database-encryption-at-rest</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/ec2-instance-launched-with-allowed-ami/">ec2-instance-launched-with-allowed-ami</a> <span class="muted">2 packs · EC2</span></li>
-    <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a> <span class="muted">2 packs · ECS</span></li>
+    <li><a href="/rules/ecs-task-definition-network-mode-not-host/">ecs-task-definition-network-mode-not-host</a> <span class="muted">2 packs · ECS</span></li>
+    <li><a href="/rules/ecs-task-definition-windows-user-non-admin/">ecs-task-definition-windows-user-non-admin</a> <span class="muted">2 packs · ECS</span></li>
+    <li><a href="/rules/efs-mount-target-public-accessible/">efs-mount-target-public-accessible</a> <span class="muted">2 packs · EFS</span></li>
     <li><a href="/rules/inspector-ec2-scan-enabled/">inspector-ec2-scan-enabled</a> <span class="muted">2 packs · Inspector</span></li>
     <li><a href="/rules/inspector-ecr-scan-enabled/">inspector-ecr-scan-enabled</a> <span class="muted">2 packs · Inspector</span></li>
     <li><a href="/rules/inspector-lambda-standard-scan-enabled/">inspector-lambda-standard-scan-enabled</a> <span class="muted">2 packs · Inspector</span></li>
@@ -890,9 +947,16 @@
     <li><a href="/rules/opensearch-update-check/">opensearch-update-check</a> <span class="muted">2 packs · OpenSearch</span></li>
     <li><a href="/rules/opensearchserverless-collection-standbyreplicas-enabled/">opensearchserverless-collection-standbyreplicas-enabled</a> <span class="muted">2 packs · OpenSearch</span></li>
     <li><a href="/rules/rds-cluster-encrypted-at-rest/">rds-cluster-encrypted-at-rest</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-instance-subnet-igw-check/">rds-instance-subnet-igw-check</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/rds-last-backup-recovery-point-created/">rds-last-backup-recovery-point-created</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-mariadb-instance-encrypted-in-transit/">rds-mariadb-instance-encrypted-in-transit</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-proxy-tls-encryption/">rds-proxy-tls-encryption</a> <span class="muted">2 packs · RDS</span></li>
+    <li><a href="/rules/rds-sqlserver-encrypted-in-transit/">rds-sqlserver-encrypted-in-transit</a> <span class="muted">2 packs · RDS</span></li>
     <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/alb-tagged/">alb-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
+    <li><a href="/rules/apigateway-domain-name-tls-check/">apigateway-domain-name-tls-check</a> <span class="muted">1 packs · Other</span></li>
+    <li><a href="/rules/apigateway-stage-access-logs-enabled/">apigateway-stage-access-logs-enabled</a> <span class="muted">1 packs · Other</span></li>
+    <li><a href="/rules/apigatewayv2-integration-private-https-enabled/">apigatewayv2-integration-private-https-enabled</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/approved-amis-by-tag/">approved-amis-by-tag</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/athena-data-catalog-description/">athena-data-catalog-description</a> <span class="muted">1 packs · Athena</span></li>
     <li><a href="/rules/athena-prepared-statement-description/">athena-prepared-statement-description</a> <span class="muted">1 packs · Athena</span></li>
@@ -902,7 +966,13 @@
     <li><a href="/rules/athena-workgroup-logging-enabled/">athena-workgroup-logging-enabled</a> <span class="muted">1 packs · Athena</span></li>
     <li><a href="/rules/autoscaling-launch-template/">autoscaling-launch-template</a> <span class="muted">1 packs · AutoScaling</span></li>
     <li><a href="/rules/bedrock-agentcore-memory-encryption-enabled/">bedrock-agentcore-memory-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrock-agentcore-memory-event-expiry-duration/">bedrock-agentcore-memory-event-expiry-duration</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrock-data-source-encryption-enabled/">bedrock-data-source-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-browsercustom-network-mode-not-public/">bedrockagentcore-browsercustom-network-mode-not-public</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-browsercustom-recording-enabled/">bedrockagentcore-browsercustom-recording-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-codeinterpreter-networkmode-check/">bedrockagentcore-codeinterpreter-networkmode-check</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/bedrockagentcore-gateway-authorizer-enabled/">bedrockagentcore-gateway-authorizer-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
+    <li><a href="/rules/bedrockagentcore-gateway-encryption-enabled/">bedrockagentcore-gateway-encryption-enabled</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/bedrockagentcore-runtime-private-network-required/">bedrockagentcore-runtime-private-network-required</a> <span class="muted">1 packs · Bedrock</span></li>
     <li><a href="/rules/cloudtrail-all-read-s3-data-event-check/">cloudtrail-all-read-s3-data-event-check</a> <span class="muted">1 packs · CloudTrail</span></li>
     <li><a href="/rules/cloudtrail-all-write-s3-data-event-check/">cloudtrail-all-write-s3-data-event-check</a> <span class="muted">1 packs · CloudTrail</span></li>
@@ -922,6 +992,7 @@
     <li><a href="/rules/desired-instance-type/">desired-instance-type</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/dynamodb-last-backup-recovery-point-created/">dynamodb-last-backup-recovery-point-created</a> <span class="muted">1 packs · DynamoDB</span></li>
     <li><a href="/rules/dynamodb-table-deletion-protection-enabled/">dynamodb-table-deletion-protection-enabled</a> <span class="muted">1 packs · DynamoDB</span></li>
+    <li><a href="/rules/ebs-snapshot-block-public-access/">ebs-snapshot-block-public-access</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a> <span class="muted">1 packs · EC2</span></li>
@@ -934,7 +1005,13 @@
     <li><a href="/rules/ec2-transit-gateway-auto-vpc-attach-disabled/">ec2-transit-gateway-auto-vpc-attach-disabled</a> <span class="muted">1 packs · EC2</span></li>
     <li><a href="/rules/ecr-repository-cmk-encryption-enabled/">ecr-repository-cmk-encryption-enabled</a> <span class="muted">1 packs · ECR</span></li>
     <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a> <span class="muted">1 packs · ECR</span></li>
+    <li><a href="/rules/ecs-awsvpc-networking-enabled/">ecs-awsvpc-networking-enabled</a> <span class="muted">1 packs · ECS</span></li>
+    <li><a href="/rules/ecs-task-definition-efs-encryption-enabled/">ecs-task-definition-efs-encryption-enabled</a> <span class="muted">1 packs · ECS</span></li>
+    <li><a href="/rules/efs-automatic-backups-enabled/">efs-automatic-backups-enabled</a> <span class="muted">1 packs · EFS</span></li>
     <li><a href="/rules/elbv2-listener-encryption-in-transit/">elbv2-listener-encryption-in-transit</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
+    <li><a href="/rules/emr-security-configuration-encryption-rest/">emr-security-configuration-encryption-rest</a> <span class="muted">1 packs · EMR</span></li>
+    <li><a href="/rules/emr-security-configuration-encryption-transit/">emr-security-configuration-encryption-transit</a> <span class="muted">1 packs · EMR</span></li>
+    <li><a href="/rules/event-data-store-cmk-encryption-enabled/">event-data-store-cmk-encryption-enabled</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/frauddetector-entity-type-tagged/">frauddetector-entity-type-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
     <li><a href="/rules/frauddetector-label-tagged/">frauddetector-label-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
     <li><a href="/rules/frauddetector-outcome-tagged/">frauddetector-outcome-tagged</a> <span class="muted">1 packs · FraudDetector</span></li>
@@ -949,14 +1026,18 @@
     <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a> <span class="muted">1 packs · GuardDuty</span></li>
     <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a> <span class="muted">1 packs · IAM</span></li>
     <li><a href="/rules/iam-policy-description/">iam-policy-description</a> <span class="muted">1 packs · IAM</span></li>
+    <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a> <span class="muted">1 packs · IAM</span></li>
     <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a> <span class="muted">1 packs · Inspector</span></li>
     <li><a href="/rules/kendra-index-tagged/">kendra-index-tagged</a> <span class="muted">1 packs · Kendra</span></li>
     <li><a href="/rules/lambda-function-application-log-level-check/">lambda-function-application-log-level-check</a> <span class="muted">1 packs · Lambda</span></li>
     <li><a href="/rules/lambda-function-log-format-json/">lambda-function-log-format-json</a> <span class="muted">1 packs · Lambda</span></li>
     <li><a href="/rules/lambda-function-system-log-level-check/">lambda-function-system-log-level-check</a> <span class="muted">1 packs · Lambda</span></li>
+    <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a> <span class="muted">1 packs · Lambda</span></li>
+    <li><a href="/rules/mariadb-publish-logs-to-cloudwatch-logs/">mariadb-publish-logs-to-cloudwatch-logs</a> <span class="muted">1 packs · Other</span></li>
     <li><a href="/rules/neptune-cluster-copy-tags-to-snapshot-enabled/">neptune-cluster-copy-tags-to-snapshot-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/neptune-cluster-deletion-protection-enabled/">neptune-cluster-deletion-protection-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/neptune-cluster-multi-az-enabled/">neptune-cluster-multi-az-enabled</a> <span class="muted">1 packs · Neptune</span></li>
+    <li><a href="/rules/neptune-cluster-snapshot-iam-database-auth-enabled/">neptune-cluster-snapshot-iam-database-auth-enabled</a> <span class="muted">1 packs · Neptune</span></li>
     <li><a href="/rules/netfw-deletion-protection-enabled/">netfw-deletion-protection-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-multi-az-enabled/">netfw-multi-az-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
     <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a> <span class="muted">1 packs · NetworkFirewall</span></li>
@@ -964,9 +1045,18 @@
     <li><a href="/rules/nlb-listener-tagged/">nlb-listener-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/nlb-logging-enabled/">nlb-logging-enabled</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
     <li><a href="/rules/nlb-tagged/">nlb-tagged</a> <span class="muted">1 packs · ElasticLoadBalancingV2</span></li>
+    <li><a href="/rules/rds-aurora-mysql-audit-logging-enabled/">rds-aurora-mysql-audit-logging-enabled</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-aurora-postgresql-logs-to-cloudwatch/">rds-aurora-postgresql-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-cluster-auto-minor-version-upgrade-enable/">rds-cluster-auto-minor-version-upgrade-enable</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-cluster-backup-retention-check/">rds-cluster-backup-retention-check</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-postgresql-logs-to-cloudwatch/">rds-postgresql-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
+    <li><a href="/rules/rds-sql-server-logs-to-cloudwatch/">rds-sql-server-logs-to-cloudwatch</a> <span class="muted">1 packs · RDS</span></li>
     <li><a href="/rules/sagemaker-app-image-config-tagged/">sagemaker-app-image-config-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-data-quality-job-encrypt-in-transit/">sagemaker-data-quality-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-data-quality-job-isolation/">sagemaker-data-quality-job-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-endpoint-config-kms-key-required/">sagemaker-endpoint-config-kms-key-required</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-endpoint-config-prod-instance-count/">sagemaker-endpoint-config-prod-instance-count</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-featuregroup-description/">sagemaker-featuregroup-description</a> <span class="muted">1 packs · SageMaker</span></li>
@@ -974,20 +1064,36 @@
     <li><a href="/rules/sagemaker-featuregroup-online-store-encryption/">sagemaker-featuregroup-online-store-encryption</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-image-description/">sagemaker-image-description</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-image-tagged/">sagemaker-image-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inf-experiment-data-storage-kms-encrypted/">sagemaker-inf-experiment-data-storage-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inf-experiment-instance-storage-kms-encrypted/">sagemaker-inf-experiment-instance-storage-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-inferenceexperiment-tagged/">sagemaker-inferenceexperiment-tagged</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-bias-job-encrypt-in-transit/">sagemaker-model-bias-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-bias-job-isolation/">sagemaker-model-bias-job-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-explainability-job-encrypt-in-transit/">sagemaker-model-explainability-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-explainability-job-network-isolation/">sagemaker-model-explainability-job-network-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-multicontainer-private-registry/">sagemaker-model-multicontainer-private-registry</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-model-private-registry-required/">sagemaker-model-private-registry-required</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-quality-job-definition-isolation/">sagemaker-model-quality-job-definition-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-model-quality-job-encrypt-in-transit/">sagemaker-model-quality-job-encrypt-in-transit</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-monitoring-schedule-isolation/">sagemaker-monitoring-schedule-isolation</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-monitoring-schedule-traffic-encryption/">sagemaker-monitoring-schedule-traffic-encryption</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-inside-vpc/">sagemaker-notebook-instance-inside-vpc</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-platform-version/">sagemaker-notebook-instance-platform-version</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/sagemaker-notebook-instance-root-access-check/">sagemaker-notebook-instance-root-access-check</a> <span class="muted">1 packs · SageMaker</span></li>
+    <li><a href="/rules/sagemaker-notebook-instance-storage-vol-kms-encrypted/">sagemaker-notebook-instance-storage-vol-kms-encrypted</a> <span class="muted">1 packs · SageMaker</span></li>
     <li><a href="/rules/shield-drt-access/">shield-drt-access</a> <span class="muted">1 packs · Shield</span></li>
+    <li><a href="/rules/sns-topic-no-public-access/">sns-topic-no-public-access</a> <span class="muted">1 packs · SNS</span></li>
     <li><a href="/rules/sqs-queue-dlq-check/">sqs-queue-dlq-check</a> <span class="muted">1 packs · SQS</span></li>
+    <li><a href="/rules/sqs-queue-no-public-access/">sqs-queue-no-public-access</a> <span class="muted">1 packs · SQS</span></li>
+    <li><a href="/rules/sqs-queue-policy-full-access-check/">sqs-queue-policy-full-access-check</a> <span class="muted">1 packs · SQS</span></li>
     <li><a href="/rules/virtualmachine-resources-protected-by-backup-plan/">virtualmachine-resources-protected-by-backup-plan</a> <span class="muted">1 packs · EC2</span></li>
+    <li><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a> <span class="muted">1 packs · EC2</span></li>
 </ul>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

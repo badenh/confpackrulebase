@@ -45,7 +45,7 @@
 <section class="meta">
   <dl>
     <dt>Type</dt><dd><a href="/managed/">Managed</a></dd>
-    <dt>Rules</dt><dd>251 (107 known in sample corpus)</dd>
+    <dt>Rules</dt><dd>251 (124 known in sample corpus)</dd>
     <dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/managed-cpack-cmmc-level-2.html" rel="noopener">https://docs.aws.amazon.com/config/latest/developerguide/managed-cpack-cmmc-level-2.html</a></dd>
   </dl>
 </section>
@@ -72,9 +72,9 @@
     <tbody>
       <tr>
         <td><a href="/packs/security-and-governance-best-practices-for-ai-ml-supporting-infrastructure/">Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure</a></td>
-        <td>0.133</td>
-        <td>38</td>
-        <td>285</td>
+        <td>0.151</td>
+        <td>44</td>
+        <td>291</td>
       </tr>
       <tr>
         <td><a href="/packs/operational-best-practices-for-abs-ccigv2-material/">Operational-Best-Practices-for-ABS-CCIGv2-Material</a></td>
@@ -143,8 +143,8 @@
         <li><a href="/rules/encrypted-volumes/">encrypted-volumes</a> <span class="muted mono">ENCRYPTED_VOLUMES</span></li>
         <li><a href="/rules/s3-bucket-ssl-requests-only/">s3-bucket-ssl-requests-only</a> <span class="muted mono">S3_BUCKET_SSL_REQUESTS_ONLY</span></li>
         <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a> <span class="muted mono">S3_BUCKET_VERSIONING_ENABLED</span></li>
-        <li><a href="/rules/iam-user-unused-credentials-check/">iam-user-unused-credentials-check</a> <span class="muted mono">IAM_USER_UNUSED_CREDENTIALS_CHECK</span></li>
         <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted mono">CLOUD_TRAIL_ENCRYPTION_ENABLED</span></li>
+        <li><a href="/rules/iam-user-unused-credentials-check/">iam-user-unused-credentials-check</a> <span class="muted mono">IAM_USER_UNUSED_CREDENTIALS_CHECK</span></li>
         <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a> <span class="muted mono">EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK</span></li>
         <li><a href="/rules/api-gw-execution-logging-enabled/">api-gw-execution-logging-enabled</a> <span class="muted mono">API_GW_EXECUTION_LOGGING_ENABLED</span></li>
         <li><a href="/rules/guardduty-enabled-centralized/">guardduty-enabled-centralized</a> <span class="muted mono">GUARDDUTY_ENABLED_CENTRALIZED</span></li>
@@ -168,8 +168,8 @@
         <li><a href="/rules/no-unrestricted-route-to-igw/">no-unrestricted-route-to-igw</a> <span class="muted mono">NO_UNRESTRICTED_ROUTE_TO_IGW</span></li>
         <li><a href="/rules/cloudwatch-alarm-action-check/">cloudwatch-alarm-action-check</a> <span class="muted mono">CLOUDWATCH_ALARM_ACTION_CHECK</span></li>
         <li><a href="/rules/vpc-vpn-2-tunnels-up/">vpc-vpn-2-tunnels-up</a> <span class="muted mono">VPC_VPN_2_TUNNELS_UP</span></li>
-        <li><a href="/rules/cloudtrail-security-trail-enabled/">cloudtrail-security-trail-enabled</a> <span class="muted mono">CLOUDTRAIL_SECURITY_TRAIL_ENABLED</span></li>
         <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted mono">INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY</span></li>
+        <li><a href="/rules/cloudtrail-security-trail-enabled/">cloudtrail-security-trail-enabled</a> <span class="muted mono">CLOUDTRAIL_SECURITY_TRAIL_ENABLED</span></li>
         <li><a href="/rules/vpc-network-acl-unused-check/">vpc-network-acl-unused-check</a> <span class="muted mono">VPC_NETWORK_ACL_UNUSED_CHECK</span></li>
         <li><a href="/rules/s3-event-notifications-enabled/">s3-event-notifications-enabled</a> <span class="muted mono">S3_EVENT_NOTIFICATIONS_ENABLED</span></li>
         <li><a href="/rules/ec2-security-group-attached-to-eni-periodic/">ec2-security-group-attached-to-eni-periodic</a> <span class="muted mono">EC2_SECURITY_GROUP_ATTACHED_TO_ENI_PERIODIC</span></li>
@@ -180,6 +180,8 @@
         <li><a href="/rules/athena-workgroup-encrypted-at-rest/">athena-workgroup-encrypted-at-rest</a> <span class="muted mono">ATHENA_WORKGROUP_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/neptune-cluster-encrypted/">neptune-cluster-encrypted</a> <span class="muted mono">NEPTUNE_CLUSTER_ENCRYPTED</span></li>
         <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a> <span class="muted mono">NETFW_LOGGING_ENABLED</span></li>
+        <li><a href="/rules/rds-mysql-instance-encrypted-in-transit/">rds-mysql-instance-encrypted-in-transit</a> <span class="muted mono">RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
+        <li><a href="/rules/rds-postgres-instance-encrypted-in-transit/">rds-postgres-instance-encrypted-in-transit</a> <span class="muted mono">RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
         <li><a href="/rules/wafv2-rulegroup-logging-enabled/">wafv2-rulegroup-logging-enabled</a> <span class="muted mono">WAFV2_RULEGROUP_LOGGING_ENABLED</span></li>
         <li><a href="/rules/api-gw-rest-api-tagged/">api-gw-rest-api-tagged</a> <span class="muted mono">API_GW_REST_API_TAGGED</span></li>
         <li><a href="/rules/api-gw-stage-tagged/">api-gw-stage-tagged</a> <span class="muted mono">API_GW_STAGE_TAGGED</span></li>
@@ -190,6 +192,8 @@
         <li><a href="/rules/dms-redis-tls-enabled/">dms-redis-tls-enabled</a> <span class="muted mono">DMS_REDIS_TLS_ENABLED</span></li>
         <li><a href="/rules/ec2-instance-launched-with-allowed-ami/">ec2-instance-launched-with-allowed-ami</a> <span class="muted mono">EC2_INSTANCE_LAUNCHED_WITH_ALLOWED_AMI</span></li>
         <li><a href="/rules/ec2-launch-template-imdsv2-check/">ec2-launch-template-imdsv2-check</a> <span class="muted mono">EC2_LAUNCH_TEMPLATE_IMDSV2_CHECK</span></li>
+        <li><a href="/rules/ecs-task-definition-network-mode-not-host/">ecs-task-definition-network-mode-not-host</a> <span class="muted mono">ECS_TASK_DEFINITION_NETWORK_MODE_NOT_HOST</span></li>
+        <li><a href="/rules/efs-mount-target-public-accessible/">efs-mount-target-public-accessible</a> <span class="muted mono">EFS_MOUNT_TARGET_PUBLIC_ACCESSIBLE</span></li>
         <li><a href="/rules/eks-cluster-secrets-encrypted/">eks-cluster-secrets-encrypted</a> <span class="muted mono">EKS_CLUSTER_SECRETS_ENCRYPTED</span></li>
         <li><a href="/rules/elastic-beanstalk-logs-to-cloudwatch/">elastic-beanstalk-logs-to-cloudwatch</a> <span class="muted mono">ELASTIC_BEANSTALK_LOGS_TO_CLOUDWATCH</span></li>
         <li><a href="/rules/guardduty-eks-protection-audit-enabled/">guardduty-eks-protection-audit-enabled</a> <span class="muted mono">GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED</span></li>
@@ -201,6 +205,10 @@
         <li><a href="/rules/inspector-ecr-scan-enabled/">inspector-ecr-scan-enabled</a> <span class="muted mono">INSPECTOR_ECR_SCAN_ENABLED</span></li>
         <li><a href="/rules/inspector-lambda-standard-scan-enabled/">inspector-lambda-standard-scan-enabled</a> <span class="muted mono">INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED</span></li>
         <li><a href="/rules/mq-cloudwatch-audit-log-enabled/">mq-cloudwatch-audit-log-enabled</a> <span class="muted mono">MQ_CLOUDWATCH_AUDIT_LOG_ENABLED</span></li>
+        <li><a href="/rules/rds-instance-subnet-igw-check/">rds-instance-subnet-igw-check</a> <span class="muted mono">RDS_INSTANCE_SUBNET_IGW_CHECK</span></li>
+        <li><a href="/rules/rds-mariadb-instance-encrypted-in-transit/">rds-mariadb-instance-encrypted-in-transit</a> <span class="muted mono">RDS_MARIADB_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
+        <li><a href="/rules/rds-proxy-tls-encryption/">rds-proxy-tls-encryption</a> <span class="muted mono">RDS_PROXY_TLS_ENCRYPTION</span></li>
+        <li><a href="/rules/rds-sqlserver-encrypted-in-transit/">rds-sqlserver-encrypted-in-transit</a> <span class="muted mono">RDS_SQLSERVER_ENCRYPTED_IN_TRANSIT</span></li>
         <li><a href="/rules/service-catalog-shared-within-organization/">service-catalog-shared-within-organization</a> <span class="muted mono">SERVICE_CATALOG_SHARED_WITHIN_ORGANIZATION</span></li>
         <li><a href="/rules/transfer-family-server-no-ftp/">transfer-family-server-no-ftp</a> <span class="muted mono">TRANSFER_FAMILY_SERVER_NO_FTP</span></li>
         <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a> <span class="muted mono">ALB_LISTENER_TAGGED</span></li>
@@ -224,25 +232,34 @@
         <li><a href="/rules/ec2-fleet-tagged/">ec2-fleet-tagged</a> <span class="muted mono">EC2_FLEET_TAGGED</span></li>
         <li><a href="/rules/ec2-spot-fleet-request-ct-encryption-at-rest/">ec2-spot-fleet-request-ct-encryption-at-rest</a> <span class="muted mono">EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST</span></li>
         <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a> <span class="muted mono">ECR_REPOSITORY_TAGGED</span></li>
+        <li><a href="/rules/ecs-awsvpc-networking-enabled/">ecs-awsvpc-networking-enabled</a> <span class="muted mono">ECS_AWSVPC_NETWORKING_ENABLED</span></li>
         <li><a href="/rules/elbv2-listener-encryption-in-transit/">elbv2-listener-encryption-in-transit</a> <span class="muted mono">ELBV2_LISTENER_ENCRYPTION_IN_TRANSIT</span></li>
+        <li><a href="/rules/emr-security-configuration-encryption-rest/">emr-security-configuration-encryption-rest</a> <span class="muted mono">EMR_SECURITY_CONFIGURATION_ENCRYPTION_REST</span></li>
+        <li><a href="/rules/emr-security-configuration-encryption-transit/">emr-security-configuration-encryption-transit</a> <span class="muted mono">EMR_SECURITY_CONFIGURATION_ENCRYPTION_TRANSIT</span></li>
         <li><a href="/rules/glue-job-logging-enabled/">glue-job-logging-enabled</a> <span class="muted mono">GLUE_JOB_LOGGING_ENABLED</span></li>
         <li><a href="/rules/glue-ml-transform-encrypted-at-rest/">glue-ml-transform-encrypted-at-rest</a> <span class="muted mono">GLUE_ML_TRANSFORM_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/guardduty-ec2-protection-runtime-enabled/">guardduty-ec2-protection-runtime-enabled</a> <span class="muted mono">GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED</span></li>
         <li><a href="/rules/guardduty-ecs-protection-runtime-enabled/">guardduty-ecs-protection-runtime-enabled</a> <span class="muted mono">GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED</span></li>
         <li><a href="/rules/guardduty-malware-protection-enabled/">guardduty-malware-protection-enabled</a> <span class="muted mono">GUARDDUTY_MALWARE_PROTECTION_ENABLED</span></li>
         <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a> <span class="muted mono">GUARDDUTY_RDS_PROTECTION_ENABLED</span></li>
+        <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a> <span class="muted mono">IAM_SERVER_CERTIFICATE_EXPIRATION_CHECK</span></li>
         <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a> <span class="muted mono">INSPECTOR_LAMBDA_CODE_SCAN_ENABLED</span></li>
+        <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a> <span class="muted mono">LAMBDA_FUNCTION_XRAY_ENABLED</span></li>
         <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a> <span class="muted mono">NETFW_SUBNET_CHANGE_PROTECTION_ENABLED</span></li>
         <li><a href="/rules/nlb-listener-tagged/">nlb-listener-tagged</a> <span class="muted mono">NLB_LISTENER_TAGGED</span></li>
         <li><a href="/rules/nlb-logging-enabled/">nlb-logging-enabled</a> <span class="muted mono">NLB_LOGGING_ENABLED</span></li>
         <li><a href="/rules/nlb-tagged/">nlb-tagged</a> <span class="muted mono">NLB_TAGGED</span></li>
-        <li><a href="/rules/rds-mysql-instance-encrypted-in-transit-1984/">rds-mysql-instance-encrypted-in-transit-1984</a> <span class="muted mono">RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
-        <li><a href="/rules/rds-postgres-instance-encrypted-in-transit-1984/">rds-postgres-instance-encrypted-in-transit-1984</a> <span class="muted mono">RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
+        <li><a href="/rules/rds-aurora-postgresql-logs-to-cloudwatch/">rds-aurora-postgresql-logs-to-cloudwatch</a> <span class="muted mono">RDS_AURORA_POSTGRESQL_LOGS_TO_CLOUDWATCH</span></li>
+        <li><a href="/rules/rds-postgresql-logs-to-cloudwatch/">rds-postgresql-logs-to-cloudwatch</a> <span class="muted mono">RDS_POSTGRESQL_LOGS_TO_CLOUDWATCH</span></li>
+        <li><a href="/rules/rds-sql-server-logs-to-cloudwatch/">rds-sql-server-logs-to-cloudwatch</a> <span class="muted mono">RDS_SQL_SERVER_LOGS_TO_CLOUDWATCH</span></li>
         <li><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a> <span class="muted mono">SAGEMAKER_DOMAIN_IN_VPC</span></li>
         <li><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a> <span class="muted mono">SAGEMAKER_DOMAIN_TAGGED</span></li>
         <li><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a> <span class="muted mono">SAGEMAKER_FEATURE_GROUP_TAGGED</span></li>
         <li><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a> <span class="muted mono">SAGEMAKER_MODEL_IN_VPC</span></li>
         <li><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a> <span class="muted mono">SAGEMAKER_MODEL_ISOLATION_ENABLED</span></li>
+        <li><a href="/rules/sns-topic-no-public-access/">sns-topic-no-public-access</a> <span class="muted mono">SNS_TOPIC_NO_PUBLIC_ACCESS</span></li>
+        <li><a href="/rules/sqs-queue-no-public-access/">sqs-queue-no-public-access</a> <span class="muted mono">SQS_QUEUE_NO_PUBLIC_ACCESS</span></li>
+        <li><a href="/rules/sqs-queue-policy-full-access-check/">sqs-queue-policy-full-access-check</a> <span class="muted mono">SQS_QUEUE_POLICY_FULL_ACCESS_CHECK</span></li>
         <li><a href="/rules/sire-ia-ra-vpc-sg-port-restriction-check/">sire-ia-ra-vpc-sg-port-restriction-check</a> <span class="muted mono">VPC_SG_PORT_RESTRICTION_CHECK</span></li>
         <li class="muted"><span class="mono">ALB_INTERNAL_SCHEME_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">AMPLIFY_APP_BRANCH_AUTO_DELETION_ENABLED</span> <span class="badge">not in samples</span></li>
@@ -299,19 +316,14 @@
         <li class="muted"><span class="mono">EC2_TRANSIT_GATEWAY_MULTICAST_DOMAIN_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EC2_VPN_CONNECTION_LOGGING_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EC2_VPN_CONNECTION_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">ECS_AWSVPC_NETWORKING_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">ECS_CAPACITY_PROVIDER_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">ECS_TASK_DEFINITION_NETWORK_MODE_NOT_HOST</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EFS_FILESYSTEM_CT_ENCRYPTED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EFS_FILE_SYSTEM_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">EFS_MOUNT_TARGET_PUBLIC_ACCESSIBLE</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EKS_ADDON_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EKS_CLUSTER_LOG_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">ELASTICACHE_RBAC_AUTH_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">ELB_INTERNAL_SCHEME_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">ELB_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">EMR_SECURITY_CONFIGURATION_ENCRYPTION_REST</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">EMR_SECURITY_CONFIGURATION_ENCRYPTION_TRANSIT</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EVIDENTLY_LAUNCH_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EVIDENTLY_PROJECT_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">EVIDENTLY_SEGMENT_TAGGED</span> <span class="badge">not in samples</span></li>
@@ -325,7 +337,6 @@
         <li class="muted"><span class="mono">IAM_OIDC_PROVIDER_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">IAM_POLICY_BLACKLISTED_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">IAM_SAML_PROVIDER_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">IAM_SERVER_CERTIFICATE_EXPIRATION_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">IAM_SERVER_CERTIFICATE_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">RESTRICTED_SSH</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">IOTDEVICEDEFENDER_CUSTOM_METRIC_TAGGED</span> <span class="badge">not in samples</span></li>
@@ -341,7 +352,6 @@
         <li class="muted"><span class="mono">KINESIS_FIREHOSE_DELIVERY_STREAM_ENCRYPTED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">KMS_KEY_POLICY_NO_PUBLIC_ACCESS</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">KMS_KEY_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">LAMBDA_FUNCTION_XRAY_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">LIGHTSAIL_BUCKET_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">LIGHTSAIL_CERTIFICATE_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">LIGHTSAIL_DISK_TAGGED</span> <span class="badge">not in samples</span></li>
@@ -355,15 +365,8 @@
         <li class="muted"><span class="mono">MSK_UNRESTRICTED_ACCESS_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">MULTI_REGION_CLOUDTRAIL_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">NLB_INTERNAL_SCHEME_CHECK</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_AURORA_POSTGRESQL_LOGS_TO_CLOUDWATCH</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">RDS_EVENT_SUBSCRIPTION_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_INSTANCE_SUBNET_IGW_CHECK</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_MARIADB_INSTANCE_ENCRYPTED_IN_TRANSIT</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">RDS_OPTION_GROUP_TAGGED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_POSTGRESQL_LOGS_TO_CLOUDWATCH</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_PROXY_TLS_ENCRYPTION</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_SQLSERVER_ENCRYPTED_IN_TRANSIT</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">RDS_SQL_SERVER_LOGS_TO_CLOUDWATCH</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">REDSHIFT_SERVERLESS_DEFAULT_DB_NAME_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">REDSHIFT_SERVERLESS_PUBLISH_LOGS_TO_CLOUDWATCH</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">REDSHIFT_SERVERLESS_WORKGROUP_ENCRYPTED_IN_TRANSIT</span> <span class="badge">not in samples</span></li>
@@ -375,9 +378,6 @@
         <li class="muted"><span class="mono">S3_BUCKET_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">SERVICE_CATALOG_PORTFOLIO_TAGGED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">SES_MALWARE_SCANNING_ENABLED</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">SNS_TOPIC_NO_PUBLIC_ACCESS</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">SQS_QUEUE_NO_PUBLIC_ACCESS</span> <span class="badge">not in samples</span></li>
-        <li class="muted"><span class="mono">SQS_QUEUE_POLICY_FULL_ACCESS_CHECK</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">SSM_AUTOMATION_BLOCK_PUBLIC_SHARING</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">SSM_AUTOMATION_LOGGING_ENABLED</span> <span class="badge">not in samples</span></li>
         <li class="muted"><span class="mono">STEPFUNCTIONS_STATE_MACHINE_TAGGED</span> <span class="badge">not in samples</span></li>
@@ -392,7 +392,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

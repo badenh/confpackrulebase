@@ -1,8 +1,16 @@
 {
-  "run_id": "2026-12-07T02-12-22Z",
-  "generated_at": "2026-12-07T02:12:22.572776+00:00",
+  "run_id": "2026-12-14T09-18-09Z",
+  "generated_at": "2026-12-14T09:18:09.938784+00:00",
   "rule_dimensions": {
     "service_prefix": [
+      {
+        "service": "SAGEMAKER",
+        "n_rules": 35
+      },
+      {
+        "service": "RDS",
+        "n_rules": 32
+      },
       {
         "service": "EC2",
         "n_rules": 31
@@ -12,16 +20,12 @@
         "n_rules": 25
       },
       {
-        "service": "RDS",
-        "n_rules": 22
-      },
-      {
-        "service": "SAGEMAKER",
-        "n_rules": 20
-      },
-      {
         "service": "IAM",
-        "n_rules": 15
+        "n_rules": 16
+      },
+      {
+        "service": "ECS",
+        "n_rules": 14
       },
       {
         "service": "CLOUDFRONT",
@@ -36,7 +40,11 @@
         "n_rules": 10
       },
       {
-        "service": "ECS",
+        "service": "LAMBDA",
+        "n_rules": 10
+      },
+      {
+        "service": "NEPTUNE",
         "n_rules": 10
       },
       {
@@ -52,19 +60,15 @@
         "n_rules": 9
       },
       {
-        "service": "LAMBDA",
-        "n_rules": 9
-      },
-      {
-        "service": "NEPTUNE",
-        "n_rules": 9
-      },
-      {
         "service": "AUTOSCALING",
         "n_rules": 8
       },
       {
         "service": "COGNITO",
+        "n_rules": 8
+      },
+      {
+        "service": "EFS",
         "n_rules": 8
       },
       {
@@ -88,6 +92,10 @@
         "n_rules": 7
       },
       {
+        "service": "VPC",
+        "n_rules": 7
+      },
+      {
         "service": "WAF",
         "n_rules": 7
       },
@@ -96,11 +104,15 @@
         "n_rules": 6
       },
       {
+        "service": "BEDROCKAGENTCORE",
+        "n_rules": 6
+      },
+      {
         "service": "CODEBUILD",
         "n_rules": 6
       },
       {
-        "service": "EFS",
+        "service": "EBS",
         "n_rules": 6
       },
       {
@@ -108,15 +120,11 @@
         "n_rules": 6
       },
       {
-        "service": "VPC",
-        "n_rules": 6
-      },
-      {
-        "service": "EBS",
+        "service": "ECR",
         "n_rules": 5
       },
       {
-        "service": "ECR",
+        "service": "EMR",
         "n_rules": 5
       },
       {
@@ -160,6 +168,14 @@
         "n_rules": 3
       },
       {
+        "service": "AURORA",
+        "n_rules": 3
+      },
+      {
+        "service": "BEDROCK",
+        "n_rules": 3
+      },
+      {
         "service": "CODEDEPLOY",
         "n_rules": 3
       },
@@ -172,8 +188,16 @@
         "n_rules": 3
       },
       {
-        "service": "EMR",
+        "service": "SNS",
         "n_rules": 3
+      },
+      {
+        "service": "SQS",
+        "n_rules": 3
+      },
+      {
+        "service": "APIGATEWAY",
+        "n_rules": 2
       },
       {
         "service": "APPMESH",
@@ -181,14 +205,6 @@
       },
       {
         "service": "APPSYNC",
-        "n_rules": 2
-      },
-      {
-        "service": "AURORA",
-        "n_rules": 2
-      },
-      {
-        "service": "BEDROCKAGENTCORE",
         "n_rules": 2
       },
       {
@@ -232,15 +248,15 @@
         "n_rules": 2
       },
       {
-        "service": "SNS",
-        "n_rules": 2
-      },
-      {
         "service": "ACCESS",
         "n_rules": 1
       },
       {
         "service": "ACCOUNT",
+        "n_rules": 1
+      },
+      {
+        "service": "APIGATEWAYV2",
         "n_rules": 1
       },
       {
@@ -253,10 +269,6 @@
       },
       {
         "service": "BEANSTALK",
-        "n_rules": 1
-      },
-      {
-        "service": "BEDROCK",
         "n_rules": 1
       },
       {
@@ -288,6 +300,10 @@
         "n_rules": 1
       },
       {
+        "service": "EVENT",
+        "n_rules": 1
+      },
+      {
         "service": "FSX",
         "n_rules": 1
       },
@@ -313,6 +329,10 @@
       },
       {
         "service": "KMS",
+        "n_rules": 1
+      },
+      {
+        "service": "MARIADB",
         "n_rules": 1
       },
       {
@@ -360,10 +380,6 @@
         "n_rules": 1
       },
       {
-        "service": "SQS",
-        "n_rules": 1
-      },
-      {
         "service": "SSM",
         "n_rules": 1
       },
@@ -385,19 +401,19 @@
       }
     ],
     "trigger_mode": {
-      "periodic": 158,
+      "periodic": 211,
       "config_change": 263
     },
     "usage_tier": {
       "baseline": 65,
       "common": 114,
-      "niche": 125,
-      "framework_specific": 117
+      "niche": 136,
+      "framework_specific": 159
     },
     "description_coverage": {
       "with_description": 145,
-      "without_description": 276,
-      "pct_covered": 34.4,
+      "without_description": 329,
+      "pct_covered": 30.6,
       "missing_sample": [
         "ACM_CERTIFICATE_RSA_CHECK",
         "ACM_PCA_ROOT_CA_DISABLED",
@@ -405,6 +421,9 @@
         "ALB_HTTP_DROP_INVALID_HEADER_ENABLED",
         "ALB_LISTENER_TAGGED",
         "ALB_TAGGED",
+        "APIGATEWAYV2_INTEGRATION_PRIVATE_HTTPS_ENABLED",
+        "APIGATEWAY_DOMAIN_NAME_TLS_CHECK",
+        "APIGATEWAY_STAGE_ACCESS_LOGS_ENABLED",
         "API_GWV2_ACCESS_LOGS_ENABLED",
         "API_GWV2_AUTHORIZATION_TYPE_CONFIGURED",
         "API_GW_ENDPOINT_TYPE_CHECK",
@@ -420,16 +439,13 @@
         "ATHENA_DATA_CATALOG_DESCRIPTION",
         "ATHENA_PREPARED_STATEMENT_DESCRIPTION",
         "ATHENA_WORKGROUP_DESCRIPTION",
-        "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
-        "ATHENA_WORKGROUP_ENFORCE_WORKGROUP_CONFIGURATION",
-        "ATHENA_WORKGROUP_ENGINE_VERSION_AUTO_UPGRADE",
-        "ATHENA_WORKGROUP_LOGGING_ENABLED"
+        "ATHENA_WORKGROUP_ENCRYPTED_AT_REST"
       ]
     },
     "scope_coverage": {
       "with_scope": 271,
-      "without_scope": 150,
-      "pct_covered": 64.4
+      "without_scope": 203,
+      "pct_covered": 57.2
     },
     "variant_drift": [
       {
@@ -680,6 +696,20 @@
         ]
       },
       {
+        "si": "RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT",
+        "variants": [
+          "rds-mysql-instance-encrypted-in-transit",
+          "rds-mysql-instance-encrypted-in-transit-1984"
+        ]
+      },
+      {
+        "si": "RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT",
+        "variants": [
+          "rds-postgres-instance-encrypted-in-transit",
+          "rds-postgres-instance-encrypted-in-transit-1984"
+        ]
+      },
+      {
         "si": "RESTRICTED_INCOMING_TRAFFIC",
         "variants": [
           "RestrictedIncomingTraffic",
@@ -699,6 +729,13 @@
         "variants": [
           "RootAccountMFAEnabled",
           "root-account-mfa-enabled"
+        ]
+      },
+      {
+        "si": "S3_ACCESS_POINT_IN_VPC_ONLY",
+        "variants": [
+          "s3-access-point-in-vpc-only",
+          "sire-ia-s3-s3-access-point-in-vpc-only"
         ]
       },
       {
@@ -805,8 +842,8 @@
       }
     ],
     "parameters": {
-      "with_parameters": 61,
-      "pct": 14.5,
+      "with_parameters": 62,
+      "pct": 13.1,
       "top_param_keys": [
         {
           "key": "desyncMode",
@@ -877,6 +914,10 @@
           "n_rules": 1
         },
         {
+          "key": "minEventExpiryDuration",
+          "n_rules": 1
+        },
+        {
           "key": "alarmActionRequired",
           "n_rules": 1
         },
@@ -903,16 +944,12 @@
         {
           "key": "MinRetentionTime",
           "n_rules": 1
-        },
-        {
-          "key": "tenancy",
-          "n_rules": 1
         }
       ]
     },
     "remediation": {
       "with_remediation": 5,
-      "pct": 1.2
+      "pct": 1.1
     }
   },
   "resource_type_index": [
@@ -1868,6 +1905,14 @@
         "uniqueness_pct": 0.0
       },
       {
+        "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
+        "category": "Security-and-Governance-Best-Practices",
+        "family": "Self-Hosted-AI-ML",
+        "n_rules": 128,
+        "n_exclusive_rules": 28,
+        "uniqueness_pct": 21.9
+      },
+      {
         "pack_id": "Operational-Best-Practices-for-AWS-Well-Architected-Security-Pillar.yaml",
         "category": "Operational-Best-Practices",
         "family": "AWS-Well-Architected-Security-Pillar",
@@ -1924,6 +1969,14 @@
         "uniqueness_pct": 0.0
       },
       {
+        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
+        "category": "Security-and-Governance-Best-Practices",
+        "family": "Amazon-SageMaker-AI",
+        "n_rules": 126,
+        "n_exclusive_rules": 49,
+        "uniqueness_pct": 38.9
+      },
+      {
         "pack_id": "Operational-Best-Practices-for-FedRAMP-HighPart1.yaml",
         "category": "Operational-Best-Practices",
         "family": "FedRAMP-HighPart1",
@@ -1954,14 +2007,6 @@
         "n_rules": 122,
         "n_exclusive_rules": 0,
         "uniqueness_pct": 0.0
-      },
-      {
-        "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
-        "category": "Security-and-Governance-Best-Practices",
-        "family": "Self-Hosted-AI-ML",
-        "n_rules": 122,
-        "n_exclusive_rules": 27,
-        "uniqueness_pct": 22.1
       },
       {
         "pack_id": "Operational-Best-Practices-for-CJIS.yaml",
@@ -2060,6 +2105,14 @@
         "uniqueness_pct": 0.0
       },
       {
+        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
+        "category": "Security-and-Governance-Best-Practices",
+        "family": "Amazon-Bedrock",
+        "n_rules": 106,
+        "n_exclusive_rules": 27,
+        "uniqueness_pct": 25.5
+      },
+      {
         "pack_id": "Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml",
         "category": "Operational-Best-Practices",
         "family": "PCI-DSS-v4.0-excluding-global-resourcetypes",
@@ -2092,14 +2145,6 @@
         "uniqueness_pct": 0.0
       },
       {
-        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
-        "category": "Security-and-Governance-Best-Practices",
-        "family": "Amazon-SageMaker-AI",
-        "n_rules": 91,
-        "n_exclusive_rules": 29,
-        "uniqueness_pct": 31.9
-      },
-      {
         "pack_id": "Operational-Best-Practices-for-GxP-EU-Annex-11.yaml",
         "category": "Operational-Best-Practices",
         "family": "GxP-EU-Annex-11",
@@ -2116,20 +2161,12 @@
         "uniqueness_pct": 0.0
       },
       {
-        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
-        "category": "Security-and-Governance-Best-Practices",
-        "family": "Amazon-Bedrock",
-        "n_rules": 76,
-        "n_exclusive_rules": 7,
-        "uniqueness_pct": 9.2
-      },
-      {
         "pack_id": "Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure.yaml",
         "category": "Security-and-Governance-Best-Practices",
         "family": "AI-ML-Supporting-Infrastructure",
-        "n_rules": 72,
-        "n_exclusive_rules": 27,
-        "uniqueness_pct": 37.5
+        "n_rules": 84,
+        "n_exclusive_rules": 31,
+        "uniqueness_pct": 36.9
       },
       {
         "pack_id": "Operational-Best-Practices-for-CMMC-2.0-Level-1.yaml",
@@ -2456,8 +2493,8 @@
         "category": "Operational-Best-Practices",
         "family": "ACSC-ISM-Part2",
         "n_rules": 14,
-        "n_exclusive_rules": 9,
-        "uniqueness_pct": 64.3
+        "n_exclusive_rules": 7,
+        "uniqueness_pct": 50.0
       },
       {
         "pack_id": "Operational-Best-Practices-for-ABS-CCIGv2-Material-Part-2.yaml",
@@ -2504,8 +2541,8 @@
         "category": "other",
         "family": "Threat-Informed-Security-Best-Practices-Fundamental",
         "n_rules": 10,
-        "n_exclusive_rules": 2,
-        "uniqueness_pct": 20.0
+        "n_exclusive_rules": 1,
+        "uniqueness_pct": 10.0
       },
       {
         "pack_id": "Security-Best-Practices-for-CloudFront.yaml",
@@ -2705,6 +2742,7 @@
       "BNM-RMiT": 1,
       "FDA-21CFR-Part-11": 1,
       "NIST-CSF": 1,
+      "Self-Hosted-AI-ML": 1,
       "AWS-Well-Architected-Security-Pillar": 1,
       "IRS-1075": 1,
       "NCSC-CloudSec-Principles": 1,
@@ -2712,11 +2750,11 @@
       "PCI-DSS-v4.0-including-global-resourcetypes": 1,
       "Germany-C5": 1,
       "NIST-Privacy-Framework": 1,
+      "Amazon-SageMaker-AI": 1,
       "FedRAMP-HighPart1": 1,
       "RBI-MasterDirection": 1,
       "FFIEC": 1,
       "NCSC-CAF": 1,
-      "Self-Hosted-AI-ML": 1,
       "CJIS": 1,
       "FedRAMP-Low": 1,
       "KISMS-cpack": 1,
@@ -2729,14 +2767,13 @@
       "RBI-Basic-Cyber-Security-Framework": 1,
       "NIST-1800-25": 1,
       "NIST-800-53-rev-4": 1,
+      "Amazon-Bedrock": 1,
       "PCI-DSS-v4.0-excluding-global-resourcetypes": 1,
       "FedRAMP-HighPart2": 1,
       "CIS-Critical-Security-Controls-v8-IG1": 1,
       "NZISM-Foundation": 1,
-      "Amazon-SageMaker-AI": 1,
       "GxP-EU-Annex-11": 1,
       "CIS-Top20": 1,
-      "Amazon-Bedrock": 1,
       "AI-ML-Supporting-Infrastructure": 1,
       "CMMC-2.0-Level-1": 1,
       "SWIFT-CSP": 1,
@@ -2804,8 +2841,8 @@
       "custom-conformance-pack": 1
     },
     "size_histogram": {
-      "101-150": 44,
-      "51-100": 18,
+      "101-150": 46,
+      "51-100": 16,
       "11-50": 37,
       "1-10": 22
     },
@@ -3095,389 +3132,389 @@
   ],
   "service_family_matrix": {
     "services": [
+      "SAGEMAKER",
+      "RDS",
       "EC2",
       "S3",
-      "RDS",
-      "SAGEMAKER",
       "IAM",
+      "ECS",
       "CLOUDFRONT",
       "GUARDDUTY",
       "API",
-      "ECS",
+      "LAMBDA",
+      "NEPTUNE",
       "OPENSEARCH",
       "REDSHIFT",
       "DYNAMODB",
-      "LAMBDA",
-      "NEPTUNE",
       "AUTOSCALING"
     ],
     "families": [
-      "MAS-TRMG",
+      "NIST-800-171",
       "CIS-Critical-Security-Controls-v8-IG2",
-      "HIPAA-Security",
-      "CISA-Cyber-Essentials",
-      "NIST-800-53-rev-5",
+      "NIST-800-181",
       "APRA-CPG-234",
       "ABS-CCIGv2-Standard",
+      "CISA-Cyber-Essentials",
       "CCCS-Medium",
-      "NIST-800-171",
-      "NIST-800-181",
+      "MAS-TRMG",
       "CIS-Critical-Security-Controls-v8-IG3",
-      "NBC-TRMG",
-      "PCI-DSS",
-      "CMMC-2.0-Level-2",
-      "FedRAMP-Moderate",
+      "HIPAA-Security",
+      "NIST-800-53-rev-5",
       "FedRAMP",
-      "BNM-RMiT",
+      "CMMC-2.0-Level-2",
+      "PCI-DSS",
+      "NBC-TRMG",
+      "FedRAMP-Moderate",
       "ABS-CCIGv2-Material",
+      "Self-Hosted-AI-ML",
       "NIST-CSF",
-      "FDA-21CFR-Part-11"
+      "BNM-RMiT"
     ],
     "cells": [
       {
-        "service": "EC2",
-        "MAS-TRMG": 7,
-        "CIS-Critical-Security-Controls-v8-IG2": 10,
-        "HIPAA-Security": 9,
-        "CISA-Cyber-Essentials": 8,
-        "NIST-800-53-rev-5": 9,
-        "APRA-CPG-234": 7,
-        "ABS-CCIGv2-Standard": 9,
-        "CCCS-Medium": 10,
-        "NIST-800-171": 9,
-        "NIST-800-181": 10,
-        "CIS-Critical-Security-Controls-v8-IG3": 10,
-        "NBC-TRMG": 6,
-        "PCI-DSS": 7,
-        "CMMC-2.0-Level-2": 9,
-        "FedRAMP-Moderate": 11,
-        "FedRAMP": 11,
-        "BNM-RMiT": 8,
-        "ABS-CCIGv2-Material": 9,
-        "NIST-CSF": 10,
-        "FDA-21CFR-Part-11": 10
-      },
-      {
-        "service": "S3",
-        "MAS-TRMG": 10,
-        "CIS-Critical-Security-Controls-v8-IG2": 11,
-        "HIPAA-Security": 13,
-        "CISA-Cyber-Essentials": 10,
-        "NIST-800-53-rev-5": 12,
-        "APRA-CPG-234": 10,
-        "ABS-CCIGv2-Standard": 11,
-        "CCCS-Medium": 9,
-        "NIST-800-171": 11,
-        "NIST-800-181": 9,
-        "CIS-Critical-Security-Controls-v8-IG3": 10,
-        "NBC-TRMG": 9,
-        "PCI-DSS": 12,
-        "CMMC-2.0-Level-2": 11,
-        "FedRAMP-Moderate": 11,
-        "FedRAMP": 11,
-        "BNM-RMiT": 9,
-        "ABS-CCIGv2-Material": 12,
-        "NIST-CSF": 10,
-        "FDA-21CFR-Part-11": 11
+        "service": "SAGEMAKER",
+        "NIST-800-171": 3,
+        "CIS-Critical-Security-Controls-v8-IG2": 3,
+        "NIST-800-181": 3,
+        "APRA-CPG-234": 3,
+        "ABS-CCIGv2-Standard": 3,
+        "CISA-Cyber-Essentials": 3,
+        "CCCS-Medium": 3,
+        "MAS-TRMG": 3,
+        "CIS-Critical-Security-Controls-v8-IG3": 3,
+        "HIPAA-Security": 3,
+        "NIST-800-53-rev-5": 3,
+        "FedRAMP": 3,
+        "CMMC-2.0-Level-2": 3,
+        "PCI-DSS": 3,
+        "NBC-TRMG": 3,
+        "FedRAMP-Moderate": 3,
+        "ABS-CCIGv2-Material": 3,
+        "Self-Hosted-AI-ML": 0,
+        "NIST-CSF": 3,
+        "BNM-RMiT": 3
       },
       {
         "service": "RDS",
-        "MAS-TRMG": 10,
+        "NIST-800-171": 9,
         "CIS-Critical-Security-Controls-v8-IG2": 8,
-        "HIPAA-Security": 11,
-        "CISA-Cyber-Essentials": 11,
-        "NIST-800-53-rev-5": 10,
+        "NIST-800-181": 11,
         "APRA-CPG-234": 11,
         "ABS-CCIGv2-Standard": 8,
+        "CISA-Cyber-Essentials": 11,
         "CCCS-Medium": 11,
-        "NIST-800-171": 9,
-        "NIST-800-181": 11,
+        "MAS-TRMG": 10,
         "CIS-Critical-Security-Controls-v8-IG3": 8,
-        "NBC-TRMG": 10,
-        "PCI-DSS": 8,
-        "CMMC-2.0-Level-2": 10,
-        "FedRAMP-Moderate": 10,
+        "HIPAA-Security": 11,
+        "NIST-800-53-rev-5": 10,
         "FedRAMP": 10,
-        "BNM-RMiT": 10,
+        "CMMC-2.0-Level-2": 10,
+        "PCI-DSS": 8,
+        "NBC-TRMG": 10,
+        "FedRAMP-Moderate": 10,
         "ABS-CCIGv2-Material": 10,
+        "Self-Hosted-AI-ML": 0,
         "NIST-CSF": 11,
-        "FDA-21CFR-Part-11": 8
+        "BNM-RMiT": 10
       },
       {
-        "service": "SAGEMAKER",
-        "MAS-TRMG": 3,
-        "CIS-Critical-Security-Controls-v8-IG2": 3,
-        "HIPAA-Security": 3,
-        "CISA-Cyber-Essentials": 3,
-        "NIST-800-53-rev-5": 3,
-        "APRA-CPG-234": 3,
-        "ABS-CCIGv2-Standard": 3,
-        "CCCS-Medium": 3,
-        "NIST-800-171": 3,
-        "NIST-800-181": 3,
-        "CIS-Critical-Security-Controls-v8-IG3": 3,
-        "NBC-TRMG": 3,
-        "PCI-DSS": 3,
-        "CMMC-2.0-Level-2": 3,
-        "FedRAMP-Moderate": 3,
-        "FedRAMP": 3,
-        "BNM-RMiT": 3,
-        "ABS-CCIGv2-Material": 3,
-        "NIST-CSF": 3,
-        "FDA-21CFR-Part-11": 3
+        "service": "EC2",
+        "NIST-800-171": 9,
+        "CIS-Critical-Security-Controls-v8-IG2": 10,
+        "NIST-800-181": 10,
+        "APRA-CPG-234": 7,
+        "ABS-CCIGv2-Standard": 9,
+        "CISA-Cyber-Essentials": 8,
+        "CCCS-Medium": 10,
+        "MAS-TRMG": 7,
+        "CIS-Critical-Security-Controls-v8-IG3": 10,
+        "HIPAA-Security": 9,
+        "NIST-800-53-rev-5": 9,
+        "FedRAMP": 11,
+        "CMMC-2.0-Level-2": 9,
+        "PCI-DSS": 7,
+        "NBC-TRMG": 6,
+        "FedRAMP-Moderate": 11,
+        "ABS-CCIGv2-Material": 9,
+        "Self-Hosted-AI-ML": 26,
+        "NIST-CSF": 10,
+        "BNM-RMiT": 8
+      },
+      {
+        "service": "S3",
+        "NIST-800-171": 11,
+        "CIS-Critical-Security-Controls-v8-IG2": 11,
+        "NIST-800-181": 9,
+        "APRA-CPG-234": 10,
+        "ABS-CCIGv2-Standard": 11,
+        "CISA-Cyber-Essentials": 10,
+        "CCCS-Medium": 9,
+        "MAS-TRMG": 10,
+        "CIS-Critical-Security-Controls-v8-IG3": 10,
+        "HIPAA-Security": 13,
+        "NIST-800-53-rev-5": 12,
+        "FedRAMP": 11,
+        "CMMC-2.0-Level-2": 11,
+        "PCI-DSS": 12,
+        "NBC-TRMG": 9,
+        "FedRAMP-Moderate": 11,
+        "ABS-CCIGv2-Material": 12,
+        "Self-Hosted-AI-ML": 14,
+        "NIST-CSF": 10,
+        "BNM-RMiT": 9
       },
       {
         "service": "IAM",
-        "MAS-TRMG": 12,
+        "NIST-800-171": 10,
         "CIS-Critical-Security-Controls-v8-IG2": 12,
-        "HIPAA-Security": 10,
-        "CISA-Cyber-Essentials": 9,
-        "NIST-800-53-rev-5": 10,
+        "NIST-800-181": 12,
         "APRA-CPG-234": 11,
         "ABS-CCIGv2-Standard": 12,
+        "CISA-Cyber-Essentials": 9,
         "CCCS-Medium": 12,
-        "NIST-800-171": 10,
-        "NIST-800-181": 12,
+        "MAS-TRMG": 12,
         "CIS-Critical-Security-Controls-v8-IG3": 12,
-        "NBC-TRMG": 12,
-        "PCI-DSS": 12,
-        "CMMC-2.0-Level-2": 12,
-        "FedRAMP-Moderate": 12,
+        "HIPAA-Security": 10,
+        "NIST-800-53-rev-5": 10,
         "FedRAMP": 12,
-        "BNM-RMiT": 12,
+        "CMMC-2.0-Level-2": 12,
+        "PCI-DSS": 12,
+        "NBC-TRMG": 12,
+        "FedRAMP-Moderate": 12,
         "ABS-CCIGv2-Material": 12,
+        "Self-Hosted-AI-ML": 0,
         "NIST-CSF": 9,
-        "FDA-21CFR-Part-11": 12
-      },
-      {
-        "service": "CLOUDFRONT",
-        "MAS-TRMG": 0,
-        "CIS-Critical-Security-Controls-v8-IG2": 0,
-        "HIPAA-Security": 0,
-        "CISA-Cyber-Essentials": 0,
-        "NIST-800-53-rev-5": 0,
-        "APRA-CPG-234": 0,
-        "ABS-CCIGv2-Standard": 0,
-        "CCCS-Medium": 0,
-        "NIST-800-171": 0,
-        "NIST-800-181": 0,
-        "CIS-Critical-Security-Controls-v8-IG3": 0,
-        "NBC-TRMG": 0,
-        "PCI-DSS": 0,
-        "CMMC-2.0-Level-2": 0,
-        "FedRAMP-Moderate": 0,
-        "FedRAMP": 0,
-        "BNM-RMiT": 0,
-        "ABS-CCIGv2-Material": 0,
-        "NIST-CSF": 0,
-        "FDA-21CFR-Part-11": 0
-      },
-      {
-        "service": "GUARDDUTY",
-        "MAS-TRMG": 1,
-        "CIS-Critical-Security-Controls-v8-IG2": 1,
-        "HIPAA-Security": 1,
-        "CISA-Cyber-Essentials": 1,
-        "NIST-800-53-rev-5": 1,
-        "APRA-CPG-234": 2,
-        "ABS-CCIGv2-Standard": 1,
-        "CCCS-Medium": 2,
-        "NIST-800-171": 2,
-        "NIST-800-181": 1,
-        "CIS-Critical-Security-Controls-v8-IG3": 1,
-        "NBC-TRMG": 2,
-        "PCI-DSS": 1,
-        "CMMC-2.0-Level-2": 2,
-        "FedRAMP-Moderate": 2,
-        "FedRAMP": 2,
-        "BNM-RMiT": 2,
-        "ABS-CCIGv2-Material": 2,
-        "NIST-CSF": 2,
-        "FDA-21CFR-Part-11": 1
-      },
-      {
-        "service": "API",
-        "MAS-TRMG": 4,
-        "CIS-Critical-Security-Controls-v8-IG2": 2,
-        "HIPAA-Security": 3,
-        "CISA-Cyber-Essentials": 4,
-        "NIST-800-53-rev-5": 4,
-        "APRA-CPG-234": 4,
-        "ABS-CCIGv2-Standard": 4,
-        "CCCS-Medium": 3,
-        "NIST-800-171": 4,
-        "NIST-800-181": 4,
-        "CIS-Critical-Security-Controls-v8-IG3": 3,
-        "NBC-TRMG": 4,
-        "PCI-DSS": 3,
-        "CMMC-2.0-Level-2": 4,
-        "FedRAMP-Moderate": 4,
-        "FedRAMP": 4,
-        "BNM-RMiT": 4,
-        "ABS-CCIGv2-Material": 4,
-        "NIST-CSF": 3,
-        "FDA-21CFR-Part-11": 3
+        "BNM-RMiT": 12
       },
       {
         "service": "ECS",
-        "MAS-TRMG": 1,
+        "NIST-800-171": 4,
         "CIS-Critical-Security-Controls-v8-IG2": 3,
-        "HIPAA-Security": 2,
-        "CISA-Cyber-Essentials": 1,
-        "NIST-800-53-rev-5": 2,
+        "NIST-800-181": 1,
         "APRA-CPG-234": 1,
         "ABS-CCIGv2-Standard": 3,
+        "CISA-Cyber-Essentials": 1,
         "CCCS-Medium": 1,
-        "NIST-800-171": 4,
-        "NIST-800-181": 1,
+        "MAS-TRMG": 1,
         "CIS-Critical-Security-Controls-v8-IG3": 3,
-        "NBC-TRMG": 1,
-        "PCI-DSS": 5,
-        "CMMC-2.0-Level-2": 0,
-        "FedRAMP-Moderate": 2,
+        "HIPAA-Security": 2,
+        "NIST-800-53-rev-5": 2,
         "FedRAMP": 2,
-        "BNM-RMiT": 0,
+        "CMMC-2.0-Level-2": 0,
+        "PCI-DSS": 5,
+        "NBC-TRMG": 1,
+        "FedRAMP-Moderate": 2,
         "ABS-CCIGv2-Material": 1,
+        "Self-Hosted-AI-ML": 10,
         "NIST-CSF": 1,
-        "FDA-21CFR-Part-11": 1
+        "BNM-RMiT": 0
       },
       {
-        "service": "OPENSEARCH",
-        "MAS-TRMG": 6,
-        "CIS-Critical-Security-Controls-v8-IG2": 4,
-        "HIPAA-Security": 5,
-        "CISA-Cyber-Essentials": 7,
-        "NIST-800-53-rev-5": 5,
-        "APRA-CPG-234": 4,
-        "ABS-CCIGv2-Standard": 6,
-        "CCCS-Medium": 4,
-        "NIST-800-171": 6,
-        "NIST-800-181": 3,
-        "CIS-Critical-Security-Controls-v8-IG3": 4,
-        "NBC-TRMG": 5,
-        "PCI-DSS": 7,
-        "CMMC-2.0-Level-2": 3,
-        "FedRAMP-Moderate": 1,
-        "FedRAMP": 1,
-        "BNM-RMiT": 4,
-        "ABS-CCIGv2-Material": 0,
-        "NIST-CSF": 4,
-        "FDA-21CFR-Part-11": 3
-      },
-      {
-        "service": "REDSHIFT",
-        "MAS-TRMG": 6,
-        "CIS-Critical-Security-Controls-v8-IG2": 7,
-        "HIPAA-Security": 5,
-        "CISA-Cyber-Essentials": 6,
-        "NIST-800-53-rev-5": 8,
-        "APRA-CPG-234": 7,
-        "ABS-CCIGv2-Standard": 6,
-        "CCCS-Medium": 6,
-        "NIST-800-171": 6,
-        "NIST-800-181": 7,
-        "CIS-Critical-Security-Controls-v8-IG3": 7,
-        "NBC-TRMG": 8,
-        "PCI-DSS": 6,
-        "CMMC-2.0-Level-2": 5,
-        "FedRAMP-Moderate": 5,
-        "FedRAMP": 5,
-        "BNM-RMiT": 7,
-        "ABS-CCIGv2-Material": 7,
-        "NIST-CSF": 7,
-        "FDA-21CFR-Part-11": 7
-      },
-      {
-        "service": "DYNAMODB",
-        "MAS-TRMG": 4,
-        "CIS-Critical-Security-Controls-v8-IG2": 4,
-        "HIPAA-Security": 4,
-        "CISA-Cyber-Essentials": 5,
-        "NIST-800-53-rev-5": 5,
-        "APRA-CPG-234": 5,
-        "ABS-CCIGv2-Standard": 3,
-        "CCCS-Medium": 4,
-        "NIST-800-171": 5,
-        "NIST-800-181": 4,
-        "CIS-Critical-Security-Controls-v8-IG3": 4,
-        "NBC-TRMG": 5,
+        "service": "CLOUDFRONT",
+        "NIST-800-171": 0,
+        "CIS-Critical-Security-Controls-v8-IG2": 0,
+        "NIST-800-181": 0,
+        "APRA-CPG-234": 0,
+        "ABS-CCIGv2-Standard": 0,
+        "CISA-Cyber-Essentials": 0,
+        "CCCS-Medium": 0,
+        "MAS-TRMG": 0,
+        "CIS-Critical-Security-Controls-v8-IG3": 0,
+        "HIPAA-Security": 0,
+        "NIST-800-53-rev-5": 0,
+        "FedRAMP": 0,
+        "CMMC-2.0-Level-2": 0,
         "PCI-DSS": 0,
-        "CMMC-2.0-Level-2": 3,
-        "FedRAMP-Moderate": 4,
+        "NBC-TRMG": 0,
+        "FedRAMP-Moderate": 0,
+        "ABS-CCIGv2-Material": 0,
+        "Self-Hosted-AI-ML": 0,
+        "NIST-CSF": 0,
+        "BNM-RMiT": 0
+      },
+      {
+        "service": "GUARDDUTY",
+        "NIST-800-171": 2,
+        "CIS-Critical-Security-Controls-v8-IG2": 1,
+        "NIST-800-181": 1,
+        "APRA-CPG-234": 2,
+        "ABS-CCIGv2-Standard": 1,
+        "CISA-Cyber-Essentials": 1,
+        "CCCS-Medium": 2,
+        "MAS-TRMG": 1,
+        "CIS-Critical-Security-Controls-v8-IG3": 1,
+        "HIPAA-Security": 1,
+        "NIST-800-53-rev-5": 1,
+        "FedRAMP": 2,
+        "CMMC-2.0-Level-2": 2,
+        "PCI-DSS": 1,
+        "NBC-TRMG": 2,
+        "FedRAMP-Moderate": 2,
+        "ABS-CCIGv2-Material": 2,
+        "Self-Hosted-AI-ML": 0,
+        "NIST-CSF": 2,
+        "BNM-RMiT": 2
+      },
+      {
+        "service": "API",
+        "NIST-800-171": 4,
+        "CIS-Critical-Security-Controls-v8-IG2": 2,
+        "NIST-800-181": 4,
+        "APRA-CPG-234": 4,
+        "ABS-CCIGv2-Standard": 4,
+        "CISA-Cyber-Essentials": 4,
+        "CCCS-Medium": 3,
+        "MAS-TRMG": 4,
+        "CIS-Critical-Security-Controls-v8-IG3": 3,
+        "HIPAA-Security": 3,
+        "NIST-800-53-rev-5": 4,
         "FedRAMP": 4,
-        "BNM-RMiT": 5,
+        "CMMC-2.0-Level-2": 4,
+        "PCI-DSS": 3,
+        "NBC-TRMG": 4,
+        "FedRAMP-Moderate": 4,
         "ABS-CCIGv2-Material": 4,
+        "Self-Hosted-AI-ML": 10,
         "NIST-CSF": 3,
-        "FDA-21CFR-Part-11": 5
+        "BNM-RMiT": 4
       },
       {
         "service": "LAMBDA",
-        "MAS-TRMG": 2,
+        "NIST-800-171": 2,
         "CIS-Critical-Security-Controls-v8-IG2": 2,
-        "HIPAA-Security": 1,
-        "CISA-Cyber-Essentials": 2,
-        "NIST-800-53-rev-5": 2,
+        "NIST-800-181": 4,
         "APRA-CPG-234": 4,
         "ABS-CCIGv2-Standard": 3,
+        "CISA-Cyber-Essentials": 2,
         "CCCS-Medium": 3,
-        "NIST-800-171": 2,
-        "NIST-800-181": 4,
+        "MAS-TRMG": 2,
         "CIS-Critical-Security-Controls-v8-IG3": 2,
-        "NBC-TRMG": 4,
-        "PCI-DSS": 1,
-        "CMMC-2.0-Level-2": 3,
-        "FedRAMP-Moderate": 4,
+        "HIPAA-Security": 1,
+        "NIST-800-53-rev-5": 2,
         "FedRAMP": 4,
-        "BNM-RMiT": 4,
+        "CMMC-2.0-Level-2": 3,
+        "PCI-DSS": 1,
+        "NBC-TRMG": 4,
+        "FedRAMP-Moderate": 4,
         "ABS-CCIGv2-Material": 3,
+        "Self-Hosted-AI-ML": 0,
         "NIST-CSF": 2,
-        "FDA-21CFR-Part-11": 2
+        "BNM-RMiT": 4
       },
       {
         "service": "NEPTUNE",
-        "MAS-TRMG": 0,
+        "NIST-800-171": 0,
         "CIS-Critical-Security-Controls-v8-IG2": 0,
-        "HIPAA-Security": 0,
-        "CISA-Cyber-Essentials": 0,
-        "NIST-800-53-rev-5": 0,
+        "NIST-800-181": 0,
         "APRA-CPG-234": 0,
         "ABS-CCIGv2-Standard": 0,
+        "CISA-Cyber-Essentials": 0,
         "CCCS-Medium": 0,
-        "NIST-800-171": 0,
-        "NIST-800-181": 0,
+        "MAS-TRMG": 0,
         "CIS-Critical-Security-Controls-v8-IG3": 0,
-        "NBC-TRMG": 0,
-        "PCI-DSS": 0,
-        "CMMC-2.0-Level-2": 0,
-        "FedRAMP-Moderate": 0,
+        "HIPAA-Security": 0,
+        "NIST-800-53-rev-5": 0,
         "FedRAMP": 0,
-        "BNM-RMiT": 0,
+        "CMMC-2.0-Level-2": 0,
+        "PCI-DSS": 0,
+        "NBC-TRMG": 0,
+        "FedRAMP-Moderate": 0,
         "ABS-CCIGv2-Material": 0,
+        "Self-Hosted-AI-ML": 0,
         "NIST-CSF": 0,
-        "FDA-21CFR-Part-11": 0
+        "BNM-RMiT": 0
+      },
+      {
+        "service": "OPENSEARCH",
+        "NIST-800-171": 6,
+        "CIS-Critical-Security-Controls-v8-IG2": 4,
+        "NIST-800-181": 3,
+        "APRA-CPG-234": 4,
+        "ABS-CCIGv2-Standard": 6,
+        "CISA-Cyber-Essentials": 7,
+        "CCCS-Medium": 4,
+        "MAS-TRMG": 6,
+        "CIS-Critical-Security-Controls-v8-IG3": 4,
+        "HIPAA-Security": 5,
+        "NIST-800-53-rev-5": 5,
+        "FedRAMP": 1,
+        "CMMC-2.0-Level-2": 3,
+        "PCI-DSS": 7,
+        "NBC-TRMG": 5,
+        "FedRAMP-Moderate": 1,
+        "ABS-CCIGv2-Material": 0,
+        "Self-Hosted-AI-ML": 10,
+        "NIST-CSF": 4,
+        "BNM-RMiT": 4
+      },
+      {
+        "service": "REDSHIFT",
+        "NIST-800-171": 6,
+        "CIS-Critical-Security-Controls-v8-IG2": 7,
+        "NIST-800-181": 7,
+        "APRA-CPG-234": 7,
+        "ABS-CCIGv2-Standard": 6,
+        "CISA-Cyber-Essentials": 6,
+        "CCCS-Medium": 6,
+        "MAS-TRMG": 6,
+        "CIS-Critical-Security-Controls-v8-IG3": 7,
+        "HIPAA-Security": 5,
+        "NIST-800-53-rev-5": 8,
+        "FedRAMP": 5,
+        "CMMC-2.0-Level-2": 5,
+        "PCI-DSS": 6,
+        "NBC-TRMG": 8,
+        "FedRAMP-Moderate": 5,
+        "ABS-CCIGv2-Material": 7,
+        "Self-Hosted-AI-ML": 0,
+        "NIST-CSF": 7,
+        "BNM-RMiT": 7
+      },
+      {
+        "service": "DYNAMODB",
+        "NIST-800-171": 5,
+        "CIS-Critical-Security-Controls-v8-IG2": 4,
+        "NIST-800-181": 4,
+        "APRA-CPG-234": 5,
+        "ABS-CCIGv2-Standard": 3,
+        "CISA-Cyber-Essentials": 5,
+        "CCCS-Medium": 4,
+        "MAS-TRMG": 4,
+        "CIS-Critical-Security-Controls-v8-IG3": 4,
+        "HIPAA-Security": 4,
+        "NIST-800-53-rev-5": 5,
+        "FedRAMP": 4,
+        "CMMC-2.0-Level-2": 3,
+        "PCI-DSS": 0,
+        "NBC-TRMG": 5,
+        "FedRAMP-Moderate": 4,
+        "ABS-CCIGv2-Material": 4,
+        "Self-Hosted-AI-ML": 0,
+        "NIST-CSF": 3,
+        "BNM-RMiT": 5
       },
       {
         "service": "AUTOSCALING",
-        "MAS-TRMG": 2,
+        "NIST-800-171": 2,
         "CIS-Critical-Security-Controls-v8-IG2": 1,
-        "HIPAA-Security": 2,
-        "CISA-Cyber-Essentials": 1,
-        "NIST-800-53-rev-5": 2,
+        "NIST-800-181": 2,
         "APRA-CPG-234": 2,
         "ABS-CCIGv2-Standard": 2,
+        "CISA-Cyber-Essentials": 1,
         "CCCS-Medium": 1,
-        "NIST-800-171": 2,
-        "NIST-800-181": 2,
+        "MAS-TRMG": 2,
         "CIS-Critical-Security-Controls-v8-IG3": 1,
-        "NBC-TRMG": 2,
-        "PCI-DSS": 1,
-        "CMMC-2.0-Level-2": 1,
-        "FedRAMP-Moderate": 2,
+        "HIPAA-Security": 2,
+        "NIST-800-53-rev-5": 2,
         "FedRAMP": 2,
-        "BNM-RMiT": 2,
+        "CMMC-2.0-Level-2": 1,
+        "PCI-DSS": 1,
+        "NBC-TRMG": 2,
+        "FedRAMP-Moderate": 2,
         "ABS-CCIGv2-Material": 2,
+        "Self-Hosted-AI-ML": 7,
         "NIST-CSF": 2,
-        "FDA-21CFR-Part-11": 1
+        "BNM-RMiT": 2
       }
     ]
   },
@@ -3497,7 +3534,7 @@
       {
         "si": "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED",
         "name": "cloud-trail-cloud-watch-logs-enabled",
-        "n_packs": 67
+        "n_packs": 68
       },
       {
         "si": "S3_BUCKET_LOGGING_ENABLED",
@@ -3560,6 +3597,11 @@
         "n_packs": 60
       },
       {
+        "si": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
+        "name": "cloud-trail-encryption-enabled",
+        "n_packs": 59
+      },
+      {
         "si": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
         "name": "iam-user-unused-credentials-check",
         "n_packs": 59
@@ -3590,13 +3632,13 @@
         "n_packs": 58
       },
       {
-        "si": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
-        "name": "cloud-trail-encryption-enabled",
+        "si": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
+        "name": "ebs-snapshot-public-restorable-check",
         "n_packs": 58
       },
       {
-        "si": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
-        "name": "ebs-snapshot-public-restorable-check",
+        "si": "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED",
+        "name": "lambda-function-public-access-prohibited",
         "n_packs": 58
       },
       {
@@ -3617,11 +3659,6 @@
       {
         "si": "GUARDDUTY_ENABLED_CENTRALIZED",
         "name": "guardduty-enabled-centralized",
-        "n_packs": 57
-      },
-      {
-        "si": "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED",
-        "name": "lambda-function-public-access-prohibited",
         "n_packs": 57
       },
       {
@@ -3715,6 +3752,11 @@
         "n_packs": 54
       },
       {
+        "si": "DB_INSTANCE_BACKUP_ENABLED",
+        "name": "db-instance-backup-enabled",
+        "n_packs": 53
+      },
+      {
         "si": "ELB_TLS_HTTPS_LISTENERS_ONLY",
         "name": "elb-tls-https-listeners-only",
         "n_packs": 53
@@ -3727,11 +3769,6 @@
       {
         "si": "ACCESS_KEYS_ROTATED",
         "name": "access-keys-rotated",
-        "n_packs": 52
-      },
-      {
-        "si": "DB_INSTANCE_BACKUP_ENABLED",
-        "name": "db-instance-backup-enabled",
         "n_packs": 52
       },
       {
@@ -3752,6 +3789,11 @@
       {
         "si": "EMR_MASTER_NO_PUBLIC_IP",
         "name": "emr-master-no-public-ip",
+        "n_packs": 51
+      },
+      {
+        "si": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+        "name": "iam-policy-no-statements-with-full-access",
         "n_packs": 51
       },
       {
@@ -3785,11 +3827,6 @@
         "n_packs": 50
       },
       {
-        "si": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
-        "name": "iam-policy-no-statements-with-full-access",
-        "n_packs": 50
-      },
-      {
         "si": "LAMBDA_INSIDE_VPC",
         "name": "lambda-inside-vpc",
         "n_packs": 50
@@ -3813,7 +3850,7 @@
     "framework_specific_by_pack": [
       {
         "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
-        "n_rules": 29,
+        "n_rules": 49,
         "rule_sample": [
           "ATHENA_DATA_CATALOG_DESCRIPTION",
           "ATHENA_PREPARED_STATEMENT_DESCRIPTION",
@@ -3823,39 +3860,18 @@
           "ATHENA_WORKGROUP_LOGGING_ENABLED",
           "DYNAMODB_LAST_BACKUP_RECOVERY_POINT_CREATED",
           "DYNAMODB_TABLE_DELETION_PROTECTION_ENABLED",
+          "ECS_AWSVPC_NETWORKING_ENABLED",
+          "ECS_TASK_DEFINITION_EFS_ENCRYPTION_ENABLED",
+          "EFS_AUTOMATIC_BACKUPS_ENABLED",
+          "EMR_SECURITY_CONFIGURATION_ENCRYPTION_REST",
+          "EMR_SECURITY_CONFIGURATION_ENCRYPTION_TRANSIT",
           "GLUE_JOB_LOGGING_ENABLED",
-          "GLUE_ML_TRANSFORM_ENCRYPTED_AT_REST",
-          "GLUE_ML_TRANSFORM_TAGGED",
-          "GLUE_SPARK_JOB_SUPPORTED_VERSION",
-          "SAGEMAKER_APP_IMAGE_CONFIG_TAGGED",
-          "SAGEMAKER_DOMAIN_IN_VPC",
-          "SAGEMAKER_DOMAIN_TAGGED"
-        ]
-      },
-      {
-        "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
-        "n_rules": 27,
-        "rule_sample": [
-          "ALB_LISTENER_TAGGED",
-          "ALB_TAGGED",
-          "APPROVED_AMIS_BY_TAG",
-          "AUTOSCALING_LAUNCH_TEMPLATE",
-          "DESIRED_INSTANCE_TENANCY",
-          "DESIRED_INSTANCE_TYPE",
-          "EC2_CAPACITY_RESERVATION_TAGGED",
-          "EC2_DHCP_OPTIONS_TAGGED",
-          "EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED",
-          "EC2_FLEET_TAGGED",
-          "EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED",
-          "EC2_LAUNCH_TEMPLATE_TAGGED",
-          "EC2_PARAVIRTUAL_INSTANCE_CHECK",
-          "EC2_PREFIX_LIST_TAGGED",
-          "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST"
+          "GLUE_ML_TRANSFORM_ENCRYPTED_AT_REST"
         ]
       },
       {
         "pack_id": "Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure.yaml",
-        "n_rules": 27,
+        "n_rules": 31,
         "rule_sample": [
           "CLOUDTRAIL_ALL_READ_S3_DATA_EVENT_CHECK",
           "CLOUDTRAIL_ALL_WRITE_S3_DATA_EVENT_CHECK",
@@ -3871,7 +3887,49 @@
           "COGNITO_USER_POOL_MFA_ENABLED",
           "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
           "COGNITO_USER_POOL_TAGGED",
-          "GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED"
+          "EVENT_DATA_STORE_CMK_ENCRYPTION_ENABLED"
+        ]
+      },
+      {
+        "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
+        "n_rules": 28,
+        "rule_sample": [
+          "ALB_LISTENER_TAGGED",
+          "ALB_TAGGED",
+          "APPROVED_AMIS_BY_TAG",
+          "AUTOSCALING_LAUNCH_TEMPLATE",
+          "DESIRED_INSTANCE_TENANCY",
+          "DESIRED_INSTANCE_TYPE",
+          "EBS_SNAPSHOT_BLOCK_PUBLIC_ACCESS",
+          "EC2_CAPACITY_RESERVATION_TAGGED",
+          "EC2_DHCP_OPTIONS_TAGGED",
+          "EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED",
+          "EC2_FLEET_TAGGED",
+          "EC2_LAUNCH_TEMPLATES_EBS_VOLUME_ENCRYPTED",
+          "EC2_LAUNCH_TEMPLATE_TAGGED",
+          "EC2_PARAVIRTUAL_INSTANCE_CHECK",
+          "EC2_PREFIX_LIST_TAGGED"
+        ]
+      },
+      {
+        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
+        "n_rules": 27,
+        "rule_sample": [
+          "APIGATEWAYV2_INTEGRATION_PRIVATE_HTTPS_ENABLED",
+          "APIGATEWAY_DOMAIN_NAME_TLS_CHECK",
+          "APIGATEWAY_STAGE_ACCESS_LOGS_ENABLED",
+          "BEDROCKAGENTCORE_BROWSERCUSTOM_NETWORK_MODE_NOT_PUBLIC",
+          "BEDROCKAGENTCORE_BROWSERCUSTOM_RECORDING_ENABLED",
+          "BEDROCKAGENTCORE_CODEINTERPRETER_NETWORKMODE_CHECK",
+          "BEDROCKAGENTCORE_GATEWAY_AUTHORIZER_ENABLED",
+          "BEDROCKAGENTCORE_GATEWAY_ENCRYPTION_ENABLED",
+          "BEDROCKAGENTCORE_RUNTIME_PRIVATE_NETWORK_REQUIRED",
+          "BEDROCK_AGENTCORE_MEMORY_ENCRYPTION_ENABLED",
+          "BEDROCK_AGENTCORE_MEMORY_EVENT_EXPIRY_DURATION",
+          "BEDROCK_DATA_SOURCE_ENCRYPTION_ENABLED",
+          "MARIADB_PUBLISH_LOGS_TO_CLOUDWATCH_LOGS",
+          "NEPTUNE_CLUSTER_COPY_TAGS_TO_SNAPSHOT_ENABLED",
+          "NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED"
         ]
       },
       {
@@ -3893,7 +3951,7 @@
       },
       {
         "pack_id": "Operational-Best-Practices-for-ACSC-ISM-Part2.yaml",
-        "n_rules": 9,
+        "n_rules": 7,
         "rule_sample": [
           "APPMESH_VIRTUAL_GATEWAY_BACKEND_DEFAULTS_TLS",
           "APPMESH_VIRTUAL_NODE_BACKEND_DEFAULTS_TLS_ON",
@@ -3901,30 +3959,7 @@
           "EBS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
           "EC2_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
           "EFS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT",
-          "RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT",
-          "RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT",
           "S3_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT"
-        ]
-      },
-      {
-        "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
-        "n_rules": 7,
-        "rule_sample": [
-          "BEDROCKAGENTCORE_GATEWAY_AUTHORIZER_ENABLED",
-          "BEDROCKAGENTCORE_RUNTIME_PRIVATE_NETWORK_REQUIRED",
-          "BEDROCK_AGENTCORE_MEMORY_ENCRYPTION_ENABLED",
-          "NEPTUNE_CLUSTER_COPY_TAGS_TO_SNAPSHOT_ENABLED",
-          "NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED",
-          "NEPTUNE_CLUSTER_MULTI_AZ_ENABLED",
-          "SQS_QUEUE_DLQ_CHECK"
-        ]
-      },
-      {
-        "pack_id": "Threat-Informed-Security-Best-Practices-Fundamental.yaml",
-        "n_rules": 2,
-        "rule_sample": [
-          "S3_ACCESS_POINT_IN_VPC_ONLY",
-          "VPC_SG_PORT_RESTRICTION_CHECK"
         ]
       },
       {
@@ -3961,6 +3996,13 @@
         "rule_sample": [
           "VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN"
         ]
+      },
+      {
+        "pack_id": "Threat-Informed-Security-Best-Practices-Fundamental.yaml",
+        "n_rules": 1,
+        "rule_sample": [
+          "VPC_SG_PORT_RESTRICTION_CHECK"
+        ]
       }
     ]
   },
@@ -3969,7 +4011,7 @@
       {
         "label": "cloud",
         "n_packs": 59,
-        "n_rules": 381
+        "n_rules": 439
       },
       {
         "label": "global",
@@ -4046,7 +4088,7 @@
       {
         "label": "AWS",
         "n_packs": 59,
-        "n_rules": 381
+        "n_rules": 439
       },
       {
         "label": "finance",
@@ -4196,6 +4238,11 @@
         "n_rules": 128
       },
       {
+        "label": "Self-hosted AI/ML",
+        "n_packs": 1,
+        "n_rules": 128
+      },
+      {
         "label": "IRS 1075",
         "n_packs": 1,
         "n_rules": 127
@@ -4221,17 +4268,17 @@
         "n_rules": 126
       },
       {
+        "label": "AWS SageMaker AI",
+        "n_packs": 1,
+        "n_rules": 126
+      },
+      {
         "label": "FFIEC",
         "n_packs": 1,
         "n_rules": 122
       },
       {
         "label": "NCSC CAF",
-        "n_packs": 1,
-        "n_rules": 122
-      },
-      {
-        "label": "Self-hosted AI/ML",
         "n_packs": 1,
         "n_rules": 122
       },
@@ -4261,6 +4308,11 @@
         "n_rules": 109
       },
       {
+        "label": "AWS Bedrock",
+        "n_packs": 1,
+        "n_rules": 106
+      },
+      {
         "label": "NZISM",
         "n_packs": 3,
         "n_rules": 103
@@ -4269,11 +4321,6 @@
         "label": "CIS v8 IG1",
         "n_packs": 1,
         "n_rules": 93
-      },
-      {
-        "label": "AWS SageMaker AI",
-        "n_packs": 1,
-        "n_rules": 91
       },
       {
         "label": "GxP",
@@ -4286,14 +4333,9 @@
         "n_rules": 84
       },
       {
-        "label": "AWS Bedrock",
-        "n_packs": 1,
-        "n_rules": 76
-      },
-      {
         "label": "AI/ML Supporting Infra",
         "n_packs": 1,
-        "n_rules": 72
+        "n_rules": 84
       },
       {
         "label": "SWIFT CSP",
@@ -4576,8 +4618,8 @@
   },
   "activity_calendar": {
     "first_run_date": "2026-11-26",
-    "last_run_date": "2026-12-07",
-    "n_distinct_dates": 5,
+    "last_run_date": "2026-12-14",
+    "n_distinct_dates": 6,
     "cells": [
       {
         "date": "2026-11-26",
@@ -4618,6 +4660,14 @@
         "removed": 0,
         "modified": 0,
         "changed_runs": 0
+      },
+      {
+        "date": "2026-12-14",
+        "runs": 1,
+        "added": 53,
+        "removed": 0,
+        "modified": 16,
+        "changed_runs": 1
       }
     ]
   }

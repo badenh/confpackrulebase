@@ -47,8 +47,8 @@
   <dl>
     <dt>Type</dt><dd><a href="/custom/">Custom (sample template)</a></dd>
 <dt>Country</dt><dd><a href="/countries/cloud/">cloud</a></dd><dt>Industry</dt><dd><a href="/industries/aws/">AWS</a></dd><dt>Standard</dt><dd><a href="/standards/ai-ml-supporting-infra/">AI/ML Supporting Infra</a></dd>    <dt>Source</dt><dd><a href="https://github.com/awslabs/aws-config-rules/blob/master/aws-config-conformance-packs/Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure.yaml" rel="noopener">GitHub</a></dd>
-<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/security-and-governance-best-practices-for-AI-ML-supporting-infrastructure.html" rel="noopener">Security and Governance Best Practices for AI/ML Supporting Infrastructure</a></dd>    <dt>Rules</dt><dd>72</dd>
-    <dt>Exclusive</dt><dd>27 (37.5%)</dd>
+<dt>AWS docs</dt><dd><a href="https://docs.aws.amazon.com/config/latest/developerguide/security-and-governance-best-practices-for-AI-ML-supporting-infrastructure.html" rel="noopener">Security and Governance Best Practices for AI/ML Supporting Infrastructure</a></dd>    <dt>Rules</dt><dd>84</dd>
+    <dt>Exclusive</dt><dd>31 (36.9%)</dd>
   </dl>
 </section>
 
@@ -72,34 +72,34 @@
     <thead><tr><th>Managed pack</th><th>Similarity Score (Jaccard)</th><th>Shared</th><th>Union</th></tr></thead>
     <tbody>
       <tr>
-        <td><a href="/managed/managed-cpack-iso-27001-annex-a-2022/">ISO/IEC 27001:2022 - Annex A</a></td>
-        <td>0.134</td>
-        <td>27</td>
-        <td>202</td>
-      </tr>
-      <tr>
         <td><a href="/managed/managed-cpack-cmmc-level-2/">Cybersecurity Maturity Model Certification (CMMC) 2.0 - Level 2</a></td>
-        <td>0.133</td>
-        <td>38</td>
-        <td>285</td>
+        <td>0.151</td>
+        <td>44</td>
+        <td>291</td>
       </tr>
       <tr>
         <td><a href="/managed/managed-cpack-nist-sp-800-171-r2/">NIST SP 800-171 Rev. 2</a></td>
-        <td>0.132</td>
-        <td>38</td>
-        <td>288</td>
+        <td>0.150</td>
+        <td>44</td>
+        <td>294</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-iso-27001-annex-a-2022/">ISO/IEC 27001:2022 - Annex A</a></td>
+        <td>0.148</td>
+        <td>31</td>
+        <td>210</td>
+      </tr>
+      <tr>
+        <td><a href="/managed/managed-cpack-fedramp-r5-low/">FedRAMP Rev. 5 - Low Baseline</a></td>
+        <td>0.121</td>
+        <td>42</td>
+        <td>348</td>
       </tr>
       <tr>
         <td><a href="/managed/managed-cpack-soc-2-2023/">SOC 2 - AICPA Trust Services Criteria</a></td>
-        <td>0.114</td>
-        <td>37</td>
-        <td>325</td>
-      </tr>
-      <tr>
-        <td><a href="/managed/managed-cpack-cis-v8-ig3/">CIS Critical Security Controls v8 - Implementation Group 3 (IG3)</a></td>
-        <td>0.103</td>
-        <td>31</td>
-        <td>300</td>
+        <td>0.120</td>
+        <td>40</td>
+        <td>334</td>
       </tr>
     </tbody>
   </table>
@@ -107,7 +107,7 @@
 
 
 <section>
-  <h2>Exclusive rules (27)</h2>
+  <h2>Exclusive rules (31)</h2>
   <ul>
       <li><a href="/rules/cloudtrail-all-read-s3-data-event-check/">cloudtrail-all-read-s3-data-event-check</a> <span class="muted mono">CLOUDTRAIL_ALL_READ_S3_DATA_EVENT_CHECK</span></li>
       <li><a href="/rules/cloudtrail-all-write-s3-data-event-check/">cloudtrail-all-write-s3-data-event-check</a> <span class="muted mono">CLOUDTRAIL_ALL_WRITE_S3_DATA_EVENT_CHECK</span></li>
@@ -123,24 +123,28 @@
       <li><a href="/rules/cognito-user-pool-mfa-enabled/">cognito-user-pool-mfa-enabled</a> <span class="muted mono">COGNITO_USER_POOL_MFA_ENABLED</span></li>
       <li><a href="/rules/cognito-user-pool-password-policy-check/">cognito-user-pool-password-policy-check</a> <span class="muted mono">COGNITO_USER_POOL_PASSWORD_POLICY_CHECK</span></li>
       <li><a href="/rules/cognito-user-pool-tagged/">cognito-user-pool-tagged</a> <span class="muted mono">COGNITO_USER_POOL_TAGGED</span></li>
+      <li><a href="/rules/event-data-store-cmk-encryption-enabled/">event-data-store-cmk-encryption-enabled</a> <span class="muted mono">EVENT_DATA_STORE_CMK_ENCRYPTION_ENABLED</span></li>
       <li><a href="/rules/guardduty-ec2-protection-runtime-enabled/">guardduty-ec2-protection-runtime-enabled</a> <span class="muted mono">GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED</span></li>
       <li><a href="/rules/guardduty-ecs-protection-runtime-enabled/">guardduty-ecs-protection-runtime-enabled</a> <span class="muted mono">GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED</span></li>
       <li><a href="/rules/guardduty-malware-protection-enabled/">guardduty-malware-protection-enabled</a> <span class="muted mono">GUARDDUTY_MALWARE_PROTECTION_ENABLED</span></li>
       <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a> <span class="muted mono">GUARDDUTY_RDS_PROTECTION_ENABLED</span></li>
       <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a> <span class="muted mono">IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED</span></li>
       <li><a href="/rules/iam-policy-description/">iam-policy-description</a> <span class="muted mono">IAM_POLICY_DESCRIPTION</span></li>
+      <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a> <span class="muted mono">IAM_SERVER_CERTIFICATE_EXPIRATION_CHECK</span></li>
       <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a> <span class="muted mono">INSPECTOR_LAMBDA_CODE_SCAN_ENABLED</span></li>
       <li><a href="/rules/lambda-function-application-log-level-check/">lambda-function-application-log-level-check</a> <span class="muted mono">LAMBDA_FUNCTION_APPLICATION_LOG_LEVEL_CHECK</span></li>
       <li><a href="/rules/lambda-function-log-format-json/">lambda-function-log-format-json</a> <span class="muted mono">LAMBDA_FUNCTION_LOG_FORMAT_JSON</span></li>
       <li><a href="/rules/lambda-function-system-log-level-check/">lambda-function-system-log-level-check</a> <span class="muted mono">LAMBDA_FUNCTION_SYSTEM_LOG_LEVEL_CHECK</span></li>
+      <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a> <span class="muted mono">LAMBDA_FUNCTION_XRAY_ENABLED</span></li>
       <li><a href="/rules/netfw-deletion-protection-enabled/">netfw-deletion-protection-enabled</a> <span class="muted mono">NETFW_DELETION_PROTECTION_ENABLED</span></li>
       <li><a href="/rules/netfw-multi-az-enabled/">netfw-multi-az-enabled</a> <span class="muted mono">NETFW_MULTI_AZ_ENABLED</span></li>
       <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a> <span class="muted mono">NETFW_SUBNET_CHANGE_PROTECTION_ENABLED</span></li>
+      <li><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a> <span class="muted mono">VPC_PEERING_DNS_RESOLUTION_CHECK</span></li>
   </ul>
 </section>
 
 <section>
-  <h2>All rules (72)</h2>
+  <h2>All rules (84)</h2>
   <ul class="columns-2">
       <li><a href="/rules/alb-waf-enabled/">alb-waf-enabled</a></li>
       <li><a href="/rules/api-gw-associated-with-waf/">api-gw-associated-with-waf</a></li>
@@ -157,7 +161,9 @@
       <li><a href="/rules/cloudwatch-alarm-description/">cloudwatch-alarm-description</a></li>
       <li><a href="/rules/cloudwatch-log-group-encrypted/">cloudwatch-log-group-encrypted</a></li>
       <li><a href="/rules/cloudwatch-metric-stream-tagged/">cloudwatch-metric-stream-tagged</a></li>
+      <li><a href="/rules/cloud-trail-cloud-watch-logs-enabled/">cloud-trail-cloud-watch-logs-enabled</a></li>
       <li><a href="/rules/cloudtrail-enabled/">cloudtrail-enabled</a></li>
+      <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a></li>
       <li><a href="/rules/cloud-trail-log-file-validation-enabled/">cloud-trail-log-file-validation-enabled</a></li>
       <li><a href="/rules/cmk-backing-key-rotation-enabled/">cmk-backing-key-rotation-enabled</a></li>
       <li><a href="/rules/cognito-identity-pool-unauthenticated-logins/">cognito-identity-pool-unauthenticated-logins</a></li>
@@ -169,6 +175,7 @@
       <li><a href="/rules/cognito-user-pool-password-policy-check/">cognito-user-pool-password-policy-check</a></li>
       <li><a href="/rules/cognito-user-pool-tagged/">cognito-user-pool-tagged</a></li>
       <li><a href="/rules/cw-loggroup-retention-period-check/">cw-loggroup-retention-period-check</a></li>
+      <li><a href="/rules/event-data-store-cmk-encryption-enabled/">event-data-store-cmk-encryption-enabled</a></li>
       <li><a href="/rules/guardduty-ec2-protection-runtime-enabled/">guardduty-ec2-protection-runtime-enabled</a></li>
       <li><a href="/rules/guardduty-ecs-protection-runtime-enabled/">guardduty-ecs-protection-runtime-enabled</a></li>
       <li><a href="/rules/guardduty-eks-protection-audit-enabled/">guardduty-eks-protection-audit-enabled</a></li>
@@ -181,22 +188,29 @@
       <li><a href="/rules/guardduty-runtime-monitoring-enabled/">guardduty-runtime-monitoring-enabled</a></li>
       <li><a href="/rules/guardduty-s3-protection-enabled/">guardduty-s3-protection-enabled</a></li>
       <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a></li>
+      <li><a href="/rules/iam-no-inline-policy-check/">iam-no-inline-policy-check</a></li>
       <li><a href="/rules/iam-password-policy/">iam-password-policy</a></li>
       <li><a href="/rules/iam-policy-description/">iam-policy-description</a></li>
       <li><a href="/rules/iam-policy-no-statements-with-admin-access/">iam-policy-no-statements-with-admin-access</a></li>
+      <li><a href="/rules/iam-policy-no-statements-with-full-access/">iam-policy-no-statements-with-full-access</a></li>
       <li><a href="/rules/iam-root-access-key-check/">iam-root-access-key-check</a></li>
+      <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a></li>
       <li><a href="/rules/iam-user-mfa-enabled/">iam-user-mfa-enabled</a></li>
       <li><a href="/rules/iam-user-no-policies-check/">iam-user-no-policies-check</a></li>
       <li><a href="/rules/inspector-ec2-scan-enabled/">inspector-ec2-scan-enabled</a></li>
       <li><a href="/rules/inspector-ecr-scan-enabled/">inspector-ecr-scan-enabled</a></li>
       <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a></li>
       <li><a href="/rules/inspector-lambda-standard-scan-enabled/">inspector-lambda-standard-scan-enabled</a></li>
+      <li><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a></li>
       <li><a href="/rules/lambda-function-application-log-level-check/">lambda-function-application-log-level-check</a></li>
       <li><a href="/rules/lambda-function-log-format-json/">lambda-function-log-format-json</a></li>
+      <li><a href="/rules/lambda-function-public-access-prohibited/">lambda-function-public-access-prohibited</a></li>
       <li><a href="/rules/lambda-function-system-log-level-check/">lambda-function-system-log-level-check</a></li>
+      <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a></li>
       <li><a href="/rules/lambda-inside-vpc/">lambda-inside-vpc</a></li>
       <li><a href="/rules/macie-auto-sensitive-data-discovery-check/">macie-auto-sensitive-data-discovery-check</a></li>
       <li><a href="/rules/macie-status-check/">macie-status-check</a></li>
+      <li><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a></li>
       <li><a href="/rules/netfw-deletion-protection-enabled/">netfw-deletion-protection-enabled</a></li>
       <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a></li>
       <li><a href="/rules/netfw-multi-az-enabled/">netfw-multi-az-enabled</a></li>
@@ -206,9 +220,11 @@
       <li><a href="/rules/netfw-stateless-rule-group-not-empty/">netfw-stateless-rule-group-not-empty</a></li>
       <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a></li>
       <li><a href="/rules/securityhub-enabled/">securityhub-enabled</a></li>
+      <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a></li>
       <li><a href="/rules/vpc-default-security-group-closed/">vpc-default-security-group-closed</a></li>
       <li><a href="/rules/vpc-flow-logs-enabled/">vpc-flow-logs-enabled</a></li>
       <li><a href="/rules/vpc-network-acl-unused-check/">vpc-network-acl-unused-check</a></li>
+      <li><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a></li>
       <li><a href="/rules/vpc-sg-open-only-to-authorized-ports/">vpc-sg-open-only-to-authorized-ports</a></li>
       <li><a href="/rules/wafv2-logging-enabled/">wafv2-logging-enabled</a></li>
       <li><a href="/rules/wafv2-rulegroup-logging-enabled/">wafv2-rulegroup-logging-enabled</a></li>
@@ -218,7 +234,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

@@ -41,7 +41,7 @@
 <nav class="breadcrumb"><a href="/services/">Services</a> / <span>SageMaker</span></nav>
 <h1>SageMaker</h1>
 <p class="page-intro">All canonical AWS Config rules whose source identifier starts with <code>SageMaker</code>. Sorted by how widely each rule is reused across packs.</p>
-<p class="muted">20 rules.</p>
+<p class="muted">35 rules.</p>
 <details class="legend">
   <summary><span class="legend-chip">Column legend</span></summary>
   <div class="legend-card">
@@ -61,8 +61,11 @@
       <tr><td><a href="/rules/sagemaker-endpoint-configuration-kms-key-configured/">sagemaker-endpoint-configuration-kms-key-configured</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIGURATION_KMS_KEY_CONFIGURED</span></td><td>51</td></tr>
       <tr><td><a href="/rules/sagemaker-notebook-instance-kms-key-configured/">sagemaker-notebook-instance-kms-key-configured</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_KMS_KEY_CONFIGURED</span></td><td>51</td></tr>
       <tr><td><a href="/rules/sagemaker-app-image-config-tagged/">sagemaker-app-image-config-tagged</a> <span class="muted mono">SAGEMAKER_APP_IMAGE_CONFIG_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-data-quality-job-encrypt-in-transit/">sagemaker-data-quality-job-encrypt-in-transit</a> <span class="muted mono">SAGEMAKER_DATA_QUALITY_JOB_ENCRYPT_IN_TRANSIT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-data-quality-job-isolation/">sagemaker-data-quality-job-isolation</a> <span class="muted mono">SAGEMAKER_DATA_QUALITY_JOB_ISOLATION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a> <span class="muted mono">SAGEMAKER_DOMAIN_IN_VPC</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a> <span class="muted mono">SAGEMAKER_DOMAIN_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-endpoint-config-kms-key-required/">sagemaker-endpoint-config-kms-key-required</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIG_KMS_KEY_REQUIRED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-endpoint-config-prod-instance-count/">sagemaker-endpoint-config-prod-instance-count</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIG_PROD_INSTANCE_COUNT</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-featuregroup-description/">sagemaker-featuregroup-description</a> <span class="muted mono">SAGEMAKER_FEATUREGROUP_DESCRIPTION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-featuregroup-encryption-at-rest/">sagemaker-featuregroup-encryption-at-rest</a> <span class="muted mono">SAGEMAKER_FEATUREGROUP_ENCRYPTION_AT_REST</span></td><td>1</td></tr>
@@ -70,18 +73,30 @@
       <tr><td><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a> <span class="muted mono">SAGEMAKER_FEATURE_GROUP_TAGGED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-image-description/">sagemaker-image-description</a> <span class="muted mono">SAGEMAKER_IMAGE_DESCRIPTION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-image-tagged/">sagemaker-image-tagged</a> <span class="muted mono">SAGEMAKER_IMAGE_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-inferenceexperiment-tagged/">sagemaker-inferenceexperiment-tagged</a> <span class="muted mono">SAGEMAKER_INFERENCEEXPERIMENT_TAGGED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-inf-experiment-data-storage-kms-encrypted/">sagemaker-inf-experiment-data-storage-kms-encrypted</a> <span class="muted mono">SAGEMAKER_INF_EXPERIMENT_DATA_STORAGE_KMS_ENCRYPTED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-inf-experiment-instance-storage-kms-encrypted/">sagemaker-inf-experiment-instance-storage-kms-encrypted</a> <span class="muted mono">SAGEMAKER_INF_EXPERIMENT_INSTANCE_STORAGE_KMS_ENCRYPTED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-bias-job-encrypt-in-transit/">sagemaker-model-bias-job-encrypt-in-transit</a> <span class="muted mono">SAGEMAKER_MODEL_BIAS_JOB_ENCRYPT_IN_TRANSIT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-bias-job-isolation/">sagemaker-model-bias-job-isolation</a> <span class="muted mono">SAGEMAKER_MODEL_BIAS_JOB_ISOLATION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-explainability-job-encrypt-in-transit/">sagemaker-model-explainability-job-encrypt-in-transit</a> <span class="muted mono">SAGEMAKER_MODEL_EXPLAINABILITY_JOB_ENCRYPT_IN_TRANSIT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-explainability-job-network-isolation/">sagemaker-model-explainability-job-network-isolation</a> <span class="muted mono">SAGEMAKER_MODEL_EXPLAINABILITY_JOB_NETWORK_ISOLATION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a> <span class="muted mono">SAGEMAKER_MODEL_IN_VPC</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a> <span class="muted mono">SAGEMAKER_MODEL_ISOLATION_ENABLED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-model-multicontainer-private-registry/">sagemaker-model-multicontainer-private-registry</a> <span class="muted mono">SAGEMAKER_MODEL_MULTICONTAINER_PRIVATE_REGISTRY</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-model-private-registry-required/">sagemaker-model-private-registry-required</a> <span class="muted mono">SAGEMAKER_MODEL_PRIVATE_REGISTRY_REQUIRED</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-quality-job-definition-isolation/">sagemaker-model-quality-job-definition-isolation</a> <span class="muted mono">SAGEMAKER_MODEL_QUALITY_JOB_DEFINITION_ISOLATION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-model-quality-job-encrypt-in-transit/">sagemaker-model-quality-job-encrypt-in-transit</a> <span class="muted mono">SAGEMAKER_MODEL_QUALITY_JOB_ENCRYPT_IN_TRANSIT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-monitoring-schedule-isolation/">sagemaker-monitoring-schedule-isolation</a> <span class="muted mono">SAGEMAKER_MONITORING_SCHEDULE_ISOLATION</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-monitoring-schedule-traffic-encryption/">sagemaker-monitoring-schedule-traffic-encryption</a> <span class="muted mono">SAGEMAKER_MONITORING_SCHEDULE_TRAFFIC_ENCRYPTION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-notebook-instance-inside-vpc/">sagemaker-notebook-instance-inside-vpc</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_INSIDE_VPC</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-notebook-instance-platform-version/">sagemaker-notebook-instance-platform-version</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sagemaker-notebook-instance-root-access-check/">sagemaker-notebook-instance-root-access-check</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_ROOT_ACCESS_CHECK</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/sagemaker-notebook-instance-storage-vol-kms-encrypted/">sagemaker-notebook-instance-storage-vol-kms-encrypted</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_STORAGE_VOL_KMS_ENCRYPTED</span></td><td>1</td></tr>
   </tbody>
 </table>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

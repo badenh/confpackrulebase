@@ -41,7 +41,7 @@
 <nav class="breadcrumb"><a href="/services/">Services</a> / <span>EC2</span></nav>
 <h1>EC2</h1>
 <p class="page-intro">All canonical AWS Config rules whose source identifier starts with <code>EC2</code>. Sorted by how widely each rule is reused across packs.</p>
-<p class="muted">55 rules.</p>
+<p class="muted">57 rules.</p>
 <details class="legend">
   <summary><span class="legend-chip">Column legend</span></summary>
   <div class="legend-card">
@@ -69,23 +69,23 @@
       <tr><td><a href="/rules/ec2-instances-in-vpc/">ec2-instances-in-vpc</a> <span class="muted mono">INSTANCES_IN_VPC</span></td><td>52</td></tr>
       <tr><td><a href="/rules/ec2-instance-managed-by-systems-manager/">ec2-instance-managed-by-systems-manager</a> <span class="muted mono">EC2_INSTANCE_MANAGED_BY_SSM</span></td><td>49</td></tr>
       <tr><td><a href="/rules/ebs-in-backup-plan/">ebs-in-backup-plan</a> <span class="muted mono">EBS_IN_BACKUP_PLAN</span></td><td>44</td></tr>
+      <tr><td><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted mono">SUBNET_AUTO_ASSIGN_PUBLIC_IP_DISABLED</span></td><td>43</td></tr>
       <tr><td><a href="/rules/ec2-instance-profile-attached/">ec2-instance-profile-attached</a> <span class="muted mono">EC2_INSTANCE_PROFILE_ATTACHED</span></td><td>42</td></tr>
-      <tr><td><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a> <span class="muted mono">SUBNET_AUTO_ASSIGN_PUBLIC_IP_DISABLED</span></td><td>42</td></tr>
       <tr><td><a href="/rules/no-unrestricted-route-to-igw/">no-unrestricted-route-to-igw</a> <span class="muted mono">NO_UNRESTRICTED_ROUTE_TO_IGW</span></td><td>41</td></tr>
       <tr><td><a href="/rules/ec2-volume-inuse-check/">ec2-volume-inuse-check</a> <span class="muted mono">EC2_VOLUME_INUSE_CHECK</span></td><td>40</td></tr>
       <tr><td><a href="/rules/ec2-stopped-instance/">ec2-stopped-instance</a> <span class="muted mono">EC2_STOPPED_INSTANCE</span></td><td>39</td></tr>
       <tr><td><a href="/rules/ec2-imdsv2-check/">ec2-imdsv2-check</a> <span class="muted mono">EC2_IMDSV2_CHECK</span></td><td>36</td></tr>
       <tr><td><a href="/rules/vpc-vpn-2-tunnels-up/">vpc-vpn-2-tunnels-up</a> <span class="muted mono">VPC_VPN_2_TUNNELS_UP</span></td><td>35</td></tr>
       <tr><td><a href="/rules/ebs-optimized-instance/">ebs-optimized-instance</a> <span class="muted mono">EBS_OPTIMIZED_INSTANCE</span></td><td>32</td></tr>
+      <tr><td><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted mono">INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY</span></td><td>30</td></tr>
       <tr><td><a href="/rules/ec2-resources-protected-by-backup-plan/">ec2-resources-protected-by-backup-plan</a> <span class="muted mono">EC2_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>29</td></tr>
-      <tr><td><a href="/rules/internet-gateway-authorized-vpc-only/">internet-gateway-authorized-vpc-only</a> <span class="muted mono">INTERNET_GATEWAY_AUTHORIZED_VPC_ONLY</span></td><td>29</td></tr>
       <tr><td><a href="/rules/ec2-instance-detailed-monitoring-enabled/">ec2-instance-detailed-monitoring-enabled</a> <span class="muted mono">EC2_INSTANCE_DETAILED_MONITORING_ENABLED</span></td><td>28</td></tr>
       <tr><td><a href="/rules/eip-attached/">eip-attached</a> <span class="muted mono">EIP_ATTACHED</span></td><td>23</td></tr>
       <tr><td><a href="/rules/vpc-network-acl-unused-check/">vpc-network-acl-unused-check</a> <span class="muted mono">VPC_NETWORK_ACL_UNUSED_CHECK</span></td><td>23</td></tr>
       <tr><td><a href="/rules/ebs-resources-protected-by-backup-plan/">ebs-resources-protected-by-backup-plan</a> <span class="muted mono">EBS_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>14</td></tr>
       <tr><td><a href="/rules/ec2-security-group-attached-to-eni-periodic/">ec2-security-group-attached-to-eni-periodic</a> <span class="muted mono">EC2_SECURITY_GROUP_ATTACHED_TO_ENI_PERIODIC</span></td><td>9</td></tr>
+      <tr><td><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted mono">NACL_NO_UNRESTRICTED_SSH_RDP</span></td><td>8</td></tr>
       <tr><td><a href="/rules/ec2-instance-multiple-eni-check/">ec2-instance-multiple-eni-check</a> <span class="muted mono">EC2_INSTANCE_MULTIPLE_ENI_CHECK</span></td><td>7</td></tr>
-      <tr><td><a href="/rules/nacl-no-unrestricted-ssh-rdp/">nacl-no-unrestricted-ssh-rdp</a> <span class="muted mono">NACL_NO_UNRESTRICTED_SSH_RDP</span></td><td>7</td></tr>
       <tr><td><a href="/rules/ec2-no-amazon-key-pair/">ec2-no-amazon-key-pair</a> <span class="muted mono">EC2_NO_AMAZON_KEY_PAIR</span></td><td>6</td></tr>
       <tr><td><a href="/rules/ec2-security-group-attached-to-eni/">ec2-security-group-attached-to-eni</a> <span class="muted mono">EC2_SECURITY_GROUP_ATTACHED_TO_ENI</span></td><td>6</td></tr>
       <tr><td><a href="/rules/ec2-token-hop-limit-check/">ec2-token-hop-limit-check</a> <span class="muted mono">EC2_TOKEN_HOP_LIMIT_CHECK</span></td><td>5</td></tr>
@@ -98,6 +98,7 @@
       <tr><td><a href="/rules/desired-instance-tenancy/">desired-instance-tenancy</a> <span class="muted mono">DESIRED_INSTANCE_TENANCY</span></td><td>1</td></tr>
       <tr><td><a href="/rules/desired-instance-type/">desired-instance-type</a> <span class="muted mono">DESIRED_INSTANCE_TYPE</span></td><td>1</td></tr>
       <tr><td><a href="/rules/ebs-resources-in-logically-air-gapped-vault-1985/">ebs-resources-in-logically-air-gapped-vault-1985</a> <span class="muted mono">EBS_RESOURCES_IN_LOGICALLY_AIR_GAPPED_VAULT</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/ebs-snapshot-block-public-access/">ebs-snapshot-block-public-access</a> <span class="muted mono">EBS_SNAPSHOT_BLOCK_PUBLIC_ACCESS</span></td><td>1</td></tr>
       <tr><td><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a> <span class="muted mono">EC2_CAPACITY_RESERVATION_TAGGED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a> <span class="muted mono">EC2_DHCP_OPTIONS_TAGGED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/ec2-enis-source-destination-check-enabled/">ec2-enis-source-destination-check-enabled</a> <span class="muted mono">EC2_ENIS_SOURCE_DESTINATION_CHECK_ENABLED</span></td><td>1</td></tr>
@@ -111,12 +112,13 @@
       <tr><td><a href="/rules/ec2-transit-gateway-auto-vpc-attach-disabled/">ec2-transit-gateway-auto-vpc-attach-disabled</a> <span class="muted mono">EC2_TRANSIT_GATEWAY_AUTO_VPC_ATTACH_DISABLED</span></td><td>1</td></tr>
       <tr><td><a href="/rules/configruleforvolumetags/">ConfigRuleForVolumeTags</a> <span class="muted mono">REQUIRED_TAGS</span></td><td>1</td></tr>
       <tr><td><a href="/rules/virtualmachine-resources-protected-by-backup-plan/">virtualmachine-resources-protected-by-backup-plan</a> <span class="muted mono">VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN</span></td><td>1</td></tr>
+      <tr><td><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a> <span class="muted mono">VPC_PEERING_DNS_RESOLUTION_CHECK</span></td><td>1</td></tr>
       <tr><td><a href="/rules/sire-ia-ra-vpc-sg-port-restriction-check/">sire-ia-ra-vpc-sg-port-restriction-check</a> <span class="muted mono">VPC_SG_PORT_RESTRICTION_CHECK</span></td><td>1</td></tr>
   </tbody>
 </table>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

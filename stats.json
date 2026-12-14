@@ -1,15 +1,15 @@
 {
-  "run_id": "2026-12-07T02-12-22Z",
-  "generated_at": "2026-12-07T02:12:22.350545+00:00",
+  "run_id": "2026-12-14T09-18-09Z",
+  "generated_at": "2026-12-14T09:18:09.781434+00:00",
   "totals": {
-    "rules": 421,
-    "variants": 510,
+    "rules": 474,
+    "variants": 566,
     "packs": 121
   },
   "owner_breakdown": {
-    "AWS": 421
+    "AWS": 474
   },
-  "framework_specific_count": 117,
+  "framework_specific_count": 159,
   "top_by_usage": [
     {
       "source_identifier": "S3_BUCKET_PUBLIC_READ_PROHIBITED",
@@ -24,7 +24,7 @@
     {
       "source_identifier": "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED",
       "canonical_rule_name": "cloud-trail-cloud-watch-logs-enabled",
-      "n_packs": 67
+      "n_packs": 68
     },
     {
       "source_identifier": "S3_BUCKET_LOGGING_ENABLED",
@@ -87,6 +87,11 @@
       "n_packs": 60
     },
     {
+      "source_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
+      "canonical_rule_name": "cloud-trail-encryption-enabled",
+      "n_packs": 59
+    },
+    {
       "source_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
       "canonical_rule_name": "iam-user-unused-credentials-check",
       "n_packs": 59
@@ -117,24 +122,19 @@
       "n_packs": 58
     },
     {
-      "source_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
-      "canonical_rule_name": "cloud-trail-encryption-enabled",
+      "source_identifier": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
+      "canonical_rule_name": "ebs-snapshot-public-restorable-check",
       "n_packs": 58
     },
     {
-      "source_identifier": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
-      "canonical_rule_name": "ebs-snapshot-public-restorable-check",
+      "source_identifier": "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED",
+      "canonical_rule_name": "lambda-function-public-access-prohibited",
       "n_packs": 58
     },
     {
       "source_identifier": "RDS_STORAGE_ENCRYPTED",
       "canonical_rule_name": "rds-storage-encrypted",
       "n_packs": 58
-    },
-    {
-      "source_identifier": "API_GW_EXECUTION_LOGGING_ENABLED",
-      "canonical_rule_name": "api-gw-execution-logging-enabled",
-      "n_packs": 57
     }
   ],
   "resource_type_coverage": [
@@ -577,6 +577,10 @@
       "n_rules": 128
     },
     {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
+      "n_rules": 128
+    },
+    {
       "pack_id": "Operational-Best-Practices-for-AWS-Well-Architected-Security-Pillar.yaml",
       "n_rules": 127
     },
@@ -605,6 +609,10 @@
       "n_rules": 126
     },
     {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
+      "n_rules": 126
+    },
+    {
       "pack_id": "Operational-Best-Practices-for-FedRAMP-HighPart1.yaml",
       "n_rules": 125
     },
@@ -618,10 +626,6 @@
     },
     {
       "pack_id": "Operational-Best-Practices-for-NCSC-CAF.yaml",
-      "n_rules": 122
-    },
-    {
-      "pack_id": "Security-and-Governance-Best-Practices-for-Self-Hosted-AI-ML.yaml",
       "n_rules": 122
     },
     {
@@ -673,6 +677,10 @@
       "n_rules": 107
     },
     {
+      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
+      "n_rules": 106
+    },
+    {
       "pack_id": "Operational-Best-Practices-for-PCI-DSS-v4.0-excluding-global-resourcetypes.yaml",
       "n_rules": 99
     },
@@ -689,10 +697,6 @@
       "n_rules": 91
     },
     {
-      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-SageMaker-AI.yaml",
-      "n_rules": 91
-    },
-    {
       "pack_id": "Operational-Best-Practices-for-GxP-EU-Annex-11.yaml",
       "n_rules": 86
     },
@@ -701,12 +705,8 @@
       "n_rules": 84
     },
     {
-      "pack_id": "Security-and-Governance-Best-Practices-for-Amazon-Bedrock.yaml",
-      "n_rules": 76
-    },
-    {
       "pack_id": "Security-and-Governance-Best-Practices-for-AI-ML-Supporting-Infrastructure.yaml",
-      "n_rules": 72
+      "n_rules": 84
     },
     {
       "pack_id": "Operational-Best-Practices-for-CMMC-2.0-Level-1.yaml",
@@ -983,9 +983,9 @@
   ],
   "churn_30d": {
     "window_days": 30,
-    "added": 421,
+    "added": 474,
     "removed": 0,
-    "modified": 0,
+    "modified": 16,
     "series": [
       {
         "run_id": "2026-11-26T00-46-07Z",
@@ -1100,8 +1100,14 @@
         "added": 0,
         "removed": 0,
         "modified": 0
+      },
+      {
+        "run_id": "2026-12-14T09-18-09Z",
+        "added": 53,
+        "removed": 0,
+        "modified": 16
       }
     ]
   },
-  "n_runs_recorded": 19
+  "n_runs_recorded": 20
 }

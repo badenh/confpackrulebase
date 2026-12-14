@@ -43,10 +43,10 @@
 
 <section class="grid cards">
   <a class="card" href="#duplicate-packs"><div class="k">Duplicate packs</div><div class="v">5</div></a>
-  <a class="card" href="#rules-missing-description"><div class="k">YAML description missing</div><div class="v">276 <span class="pct">65.6%</span></div></a>
+  <a class="card" href="#rules-missing-description"><div class="k">YAML description missing</div><div class="v">329 <span class="pct">69.4%</span></div></a>
   <a class="card" href="#packs-missing-docs"><div class="k">AWS docs missing</div><div class="v">15 <span class="pct">12.4%</span></div></a>
-  <a class="card" href="#process-check"><div class="k">PROCESS_CHECK controls</div><div class="v">37 <span class="pct">8.8%</span></div></a>
-  <a class="card" href="#name-variant-drift"><div class="k">Name variant drift</div><div class="v">46</div></a>
+  <a class="card" href="#process-check"><div class="k">PROCESS_CHECK controls</div><div class="v">37 <span class="pct">7.8%</span></div></a>
+  <a class="card" href="#name-variant-drift"><div class="k">Name variant drift</div><div class="v">49</div></a>
 </section>
 
 <nav class="page-toc" aria-label="On this page">
@@ -126,7 +126,7 @@
 
 
 <section>
-  <h2 id="rules-missing-description">Rules missing description (276)</h2>
+  <h2 id="rules-missing-description">Rules missing description (329)</h2>
   <p class="muted">The pack yaml does not set the <code>Description</code> field for these rules. An authoritative description usually exists on the corresponding AWS Config managed-rule reference page — it could be backfilled from there. This site reports the catalog's <em>current state</em> as observed, without applying hygiene patches.</p>
   <ul class="columns-2">
       <li><a href="/rules/acm-certificate-rsa-check/">acm-certificate-rsa-check</a></li>
@@ -135,6 +135,9 @@
       <li><a href="/rules/alb-http-drop-invalid-header-enabled/">alb-http-drop-invalid-header-enabled</a></li>
       <li><a href="/rules/alb-listener-tagged/">alb-listener-tagged</a></li>
       <li><a href="/rules/alb-tagged/">alb-tagged</a></li>
+      <li><a href="/rules/apigatewayv2-integration-private-https-enabled/">apigatewayv2-integration-private-https-enabled</a></li>
+      <li><a href="/rules/apigateway-domain-name-tls-check/">apigateway-domain-name-tls-check</a></li>
+      <li><a href="/rules/apigateway-stage-access-logs-enabled/">apigateway-stage-access-logs-enabled</a></li>
       <li><a href="/rules/api-gwv2-access-logs-enabled/">api-gwv2-access-logs-enabled</a></li>
       <li><a href="/rules/api-gwv2-authorization-type-configured/">api-gwv2-authorization-type-configured</a></li>
       <li><a href="/rules/api-gw-endpoint-type-check/">api-gw-endpoint-type-check</a></li>
@@ -154,6 +157,7 @@
       <li><a href="/rules/athena-workgroup-enforce-workgroup-configuration/">athena-workgroup-enforce-workgroup-configuration</a></li>
       <li><a href="/rules/athena-workgroup-engine-version-auto-upgrade/">athena-workgroup-engine-version-auto-upgrade</a></li>
       <li><a href="/rules/athena-workgroup-logging-enabled/">athena-workgroup-logging-enabled</a></li>
+      <li><a href="/rules/aurora-global-database-encryption-at-rest/">aurora-global-database-encryption-at-rest</a></li>
       <li><a href="/rules/aurora-resources-in-logically-air-gapped-vault-1985/">aurora-resources-in-logically-air-gapped-vault-1985</a></li>
       <li><a href="/rules/aurora-resources-protected-by-backup-plan/">aurora-resources-protected-by-backup-plan</a></li>
       <li><a href="/rules/autoscaling-capacity-rebalancing/">autoscaling-capacity-rebalancing</a></li>
@@ -168,9 +172,15 @@
       <li><a href="/rules/backup-recovery-point-manual-deletion-disabled/">backup-recovery-point-manual-deletion-disabled</a></li>
       <li><a href="/rules/backup-recovery-point-minimum-retention-check/">backup-recovery-point-minimum-retention-check</a></li>
       <li><a href="/rules/beanstalk-enhanced-health-reporting-enabled/">beanstalk-enhanced-health-reporting-enabled</a></li>
+      <li><a href="/rules/bedrockagentcore-browsercustom-network-mode-not-public/">bedrockagentcore-browsercustom-network-mode-not-public</a></li>
+      <li><a href="/rules/bedrockagentcore-browsercustom-recording-enabled/">bedrockagentcore-browsercustom-recording-enabled</a></li>
+      <li><a href="/rules/bedrockagentcore-codeinterpreter-networkmode-check/">bedrockagentcore-codeinterpreter-networkmode-check</a></li>
       <li><a href="/rules/bedrockagentcore-gateway-authorizer-enabled/">bedrockagentcore-gateway-authorizer-enabled</a></li>
+      <li><a href="/rules/bedrockagentcore-gateway-encryption-enabled/">bedrockagentcore-gateway-encryption-enabled</a></li>
       <li><a href="/rules/bedrockagentcore-runtime-private-network-required/">bedrockagentcore-runtime-private-network-required</a></li>
       <li><a href="/rules/bedrock-agentcore-memory-encryption-enabled/">bedrock-agentcore-memory-encryption-enabled</a></li>
+      <li><a href="/rules/bedrock-agentcore-memory-event-expiry-duration/">bedrock-agentcore-memory-event-expiry-duration</a></li>
+      <li><a href="/rules/bedrock-data-source-encryption-enabled/">bedrock-data-source-encryption-enabled</a></li>
       <li><a href="/rules/clb-desync-mode-check/">clb-desync-mode-check</a></li>
       <li><a href="/rules/clb-multiple-az/">clb-multiple-az</a></li>
       <li><a href="/rules/cloudformation-stack-notification-check/">cloudformation-stack-notification-check</a></li>
@@ -227,6 +237,7 @@
       <li><a href="/rules/ebs-optimized-instance/">ebs-optimized-instance</a></li>
       <li><a href="/rules/ebs-resources-in-logically-air-gapped-vault-1985/">ebs-resources-in-logically-air-gapped-vault-1985</a></li>
       <li><a href="/rules/ebs-resources-protected-by-backup-plan/">ebs-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/ebs-snapshot-block-public-access/">ebs-snapshot-block-public-access</a></li>
       <li><a href="/rules/ec2-capacity-reservation-tagged/">ec2-capacity-reservation-tagged</a></li>
       <li><a href="/rules/ec2-client-vpn-not-authorize-all/">ec2-client-vpn-not-authorize-all</a></li>
       <li><a href="/rules/ec2-dhcp-options-tagged/">ec2-dhcp-options-tagged</a></li>
@@ -248,16 +259,22 @@
       <li><a href="/rules/ecr-private-tag-immutability-enabled/">ecr-private-tag-immutability-enabled</a></li>
       <li><a href="/rules/ecr-repository-cmk-encryption-enabled/">ecr-repository-cmk-encryption-enabled</a></li>
       <li><a href="/rules/ecr-repository-tagged/">ecr-repository-tagged</a></li>
+      <li><a href="/rules/ecs-awsvpc-networking-enabled/">ecs-awsvpc-networking-enabled</a></li>
       <li><a href="/rules/ecs-container-insights-enabled/">ecs-container-insights-enabled</a></li>
       <li><a href="/rules/ecs-fargate-latest-platform-version/">ecs-fargate-latest-platform-version</a></li>
       <li><a href="/rules/ecs-no-environment-secrets/">ecs-no-environment-secrets</a></li>
+      <li><a href="/rules/ecs-task-definition-efs-encryption-enabled/">ecs-task-definition-efs-encryption-enabled</a></li>
       <li><a href="/rules/ecs-task-definition-log-configuration/">ecs-task-definition-log-configuration</a></li>
       <li><a href="/rules/ecs-task-definition-memory-hard-limit/">ecs-task-definition-memory-hard-limit</a></li>
+      <li><a href="/rules/ecs-task-definition-network-mode-not-host/">ecs-task-definition-network-mode-not-host</a></li>
       <li><a href="/rules/ecs-task-definition-nonroot-user/">ecs-task-definition-nonroot-user</a></li>
       <li><a href="/rules/ecs-task-definition-pid-mode-check/">ecs-task-definition-pid-mode-check</a></li>
       <li><a href="/rules/ecs-task-definition-user-for-host-mode-check/">ecs-task-definition-user-for-host-mode-check</a></li>
+      <li><a href="/rules/ecs-task-definition-windows-user-non-admin/">ecs-task-definition-windows-user-non-admin</a></li>
       <li><a href="/rules/efs-access-point-enforce-root-directory/">efs-access-point-enforce-root-directory</a></li>
       <li><a href="/rules/efs-access-point-enforce-user-identity/">efs-access-point-enforce-user-identity</a></li>
+      <li><a href="/rules/efs-automatic-backups-enabled/">efs-automatic-backups-enabled</a></li>
+      <li><a href="/rules/efs-mount-target-public-accessible/">efs-mount-target-public-accessible</a></li>
       <li><a href="/rules/efs-resources-in-logically-air-gapped-vault-1985/">efs-resources-in-logically-air-gapped-vault-1985</a></li>
       <li><a href="/rules/efs-resources-protected-by-backup-plan/">efs-resources-protected-by-backup-plan</a></li>
       <li><a href="/rules/eip-attached/">eip-attached</a></li>
@@ -277,6 +294,9 @@
       <li><a href="/rules/elb-predefined-security-policy-ssl-check/">elb-predefined-security-policy-ssl-check</a></li>
       <li><a href="/rules/emr-block-public-access/">emr-block-public-access</a></li>
       <li><a href="/rules/emr-kerberos-enabled/">emr-kerberos-enabled</a></li>
+      <li><a href="/rules/emr-security-configuration-encryption-rest/">emr-security-configuration-encryption-rest</a></li>
+      <li><a href="/rules/emr-security-configuration-encryption-transit/">emr-security-configuration-encryption-transit</a></li>
+      <li><a href="/rules/event-data-store-cmk-encryption-enabled/">event-data-store-cmk-encryption-enabled</a></li>
       <li><a href="/rules/frauddetector-entity-type-tagged/">frauddetector-entity-type-tagged</a></li>
       <li><a href="/rules/frauddetector-label-tagged/">frauddetector-label-tagged</a></li>
       <li><a href="/rules/frauddetector-outcome-tagged/">frauddetector-outcome-tagged</a></li>
@@ -293,6 +313,7 @@
       <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a></li>
       <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a></li>
       <li><a href="/rules/iam-policy-description/">iam-policy-description</a></li>
+      <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a></li>
       <li><a href="/rules/inspector-ec2-scan-enabled/">inspector-ec2-scan-enabled</a></li>
       <li><a href="/rules/inspector-ecr-scan-enabled/">inspector-ecr-scan-enabled</a></li>
       <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a></li>
@@ -304,9 +325,11 @@
       <li><a href="/rules/lambda-function-log-format-json/">lambda-function-log-format-json</a></li>
       <li><a href="/rules/lambda-function-settings-check/">lambda-function-settings-check</a></li>
       <li><a href="/rules/lambda-function-system-log-level-check/">lambda-function-system-log-level-check</a></li>
+      <li><a href="/rules/lambda-function-xray-enabled/">lambda-function-xray-enabled</a></li>
       <li><a href="/rules/lambda-vpc-multi-az-check/">lambda-vpc-multi-az-check</a></li>
       <li><a href="/rules/macie-auto-sensitive-data-discovery-check/">macie-auto-sensitive-data-discovery-check</a></li>
       <li><a href="/rules/macie-status-check/">macie-status-check</a></li>
+      <li><a href="/rules/mariadb-publish-logs-to-cloudwatch-logs/">mariadb-publish-logs-to-cloudwatch-logs</a></li>
       <li><a href="/rules/mq-cloudwatch-audit-logging-enabled/">mq-cloudwatch-audit-logging-enabled</a></li>
       <li><a href="/rules/mq-cloudwatch-audit-log-enabled/">mq-cloudwatch-audit-log-enabled</a></li>
       <li><a href="/rules/msk-in-cluster-node-require-tls/">msk-in-cluster-node-require-tls</a></li>
@@ -318,6 +341,7 @@
       <li><a href="/rules/neptune-cluster-iam-database-authentication/">neptune-cluster-iam-database-authentication</a></li>
       <li><a href="/rules/neptune-cluster-multi-az-enabled/">neptune-cluster-multi-az-enabled</a></li>
       <li><a href="/rules/neptune-cluster-snapshot-encrypted/">neptune-cluster-snapshot-encrypted</a></li>
+      <li><a href="/rules/neptune-cluster-snapshot-iam-database-auth-enabled/">neptune-cluster-snapshot-iam-database-auth-enabled</a></li>
       <li><a href="/rules/neptune-cluster-snapshot-public-encrypted/">neptune-cluster-snapshot-public-encrypted</a></li>
       <li><a href="/rules/netfw-deletion-protection-enabled/">netfw-deletion-protection-enabled</a></li>
       <li><a href="/rules/netfw-logging-enabled/">netfw-logging-enabled</a></li>
@@ -340,6 +364,10 @@
       <li><a href="/rules/opensearch-logs-to-cloudwatch/">opensearch-logs-to-cloudwatch</a></li>
       <li><a href="/rules/opensearch-primary-node-fault-tolerance/">opensearch-primary-node-fault-tolerance</a></li>
       <li><a href="/rules/opensearch-update-check/">opensearch-update-check</a></li>
+      <li><a href="/rules/rds-aurora-mysql-audit-logging-enabled/">rds-aurora-mysql-audit-logging-enabled</a></li>
+      <li><a href="/rules/rds-aurora-postgresql-logs-to-cloudwatch/">rds-aurora-postgresql-logs-to-cloudwatch</a></li>
+      <li><a href="/rules/rds-cluster-auto-minor-version-upgrade-enable/">rds-cluster-auto-minor-version-upgrade-enable</a></li>
+      <li><a href="/rules/rds-cluster-backup-retention-check/">rds-cluster-backup-retention-check</a></li>
       <li><a href="/rules/rds-cluster-default-admin-check/">rds-cluster-default-admin-check</a></li>
       <li><a href="/rules/rds-cluster-encrypted-at-rest/">rds-cluster-encrypted-at-rest</a></li>
       <li><a href="/rules/rds-cluster-iam-authentication-enabled/">rds-cluster-iam-authentication-enabled</a></li>
@@ -347,10 +375,16 @@
       <li><a href="/rules/rds-enhanced-monitoring-enabled/">rds-enhanced-monitoring-enabled</a></li>
       <li><a href="/rules/rds-instance-default-admin-check/">rds-instance-default-admin-check</a></li>
       <li><a href="/rules/rds-instance-iam-authentication-enabled/">rds-instance-iam-authentication-enabled</a></li>
+      <li><a href="/rules/rds-instance-subnet-igw-check/">rds-instance-subnet-igw-check</a></li>
       <li><a href="/rules/rds-last-backup-recovery-point-created/">rds-last-backup-recovery-point-created</a></li>
-      <li><a href="/rules/rds-mysql-instance-encrypted-in-transit-1984/">rds-mysql-instance-encrypted-in-transit-1984</a></li>
-      <li><a href="/rules/rds-postgres-instance-encrypted-in-transit-1984/">rds-postgres-instance-encrypted-in-transit-1984</a></li>
+      <li><a href="/rules/rds-mariadb-instance-encrypted-in-transit/">rds-mariadb-instance-encrypted-in-transit</a></li>
+      <li><a href="/rules/rds-mysql-instance-encrypted-in-transit/">rds-mysql-instance-encrypted-in-transit</a></li>
+      <li><a href="/rules/rds-postgresql-logs-to-cloudwatch/">rds-postgresql-logs-to-cloudwatch</a></li>
+      <li><a href="/rules/rds-postgres-instance-encrypted-in-transit/">rds-postgres-instance-encrypted-in-transit</a></li>
+      <li><a href="/rules/rds-proxy-tls-encryption/">rds-proxy-tls-encryption</a></li>
       <li><a href="/rules/rds-resources-protected-by-backup-plan/">rds-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/rds-sqlserver-encrypted-in-transit/">rds-sqlserver-encrypted-in-transit</a></li>
+      <li><a href="/rules/rds-sql-server-logs-to-cloudwatch/">rds-sql-server-logs-to-cloudwatch</a></li>
       <li><a href="/rules/redshift-audit-logging-enabled/">redshift-audit-logging-enabled</a></li>
       <li><a href="/rules/redshift-cluster-kms-enabled/">redshift-cluster-kms-enabled</a></li>
       <li><a href="/rules/redshift-default-admin-check/">redshift-default-admin-check</a></li>
@@ -369,8 +403,11 @@
       <li><a href="/rules/s3-resources-protected-by-backup-plan/">s3-resources-protected-by-backup-plan</a></li>
       <li><a href="/rules/s3-version-lifecycle-policy-check/">s3-version-lifecycle-policy-check</a></li>
       <li><a href="/rules/sagemaker-app-image-config-tagged/">sagemaker-app-image-config-tagged</a></li>
+      <li><a href="/rules/sagemaker-data-quality-job-encrypt-in-transit/">sagemaker-data-quality-job-encrypt-in-transit</a></li>
+      <li><a href="/rules/sagemaker-data-quality-job-isolation/">sagemaker-data-quality-job-isolation</a></li>
       <li><a href="/rules/sagemaker-domain-in-vpc/">sagemaker-domain-in-vpc</a></li>
       <li><a href="/rules/sagemaker-domain-tagged/">sagemaker-domain-tagged</a></li>
+      <li><a href="/rules/sagemaker-endpoint-config-kms-key-required/">sagemaker-endpoint-config-kms-key-required</a></li>
       <li><a href="/rules/sagemaker-endpoint-config-prod-instance-count/">sagemaker-endpoint-config-prod-instance-count</a></li>
       <li><a href="/rules/sagemaker-featuregroup-description/">sagemaker-featuregroup-description</a></li>
       <li><a href="/rules/sagemaker-featuregroup-encryption-at-rest/">sagemaker-featuregroup-encryption-at-rest</a></li>
@@ -378,22 +415,38 @@
       <li><a href="/rules/sagemaker-feature-group-tagged/">sagemaker-feature-group-tagged</a></li>
       <li><a href="/rules/sagemaker-image-description/">sagemaker-image-description</a></li>
       <li><a href="/rules/sagemaker-image-tagged/">sagemaker-image-tagged</a></li>
+      <li><a href="/rules/sagemaker-inferenceexperiment-tagged/">sagemaker-inferenceexperiment-tagged</a></li>
+      <li><a href="/rules/sagemaker-inf-experiment-data-storage-kms-encrypted/">sagemaker-inf-experiment-data-storage-kms-encrypted</a></li>
+      <li><a href="/rules/sagemaker-inf-experiment-instance-storage-kms-encrypted/">sagemaker-inf-experiment-instance-storage-kms-encrypted</a></li>
+      <li><a href="/rules/sagemaker-model-bias-job-encrypt-in-transit/">sagemaker-model-bias-job-encrypt-in-transit</a></li>
+      <li><a href="/rules/sagemaker-model-bias-job-isolation/">sagemaker-model-bias-job-isolation</a></li>
+      <li><a href="/rules/sagemaker-model-explainability-job-encrypt-in-transit/">sagemaker-model-explainability-job-encrypt-in-transit</a></li>
+      <li><a href="/rules/sagemaker-model-explainability-job-network-isolation/">sagemaker-model-explainability-job-network-isolation</a></li>
       <li><a href="/rules/sagemaker-model-in-vpc/">sagemaker-model-in-vpc</a></li>
       <li><a href="/rules/sagemaker-model-isolation-enabled/">sagemaker-model-isolation-enabled</a></li>
       <li><a href="/rules/sagemaker-model-multicontainer-private-registry/">sagemaker-model-multicontainer-private-registry</a></li>
       <li><a href="/rules/sagemaker-model-private-registry-required/">sagemaker-model-private-registry-required</a></li>
+      <li><a href="/rules/sagemaker-model-quality-job-definition-isolation/">sagemaker-model-quality-job-definition-isolation</a></li>
+      <li><a href="/rules/sagemaker-model-quality-job-encrypt-in-transit/">sagemaker-model-quality-job-encrypt-in-transit</a></li>
+      <li><a href="/rules/sagemaker-monitoring-schedule-isolation/">sagemaker-monitoring-schedule-isolation</a></li>
+      <li><a href="/rules/sagemaker-monitoring-schedule-traffic-encryption/">sagemaker-monitoring-schedule-traffic-encryption</a></li>
       <li><a href="/rules/sagemaker-notebook-instance-inside-vpc/">sagemaker-notebook-instance-inside-vpc</a></li>
       <li><a href="/rules/sagemaker-notebook-instance-platform-version/">sagemaker-notebook-instance-platform-version</a></li>
       <li><a href="/rules/sagemaker-notebook-instance-root-access-check/">sagemaker-notebook-instance-root-access-check</a></li>
+      <li><a href="/rules/sagemaker-notebook-instance-storage-vol-kms-encrypted/">sagemaker-notebook-instance-storage-vol-kms-encrypted</a></li>
       <li><a href="/rules/security-account-information-provided/">security-account-information-provided</a></li>
       <li><a href="/rules/service-catalog-shared-within-organization/">service-catalog-shared-within-organization</a></li>
       <li><a href="/rules/service-vpc-endpoint-enabled/">service-vpc-endpoint-enabled</a></li>
       <li><a href="/rules/shield-drt-access/">shield-drt-access</a></li>
+      <li><a href="/rules/sns-topic-no-public-access/">sns-topic-no-public-access</a></li>
       <li><a href="/rules/sqs-queue-dlq-check/">sqs-queue-dlq-check</a></li>
+      <li><a href="/rules/sqs-queue-no-public-access/">sqs-queue-no-public-access</a></li>
+      <li><a href="/rules/sqs-queue-policy-full-access-check/">sqs-queue-policy-full-access-check</a></li>
       <li><a href="/rules/step-functions-state-machine-logging-enabled/">step-functions-state-machine-logging-enabled</a></li>
       <li><a href="/rules/subnet-auto-assign-public-ip-disabled/">subnet-auto-assign-public-ip-disabled</a></li>
       <li><a href="/rules/transfer-family-server-no-ftp/">transfer-family-server-no-ftp</a></li>
       <li><a href="/rules/virtualmachine-resources-protected-by-backup-plan/">virtualmachine-resources-protected-by-backup-plan</a></li>
+      <li><a href="/rules/vpc-peering-dns-resolution-check/">vpc-peering-dns-resolution-check</a></li>
       <li><a href="/rules/vpc-vpn-2-tunnels-up/">vpc-vpn-2-tunnels-up</a></li>
       <li><a href="/rules/wafv2-rulegroup-logging-enabled/">wafv2-rulegroup-logging-enabled</a></li>
       <li><a href="/rules/wafv2-rulegroup-not-empty/">wafv2-rulegroup-not-empty</a></li>
@@ -454,7 +507,7 @@
 </section>
 
 <section>
-  <h2 id="name-variant-drift">Name variant drift (46)</h2>
+  <h2 id="name-variant-drift">Name variant drift (49)</h2>
   <p class="muted">Rules carrying multiple ConfigRuleName values across packs (CamelCase vs kebab-case, service suffix drift).</p>
   <p class="muted"><strong>Note:</strong> a <code>V2</code> / <code>v2</code> token in a name does not indicate drift — it marks a distinct AWS service lifecycle (e.g. WAF vs WAFv2, ApiGateway vs ApiGatewayV2, ElasticLoadBalancing vs ElasticLoadBalancingV2). Each V2 service has its own SourceIdentifier namespace and is not the same rule under a different name.</p>
   <details class="legend">
@@ -589,6 +642,14 @@
           <td><code>neptune-cluster-snapshot-public-encrypted</code> · <code>neptune-cluster-snapshot-public-prohibited</code></td>
         </tr>
         <tr>
+          <td class="mono">RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT</td>
+          <td><code>rds-mysql-instance-encrypted-in-transit</code> · <code>rds-mysql-instance-encrypted-in-transit-1984</code></td>
+        </tr>
+        <tr>
+          <td class="mono">RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT</td>
+          <td><code>rds-postgres-instance-encrypted-in-transit</code> · <code>rds-postgres-instance-encrypted-in-transit-1984</code></td>
+        </tr>
+        <tr>
           <td class="mono">RESTRICTED_INCOMING_TRAFFIC</td>
           <td><code>RestrictedIncomingTraffic</code> · <code>restricted-common-ports</code> · <code>restricted-common-ports-2</code></td>
         </tr>
@@ -599,6 +660,10 @@
         <tr>
           <td class="mono">ROOT_ACCOUNT_MFA_ENABLED</td>
           <td><code>RootAccountMFAEnabled</code> · <code>root-account-mfa-enabled</code></td>
+        </tr>
+        <tr>
+          <td class="mono">S3_ACCESS_POINT_IN_VPC_ONLY</td>
+          <td><code>s3-access-point-in-vpc-only</code> · <code>sire-ia-s3-s3-access-point-in-vpc-only</code></td>
         </tr>
         <tr>
           <td class="mono">S3_ACCESS_POINT_PUBLIC_ACCESS_BLOCKS</td>
@@ -661,7 +726,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-07T02:12:26.189467+00:00 · run <code>2026-12-07T02-12-22Z</code></p>
+  <p>Generated 2026-12-14T09:18:13.054502+00:00 · run <code>2026-12-14T09-18-09Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>
