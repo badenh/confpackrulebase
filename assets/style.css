@@ -30,7 +30,14 @@ code, .mono { font-family: var(--mono); font-size: 0.9em; }
   z-index: 10;
 }
 .site-header .wrap { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.brand { font-weight: 700; color: var(--fg); }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; display: inline-block; line-height: 1; }
+.brand:hover { text-decoration: none; }
+.brand-logo { display: inline-flex; flex-direction: column; align-items: stretch; }
+.brand-mark { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 1.6em; font-weight: 800; letter-spacing: 0; }
+.brand-mark .bm-c { color: #FF9900; }
+.brand-mark .bm-p { color: #232F3E; }
+.brand-mark .bm-r, .brand-mark .bm-b { color: #687078; }
+.brand-name { font-family: var(--mono); font-size: 0.78em; color: #000; letter-spacing: 0; margin-top: 2px; }
 .site-header nav { display: flex; gap: 14px; flex: 1; flex-wrap: wrap; }
 .site-header nav a { color: var(--fg); font-size: 0.9em; }
 #search { padding: 6px 10px; border: 1px solid var(--border); border-radius: 4px; width: 220px; }
