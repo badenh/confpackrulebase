@@ -50,10 +50,10 @@
 
 <section class="grid cards">
   <a class="card" href="#duplicate-packs"><div class="k">Duplicate packs</div><div class="v">5</div></a>
-  <a class="card" href="#rules-missing-description"><div class="k">YAML description missing</div><div class="v">329 <span class="pct">69.4%</span></div></a>
-  <a class="card" href="#packs-missing-docs"><div class="k">AWS docs missing</div><div class="v">15 <span class="pct">12.4%</span></div></a>
+  <a class="card" href="#rules-missing-description"><div class="k">YAML description missing</div><div class="v">330 <span class="pct">69.5%</span></div></a>
+  <a class="card" href="#packs-missing-docs"><div class="k">AWS docs missing</div><div class="v">16 <span class="pct">13.1%</span></div></a>
   <a class="card" href="#process-check"><div class="k">PROCESS_CHECK controls</div><div class="v">37 <span class="pct">7.8%</span></div></a>
-  <a class="card" href="#name-variant-drift"><div class="k">Name variant drift</div><div class="v">49</div></a>
+  <a class="card" href="#name-variant-drift"><div class="k">Name variant drift</div><div class="v">51</div></a>
 </section>
 
 <nav class="page-toc" aria-label="On this page">
@@ -110,9 +110,10 @@
 </section>
 
 <section>
-  <h2 id="packs-missing-docs">Packs without AWS docs reference (15)</h2>
+  <h2 id="packs-missing-docs">Packs without AWS docs reference (16)</h2>
   <p class="muted">Sample packs in the github repo that no sample-templates doc page links to. Likely deprecated or renamed upstream.</p>
   <ul class="columns-2">
+      <li><a href="/packs/operational-best-practices-for-fedramp-cr26/">Operational-Best-Practices-for-FedRAMP-CR26</a> <span class="muted">129 rules</span></li>
       <li><a href="/packs/operational-best-practices-for-fedramp/">Operational-Best-Practices-for-FedRAMP</a> <span class="muted">129 rules</span></li>
       <li><a href="/packs/operational-best-practices-for-kisms-cpack/">Operational-Best-Practices-for-KISMS-cpack</a> <span class="muted">116 rules</span></li>
       <li><a href="/packs/operational-best-practices-for-acsc-ism-part1/">Operational-Best-Practices-for-ACSC-ISM-Part1</a> <span class="muted">114 rules</span></li>
@@ -133,7 +134,7 @@
 
 
 <section>
-  <h2 id="rules-missing-description">Rules missing description (329)</h2>
+  <h2 id="rules-missing-description">Rules missing description (330)</h2>
   <p class="muted">The pack yaml does not set the <code>Description</code> field for these rules. An authoritative description usually exists on the corresponding AWS Config managed-rule reference page — it could be backfilled from there. This site reports the catalog's <em>current state</em> as observed, without applying hygiene patches.</p>
   <ul class="columns-2">
       <li><a href="/rules/acm-certificate-rsa-check/">acm-certificate-rsa-check</a></li>
@@ -190,6 +191,7 @@
       <li><a href="/rules/bedrock-data-source-encryption-enabled/">bedrock-data-source-encryption-enabled</a></li>
       <li><a href="/rules/clb-desync-mode-check/">clb-desync-mode-check</a></li>
       <li><a href="/rules/clb-multiple-az/">clb-multiple-az</a></li>
+      <li><a href="/rules/cloudformation-stack-drift-detection-check/">cloudformation-stack-drift-detection-check</a></li>
       <li><a href="/rules/cloudformation-stack-notification-check/">cloudformation-stack-notification-check</a></li>
       <li><a href="/rules/cloudfront-custom-ssl-certificate/">cloudfront-custom-ssl-certificate</a></li>
       <li><a href="/rules/cloudfront-no-deprecated-ssl-protocols/">cloudfront-no-deprecated-ssl-protocols</a></li>
@@ -318,7 +320,7 @@
       <li><a href="/rules/guardduty-malware-protection-enabled/">guardduty-malware-protection-enabled</a></li>
       <li><a href="/rules/guardduty-non-archived-findings/">guardduty-non-archived-findings</a></li>
       <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a></li>
-      <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a></li>
+      <li><a href="/rules/iam-external-access-analyzer/">iam-external-access-analyzer</a></li>
       <li><a href="/rules/iam-policy-description/">iam-policy-description</a></li>
       <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a></li>
       <li><a href="/rules/inspector-ec2-scan-enabled/">inspector-ec2-scan-enabled</a></li>
@@ -514,7 +516,7 @@
 </section>
 
 <section>
-  <h2 id="name-variant-drift">Name variant drift (49)</h2>
+  <h2 id="name-variant-drift">Name variant drift (51)</h2>
   <p class="muted">Rules carrying multiple ConfigRuleName values across packs (CamelCase vs kebab-case, service suffix drift).</p>
   <p class="muted"><strong>Note:</strong> a <code>V2</code> / <code>v2</code> token in a name does not indicate drift — it marks a distinct AWS service lifecycle (e.g. WAF vs WAFv2, ApiGateway vs ApiGatewayV2, ElasticLoadBalancing vs ElasticLoadBalancingV2). Each V2 service has its own SourceIdentifier namespace and is not the same rule under a different name.</p>
   <details class="legend">
@@ -561,6 +563,10 @@
           <td><code>cloudfront-associated-with-waf</code> · <code>cloudfront-associated-with-waf-wafv2</code></td>
         </tr>
         <tr>
+          <td class="mono">CLOUDWATCH_ALARM_ACTION_ENABLED_CHECK</td>
+          <td><code>cloudwatch-alarm-action-enabled</code> · <code>cloudwatch-alarm-action-enabled-check</code></td>
+        </tr>
+        <tr>
           <td class="mono">CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED</td>
           <td><code>CloudTrailCloudWatchLogsEnabled</code> · <code>cloud-trail-cloud-watch-logs-enabled</code></td>
         </tr>
@@ -603,6 +609,10 @@
         <tr>
           <td class="mono">GUARDDUTY_NON_ARCHIVED_FINDINGS</td>
           <td><code>guardduty-non-archived-findings</code> · <code>guardduty-non-archived-findings-2</code></td>
+        </tr>
+        <tr>
+          <td class="mono">IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED</td>
+          <td><code>iam-external-access-analyzer</code> · <code>iam-external-access-analyzer-enabled</code></td>
         </tr>
         <tr>
           <td class="mono">IAM_PASSWORD_POLICY</td>
@@ -733,7 +743,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-28T00:28:39.520056+00:00 · run <code>2026-12-28T00-28-36Z</code></p>
+  <p>Generated 2026-12-29T23:20:33.965376+00:00 · run <code>2026-12-29T23-20-30Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

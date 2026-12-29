@@ -102,6 +102,12 @@
         <td>268</td>
       </tr>
       <tr>
+        <td><a href="/packs/operational-best-practices-for-fedramp-cr26/">Operational-Best-Practices-for-FedRAMP-CR26</a></td>
+        <td>0.171</td>
+        <td>46</td>
+        <td>269</td>
+      </tr>
+      <tr>
         <td><a href="/packs/operational-best-practices-for-pci-dss/">Operational-Best-Practices-for-PCI-DSS</a></td>
         <td>0.167</td>
         <td>45</td>
@@ -131,12 +137,6 @@
         <td>38</td>
         <td>239</td>
       </tr>
-      <tr>
-        <td><a href="/packs/operational-best-practices-for-ccn-ens-medium/">Operational-Best-Practices-for-CCN-ENS-Medium</a></td>
-        <td>0.159</td>
-        <td>41</td>
-        <td>258</td>
-      </tr>
     </tbody>
   </table>
 </section>
@@ -153,9 +153,9 @@
         <li><a href="/rules/ec2-ebs-encryption-by-default/">ec2-ebs-encryption-by-default</a> <span class="muted mono">EC2_EBS_ENCRYPTION_BY_DEFAULT</span></li>
         <li><a href="/rules/encrypted-volumes/">encrypted-volumes</a> <span class="muted mono">ENCRYPTED_VOLUMES</span></li>
         <li><a href="/rules/mfa-enabled-for-iam-console-access/">mfa-enabled-for-iam-console-access</a> <span class="muted mono">MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS</span></li>
-        <li><a href="/rules/s3-bucket-server-side-encryption-enabled/">s3-bucket-server-side-encryption-enabled</a> <span class="muted mono">S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED</span></li>
         <li><a href="/rules/s3-bucket-ssl-requests-only/">s3-bucket-ssl-requests-only</a> <span class="muted mono">S3_BUCKET_SSL_REQUESTS_ONLY</span></li>
         <li><a href="/rules/s3-bucket-versioning-enabled/">s3-bucket-versioning-enabled</a> <span class="muted mono">S3_BUCKET_VERSIONING_ENABLED</span></li>
+        <li><a href="/rules/s3-bucket-server-side-encryption-enabled/">s3-bucket-server-side-encryption-enabled</a> <span class="muted mono">S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED</span></li>
         <li><a href="/rules/cloud-trail-encryption-enabled/">cloud-trail-encryption-enabled</a> <span class="muted mono">CLOUD_TRAIL_ENCRYPTION_ENABLED</span></li>
         <li><a href="/rules/securityhub-enabled/">securityhub-enabled</a> <span class="muted mono">SECURITYHUB_ENABLED</span></li>
         <li><a href="/rules/ebs-snapshot-public-restorable-check/">ebs-snapshot-public-restorable-check</a> <span class="muted mono">EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK</span></li>
@@ -175,8 +175,8 @@
         <li><a href="/rules/sagemaker-endpoint-configuration-kms-key-configured/">sagemaker-endpoint-configuration-kms-key-configured</a> <span class="muted mono">SAGEMAKER_ENDPOINT_CONFIGURATION_KMS_KEY_CONFIGURED</span></li>
         <li><a href="/rules/sagemaker-notebook-instance-kms-key-configured/">sagemaker-notebook-instance-kms-key-configured</a> <span class="muted mono">SAGEMAKER_NOTEBOOK_INSTANCE_KMS_KEY_CONFIGURED</span></li>
         <li><a href="/rules/api-gw-cache-enabled-and-encrypted/">api-gw-cache-enabled-and-encrypted</a> <span class="muted mono">API_GW_CACHE_ENABLED_AND_ENCRYPTED</span></li>
-        <li><a href="/rules/elasticsearch-encrypted-at-rest/">elasticsearch-encrypted-at-rest</a> <span class="muted mono">ELASTICSEARCH_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/s3-default-encryption-kms/">s3-default-encryption-kms</a> <span class="muted mono">S3_DEFAULT_ENCRYPTION_KMS</span></li>
+        <li><a href="/rules/elasticsearch-encrypted-at-rest/">elasticsearch-encrypted-at-rest</a> <span class="muted mono">ELASTICSEARCH_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/sns-encrypted-kms/">sns-encrypted-kms</a> <span class="muted mono">SNS_ENCRYPTED_KMS</span></li>
         <li><a href="/rules/opensearch-encrypted-at-rest/">opensearch-encrypted-at-rest</a> <span class="muted mono">OPENSEARCH_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/dynamodb-table-encrypted-kms/">dynamodb-table-encrypted-kms</a> <span class="muted mono">DYNAMODB_TABLE_ENCRYPTED_KMS</span></li>
@@ -193,12 +193,13 @@
         <li><a href="/rules/codebuild-project-artifact-encryption/">codebuild-project-artifact-encryption</a> <span class="muted mono">CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION</span></li>
         <li><a href="/rules/ecr-private-image-scanning-enabled/">ecr-private-image-scanning-enabled</a> <span class="muted mono">ECR_PRIVATE_IMAGE_SCANNING_ENABLED</span></li>
         <li><a href="/rules/codebuild-project-s3-logs-encrypted/">codebuild-project-s3-logs-encrypted</a> <span class="muted mono">CODEBUILD_PROJECT_S3_LOGS_ENCRYPTED</span></li>
-        <li><a href="/rules/waf-regional-webacl-not-empty/">waf-regional-webacl-not-empty</a> <span class="muted mono">WAF_REGIONAL_WEBACL_NOT_EMPTY</span></li>
         <li><a href="/rules/secretsmanager-secret-periodic-rotation/">secretsmanager-secret-periodic-rotation</a> <span class="muted mono">SECRETSMANAGER_SECRET_PERIODIC_ROTATION</span></li>
+        <li><a href="/rules/waf-regional-webacl-not-empty/">waf-regional-webacl-not-empty</a> <span class="muted mono">WAF_REGIONAL_WEBACL_NOT_EMPTY</span></li>
         <li><a href="/rules/waf-regional-rulegroup-not-empty/">waf-regional-rulegroup-not-empty</a> <span class="muted mono">WAF_REGIONAL_RULEGROUP_NOT_EMPTY</span></li>
         <li><a href="/rules/waf-regional-rule-not-empty/">waf-regional-rule-not-empty</a> <span class="muted mono">WAF_REGIONAL_RULE_NOT_EMPTY</span></li>
         <li><a href="/rules/s3-account-level-public-access-blocks/">s3-account-level-public-access-blocks</a> <span class="muted mono">S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS</span></li>
         <li><a href="/rules/s3-access-point-public-access-blocks/">s3-access-point-public-access-blocks</a> <span class="muted mono">S3_ACCESS_POINT_PUBLIC_ACCESS_BLOCKS</span></li>
+        <li><a href="/rules/wafv2-rulegroup-not-empty/">wafv2-rulegroup-not-empty</a> <span class="muted mono">WAFV2_RULEGROUP_NOT_EMPTY</span></li>
         <li><a href="/rules/athena-workgroup-encrypted-at-rest/">athena-workgroup-encrypted-at-rest</a> <span class="muted mono">ATHENA_WORKGROUP_ENCRYPTED_AT_REST</span></li>
         <li><a href="/rules/macie-auto-sensitive-data-discovery-check/">macie-auto-sensitive-data-discovery-check</a> <span class="muted mono">MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK</span></li>
         <li><a href="/rules/neptune-cluster-encrypted/">neptune-cluster-encrypted</a> <span class="muted mono">NEPTUNE_CLUSTER_ENCRYPTED</span></li>
@@ -206,7 +207,6 @@
         <li><a href="/rules/rds-mysql-instance-encrypted-in-transit/">rds-mysql-instance-encrypted-in-transit</a> <span class="muted mono">RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
         <li><a href="/rules/rds-postgres-instance-encrypted-in-transit/">rds-postgres-instance-encrypted-in-transit</a> <span class="muted mono">RDS_POSTGRES_INSTANCE_ENCRYPTED_IN_TRANSIT</span></li>
         <li><a href="/rules/s3-access-point-in-vpc-only/">s3-access-point-in-vpc-only</a> <span class="muted mono">S3_ACCESS_POINT_IN_VPC_ONLY</span></li>
-        <li><a href="/rules/wafv2-rulegroup-not-empty/">wafv2-rulegroup-not-empty</a> <span class="muted mono">WAFV2_RULEGROUP_NOT_EMPTY</span></li>
         <li><a href="/rules/wafv2-webacl-not-empty/">wafv2-webacl-not-empty</a> <span class="muted mono">WAFV2_WEBACL_NOT_EMPTY</span></li>
         <li><a href="/rules/appsync-logging-enabled/">appsync-logging-enabled</a> <span class="muted mono">APPSYNC_LOGGING_ENABLED</span></li>
         <li><a href="/rules/cloudfront-custom-ssl-certificate/">cloudfront-custom-ssl-certificate</a> <span class="muted mono">CLOUDFRONT_CUSTOM_SSL_CERTIFICATE</span></li>
@@ -220,6 +220,7 @@
         <li><a href="/rules/guardduty-lambda-protection-enabled/">guardduty-lambda-protection-enabled</a> <span class="muted mono">GUARDDUTY_LAMBDA_PROTECTION_ENABLED</span></li>
         <li><a href="/rules/guardduty-runtime-monitoring-enabled/">guardduty-runtime-monitoring-enabled</a> <span class="muted mono">GUARDDUTY_RUNTIME_MONITORING_ENABLED</span></li>
         <li><a href="/rules/guardduty-s3-protection-enabled/">guardduty-s3-protection-enabled</a> <span class="muted mono">GUARDDUTY_S3_PROTECTION_ENABLED</span></li>
+        <li><a href="/rules/iam-external-access-analyzer/">iam-external-access-analyzer</a> <span class="muted mono">IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED</span></li>
         <li><a href="/rules/inspector-ec2-scan-enabled/">inspector-ec2-scan-enabled</a> <span class="muted mono">INSPECTOR_EC2_SCAN_ENABLED</span></li>
         <li><a href="/rules/inspector-ecr-scan-enabled/">inspector-ecr-scan-enabled</a> <span class="muted mono">INSPECTOR_ECR_SCAN_ENABLED</span></li>
         <li><a href="/rules/inspector-lambda-standard-scan-enabled/">inspector-lambda-standard-scan-enabled</a> <span class="muted mono">INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED</span></li>
@@ -256,7 +257,6 @@
         <li><a href="/rules/guardduty-ecs-protection-runtime-enabled/">guardduty-ecs-protection-runtime-enabled</a> <span class="muted mono">GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED</span></li>
         <li><a href="/rules/guardduty-malware-protection-enabled/">guardduty-malware-protection-enabled</a> <span class="muted mono">GUARDDUTY_MALWARE_PROTECTION_ENABLED</span></li>
         <li><a href="/rules/guardduty-rds-protection-enabled/">guardduty-rds-protection-enabled</a> <span class="muted mono">GUARDDUTY_RDS_PROTECTION_ENABLED</span></li>
-        <li><a href="/rules/iam-external-access-analyzer-enabled/">iam-external-access-analyzer-enabled</a> <span class="muted mono">IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED</span></li>
         <li><a href="/rules/iam-server-certificate-expiration-check/">iam-server-certificate-expiration-check</a> <span class="muted mono">IAM_SERVER_CERTIFICATE_EXPIRATION_CHECK</span></li>
         <li><a href="/rules/inspector-lambda-code-scan-enabled/">inspector-lambda-code-scan-enabled</a> <span class="muted mono">INSPECTOR_LAMBDA_CODE_SCAN_ENABLED</span></li>
         <li><a href="/rules/netfw-subnet-change-protection-enabled/">netfw-subnet-change-protection-enabled</a> <span class="muted mono">NETFW_SUBNET_CHANGE_PROTECTION_ENABLED</span></li>
@@ -334,7 +334,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-28T00:28:39.520056+00:00 · run <code>2026-12-28T00-28-36Z</code></p>
+  <p>Generated 2026-12-29T23:20:33.965376+00:00 · run <code>2026-12-29T23-20-30Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>

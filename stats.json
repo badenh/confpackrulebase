@@ -1,60 +1,60 @@
 {
-  "run_id": "2026-12-28T00-28-36Z",
-  "generated_at": "2026-12-28T00:28:36.520028+00:00",
+  "run_id": "2026-12-29T23-20-30Z",
+  "generated_at": "2026-12-29T23:20:30.917347+00:00",
   "totals": {
-    "rules": 474,
-    "variants": 566,
-    "packs": 121
+    "rules": 475,
+    "variants": 569,
+    "packs": 122
   },
   "owner_breakdown": {
-    "AWS": 474
+    "AWS": 475
   },
   "framework_specific_count": 159,
   "top_by_usage": [
     {
       "source_identifier": "S3_BUCKET_PUBLIC_READ_PROHIBITED",
       "canonical_rule_name": "s3-bucket-public-read-prohibited",
-      "n_packs": 70
+      "n_packs": 71
     },
     {
       "source_identifier": "S3_BUCKET_PUBLIC_WRITE_PROHIBITED",
       "canonical_rule_name": "s3-bucket-public-write-prohibited",
-      "n_packs": 70
+      "n_packs": 71
     },
     {
       "source_identifier": "CLOUD_TRAIL_CLOUD_WATCH_LOGS_ENABLED",
       "canonical_rule_name": "cloud-trail-cloud-watch-logs-enabled",
-      "n_packs": 68
+      "n_packs": 69
     },
     {
       "source_identifier": "S3_BUCKET_LOGGING_ENABLED",
       "canonical_rule_name": "s3-bucket-logging-enabled",
-      "n_packs": 66
+      "n_packs": 67
     },
     {
       "source_identifier": "IAM_PASSWORD_POLICY",
       "canonical_rule_name": "iam-password-policy",
-      "n_packs": 64
+      "n_packs": 65
     },
     {
       "source_identifier": "IAM_ROOT_ACCESS_KEY_CHECK",
       "canonical_rule_name": "iam-root-access-key-check",
-      "n_packs": 64
+      "n_packs": 65
     },
     {
       "source_identifier": "S3_ACCOUNT_LEVEL_PUBLIC_ACCESS_BLOCKS_PERIODIC",
       "canonical_rule_name": "s3-account-level-public-access-blocks-periodic",
-      "n_packs": 64
+      "n_packs": 65
     },
     {
       "source_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
       "canonical_rule_name": "iam-policy-no-statements-with-admin-access",
-      "n_packs": 63
+      "n_packs": 64
     },
     {
       "source_identifier": "EC2_EBS_ENCRYPTION_BY_DEFAULT",
       "canonical_rule_name": "ec2-ebs-encryption-by-default",
-      "n_packs": 62
+      "n_packs": 63
     },
     {
       "source_identifier": "ENCRYPTED_VOLUMES",
@@ -64,6 +64,21 @@
     {
       "source_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
       "canonical_rule_name": "mfa-enabled-for-iam-console-access",
+      "n_packs": 62
+    },
+    {
+      "source_identifier": "S3_BUCKET_SSL_REQUESTS_ONLY",
+      "canonical_rule_name": "s3-bucket-ssl-requests-only",
+      "n_packs": 62
+    },
+    {
+      "source_identifier": "S3_BUCKET_VERSIONING_ENABLED",
+      "canonical_rule_name": "s3-bucket-versioning-enabled",
+      "n_packs": 62
+    },
+    {
+      "source_identifier": "INCOMING_SSH_DISABLED",
+      "canonical_rule_name": "restricted-ssh",
       "n_packs": 61
     },
     {
@@ -72,69 +87,54 @@
       "n_packs": 61
     },
     {
-      "source_identifier": "S3_BUCKET_SSL_REQUESTS_ONLY",
-      "canonical_rule_name": "s3-bucket-ssl-requests-only",
-      "n_packs": 61
-    },
-    {
-      "source_identifier": "S3_BUCKET_VERSIONING_ENABLED",
-      "canonical_rule_name": "s3-bucket-versioning-enabled",
-      "n_packs": 61
-    },
-    {
-      "source_identifier": "INCOMING_SSH_DISABLED",
-      "canonical_rule_name": "restricted-ssh",
-      "n_packs": 60
-    },
-    {
       "source_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
       "canonical_rule_name": "cloud-trail-encryption-enabled",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
       "canonical_rule_name": "iam-user-unused-credentials-check",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "MULTI_REGION_CLOUD_TRAIL_ENABLED",
       "canonical_rule_name": "multi-region-cloudtrail-enabled",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "RDS_INSTANCE_PUBLIC_ACCESS_CHECK",
       "canonical_rule_name": "rds-instance-public-access-check",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "RESTRICTED_INCOMING_TRAFFIC",
       "canonical_rule_name": "restricted-common-ports",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "SECURITYHUB_ENABLED",
       "canonical_rule_name": "securityhub-enabled",
-      "n_packs": 59
+      "n_packs": 60
     },
     {
       "source_identifier": "CLOUD_TRAIL_ENABLED",
       "canonical_rule_name": "cloudtrail-enabled",
-      "n_packs": 58
+      "n_packs": 59
     },
     {
       "source_identifier": "EBS_SNAPSHOT_PUBLIC_RESTORABLE_CHECK",
       "canonical_rule_name": "ebs-snapshot-public-restorable-check",
-      "n_packs": 58
+      "n_packs": 59
     },
     {
       "source_identifier": "LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED",
       "canonical_rule_name": "lambda-function-public-access-prohibited",
-      "n_packs": 58
+      "n_packs": 59
     },
     {
       "source_identifier": "RDS_STORAGE_ENCRYPTED",
       "canonical_rule_name": "rds-storage-encrypted",
-      "n_packs": 58
+      "n_packs": 59
     }
   ],
   "resource_type_coverage": [
@@ -219,6 +219,10 @@
       "n_rules": 4
     },
     {
+      "resource_type": "AWS::EFS::FileSystem",
+      "n_rules": 4
+    },
+    {
       "resource_type": "AWS::IAM::User",
       "n_rules": 4
     },
@@ -247,10 +251,6 @@
       "n_rules": 3
     },
     {
-      "resource_type": "AWS::EFS::FileSystem",
-      "n_rules": 3
-    },
-    {
       "resource_type": "AWS::IAM::Policy",
       "n_rules": 3
     },
@@ -272,6 +272,18 @@
     },
     {
       "resource_type": "AWS::Backup::RecoveryPoint",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::CloudFormation::Stack",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::Logs::LogGroup",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::KMS::Key",
       "n_rules": 2
     },
     {
@@ -323,6 +335,14 @@
       "n_rules": 2
     },
     {
+      "resource_type": "AWS::S3::AccountPublicAccessBlock",
+      "n_rules": 2
+    },
+    {
+      "resource_type": "AWS::SageMaker::NotebookInstance",
+      "n_rules": 2
+    },
+    {
       "resource_type": "AWS::SNS::Topic",
       "n_rules": 2
     },
@@ -363,15 +383,7 @@
       "n_rules": 1
     },
     {
-      "resource_type": "AWS::CloudFormation::Stack",
-      "n_rules": 1
-    },
-    {
       "resource_type": "AWS::CloudTrail::Trail",
-      "n_rules": 1
-    },
-    {
-      "resource_type": "AWS::Logs::LogGroup",
       "n_rules": 1
     },
     {
@@ -415,15 +427,15 @@
       "n_rules": 1
     },
     {
+      "resource_type": "AWS::ElasticLoadBalancingV2::Listener",
+      "n_rules": 1
+    },
+    {
       "resource_type": "AWS::EC2::InternetGateway",
       "n_rules": 1
     },
     {
       "resource_type": "AWS::Kinesis::Stream",
-      "n_rules": 1
-    },
-    {
-      "resource_type": "AWS::KMS::Key",
       "n_rules": 1
     },
     {
@@ -443,7 +455,7 @@
       "n_rules": 1
     },
     {
-      "resource_type": "AWS::S3::AccountPublicAccessBlock",
+      "resource_type": "AWS::SageMaker::EndpointConfig",
       "n_rules": 1
     },
     {
@@ -542,6 +554,10 @@
     },
     {
       "pack_id": "Operational-Best-Practices-for-CMMC-2.0-Level-2.yaml",
+      "n_rules": 129
+    },
+    {
+      "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
       "n_rules": 129
     },
     {
@@ -983,9 +999,9 @@
   ],
   "churn_30d": {
     "window_days": 30,
-    "added": 53,
+    "added": 54,
     "removed": 0,
-    "modified": 16,
+    "modified": 144,
     "series": [
       {
         "run_id": "2026-11-26T00-46-07Z",
@@ -1124,8 +1140,14 @@
         "added": 0,
         "removed": 0,
         "modified": 0
+      },
+      {
+        "run_id": "2026-12-29T23-20-30Z",
+        "added": 1,
+        "removed": 0,
+        "modified": 128
       }
     ]
   },
-  "n_runs_recorded": 23
+  "n_runs_recorded": 24
 }

@@ -562,6 +562,12 @@
           "union": 400
         },
         {
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
+          "jaccard": 0.1546,
+          "intersection": 62,
+          "union": 401
+        },
+        {
           "pack_id": "Operational-Best-Practices-for-Germany-C5.yaml",
           "jaccard": 0.1529,
           "intersection": 61,
@@ -599,12 +605,6 @@
         },
         {
           "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
-          "jaccard": 0.1404,
-          "intersection": 57,
-          "union": 406
-        },
-        {
-          "pack_id": "Operational-Best-Practices-for-FedRAMP.yaml",
           "jaccard": 0.1404,
           "intersection": 57,
           "union": 406
@@ -1501,6 +1501,12 @@
           "union": 268
         },
         {
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
+          "jaccard": 0.171,
+          "intersection": 46,
+          "union": 269
+        },
+        {
           "pack_id": "Operational-Best-Practices-for-PCI-DSS.yaml",
           "jaccard": 0.1667,
           "intersection": 45,
@@ -1529,12 +1535,6 @@
           "jaccard": 0.159,
           "intersection": 38,
           "union": 239
-        },
-        {
-          "pack_id": "Operational-Best-Practices-for-CCN-ENS-Medium.yaml",
-          "jaccard": 0.1589,
-          "intersection": 41,
-          "union": 258
         }
       ]
     },
@@ -5735,6 +5735,12 @@
           "union": 441
         },
         {
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
+          "jaccard": 0.1383,
+          "intersection": 61,
+          "union": 441
+        },
+        {
           "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
           "jaccard": 0.1383,
           "intersection": 61,
@@ -5745,12 +5751,6 @@
           "jaccard": 0.1383,
           "intersection": 61,
           "union": 441
-        },
-        {
-          "pack_id": "Operational-Best-Practices-for-FFIEC.yaml",
-          "jaccard": 0.1379,
-          "intersection": 60,
-          "union": 435
         }
       ]
     },
@@ -6935,13 +6935,13 @@
           "union": 435
         },
         {
-          "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
           "jaccard": 0.1373,
           "intersection": 60,
           "union": 437
         },
         {
-          "pack_id": "Operational-Best-Practices-for-FedRAMP.yaml",
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
           "jaccard": 0.1373,
           "intersection": 60,
           "union": 437
@@ -9595,6 +9595,12 @@
           "union": 463
         },
         {
+          "pack_id": "Operational-Best-Practices-for-FedRAMP-CR26.yaml",
+          "jaccard": 0.1533,
+          "intersection": 71,
+          "union": 463
+        },
+        {
           "pack_id": "Operational-Best-Practices-for-FFIEC.yaml",
           "jaccard": 0.1532,
           "intersection": 70,
@@ -9604,12 +9610,6 @@
           "pack_id": "Operational-Best-Practices-for-HIPAA-Security.yaml",
           "jaccard": 0.153,
           "intersection": 71,
-          "union": 464
-        },
-        {
-          "pack_id": "Operational-Best-Practices-for-FedRAMP-Moderate.yaml",
-          "jaccard": 0.1509,
-          "intersection": 70,
           "union": 464
         }
       ]

@@ -54,7 +54,7 @@
   <a href="#rules-per-country">Rules per country</a>
   <a href="#packs-per-country">Packs per country</a>
   <a href="#data-table">Data table</a>
-</nav>
+<a href="#unannotated">Unannotated packs</a></nav>
 
 <h2 id="rules-per-country">Rules per country</h2>
 <p class="muted">One bar per country, height = distinct rules across its packs; hover a bar for the name and count.</p>
@@ -137,21 +137,21 @@
   </div>
 
 <h2 id="packs-per-country">Packs per country</h2>
-<p class="muted">Each wedge is a country's share of the 121-pack catalog; the unannotated wedge is packs with no country tag.</p>
+<p class="muted">Each wedge is a country's share of the 122-pack catalog; the unannotated wedge is packs with no country tag.</p>
 <div class="pie-wrap">
-  <div class="pie" style="background: conic-gradient(#2563eb 0.00% 48.76%, #dc2626 48.76% 57.02%, #16a34a 57.02% 76.86%, #d97706 76.86% 80.17%, #7c3aed 80.17% 85.12%, #0891b2 85.12% 86.78%, #db2777 86.78% 88.43%, #65a30d 88.43% 90.08%, #ea580c 90.08% 90.91%, #4f46e5 90.91% 91.74%, #0d9488 91.74% 92.56%, #be123c 92.56% 93.39%, #ca8a04 93.39% 95.04%, #9333ea 95.04% 97.52%, #0369a1 97.52% 100.00%);" title="121 packs"></div>
+  <div class="pie" style="background: conic-gradient(#2563eb 0.00% 48.36%, #dc2626 48.36% 56.56%, #16a34a 56.56% 76.23%, #d97706 76.23% 79.51%, #7c3aed 79.51% 84.43%, #0891b2 84.43% 86.07%, #db2777 86.07% 87.70%, #65a30d 87.70% 89.34%, #ea580c 89.34% 90.16%, #4f46e5 90.16% 90.98%, #0d9488 90.98% 91.80%, #be123c 91.80% 92.62%, #ca8a04 92.62% 94.26%, #9333ea 94.26% 96.72%, #0369a1 96.72% 99.18%, #9ca3af 99.18% 100.00%);" title="122 packs"></div>
   <ul class="pie-legend">
       <li>
         <span class="swatch" style="background: #2563eb;"></span>
-<a href="/countries/cloud/">cloud</a>        <span class="muted">59 (48.8%)</span>
+<a href="/countries/cloud/">cloud</a>        <span class="muted">59 (48.4%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #dc2626;"></span>
-<a href="/countries/global/">global</a>        <span class="muted">10 (8.3%)</span>
+<a href="/countries/global/">global</a>        <span class="muted">10 (8.2%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #16a34a;"></span>
-<a href="/countries/usa/">USA</a>        <span class="muted">24 (19.8%)</span>
+<a href="/countries/usa/">USA</a>        <span class="muted">24 (19.7%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #d97706;"></span>
@@ -159,19 +159,19 @@
       </li>
       <li>
         <span class="swatch" style="background: #7c3aed;"></span>
-<a href="/countries/singapore/">Singapore</a>        <span class="muted">6 (5.0%)</span>
+<a href="/countries/singapore/">Singapore</a>        <span class="muted">6 (4.9%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #0891b2;"></span>
-<a href="/countries/india/">India</a>        <span class="muted">2 (1.7%)</span>
+<a href="/countries/india/">India</a>        <span class="muted">2 (1.6%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #db2777;"></span>
-<a href="/countries/uk/">UK</a>        <span class="muted">2 (1.7%)</span>
+<a href="/countries/uk/">UK</a>        <span class="muted">2 (1.6%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #65a30d;"></span>
-<a href="/countries/eu/">EU</a>        <span class="muted">2 (1.7%)</span>
+<a href="/countries/eu/">EU</a>        <span class="muted">2 (1.6%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #ea580c;"></span>
@@ -191,7 +191,7 @@
       </li>
       <li>
         <span class="swatch" style="background: #ca8a04;"></span>
-<a href="/countries/south-korea/">South Korea</a>        <span class="muted">2 (1.7%)</span>
+<a href="/countries/south-korea/">South Korea</a>        <span class="muted">2 (1.6%)</span>
       </li>
       <li>
         <span class="swatch" style="background: #9333ea;"></span>
@@ -200,6 +200,10 @@
       <li>
         <span class="swatch" style="background: #0369a1;"></span>
 <a href="/countries/new-zealand/">New Zealand</a>        <span class="muted">3 (2.5%)</span>
+      </li>
+      <li>
+        <span class="swatch" style="background: #9ca3af;"></span>
+<span class="muted">unannotated</span>        <span class="muted">1 (0.8%)</span>
       </li>
   </ul>
 </div>
@@ -240,9 +244,17 @@
   </tbody>
 </table>
 
+<h2 id="unannotated">Unannotated packs</h2>
+<p class="muted">Sample packs with no jurisdiction annotation in <code>builder/annotations/packs.yaml</code>.</p>
+<table class="data">
+  <thead><tr><th>Pack</th><th>Rules</th></tr></thead>
+  <tbody>
+      <tr><td><a href="/packs/operational-best-practices-for-fedramp-cr26/">Operational-Best-Practices-for-FedRAMP-CR26</a></td><td>129</td></tr>
+  </tbody>
+</table>
 </main>
 <footer class="wrap">
-  <p>Generated 2026-12-28T00:28:39.520056+00:00 · run <code>2026-12-28T00-28-36Z</code></p>
+  <p>Generated 2026-12-29T23:20:33.965376+00:00 · run <code>2026-12-29T23-20-30Z</code></p>
 </footer>
 <script src="/assets/search.js" defer></script>
 <script src="/assets/table.js" defer></script>
